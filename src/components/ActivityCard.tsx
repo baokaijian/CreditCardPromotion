@@ -1,6 +1,8 @@
 import React from 'react';
 import clsx from 'clsx';
+import { useMyCards } from '../hooks/useMyCards';
 import { buildAppLaunchInfo, launchBankApp } from '../lib/appLauncher';
+import { matchActivityToCards } from '../lib/myCards';
 import { formatAreaLabel } from '../lib/scope';
 import { ACTIVITY_TYPE_LABELS, ActivityIndexItem, Bank } from '../types/activity';
 import { BankBadge, CardBrandBadge, ConfidenceBadge, NewBadge, StatusBadge } from './Badges';
@@ -26,6 +28,8 @@ export const ActivityCard: React.FC<ActivityCardProps> = ({
     ? `${activity.start_date.slice(5)} ~ 长期`
     : `${activity.start_date.slice(5)} ~ ${activity.end_date.slice(5)}`;
   const launchInfo = buildAppLaunchInfo(activity, bank);
+  const myCards = useMyCards((s) => s.cards);
+  const matchedMine = myCards.length > 0 && matchActivityToCards(activity, myCards).matched;
 
   const handleQuickLaunch = (e: React.MouseEvent) => {
     e.stopPropagation();
@@ -55,6 +59,11 @@ export const ActivityCard: React.FC<ActivityCardProps> = ({
           <div className="flex items-center gap-2 flex-wrap">
             <BankBadge name={activity.issuer_name} tier={activity.issuer_tier} bank={bank} showTier />
             {activity.is_new && <NewBadge />}
+            {matchedMine && (
+              <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-ok/12 text-[#167934] dark:text-[#5EE07F]">
+                适配我的卡
+              </span>
+            )}
             <span className="text-[11px] px-2 py-0.5 rounded-full bg-panel dark:bg-white/10 text-muted dark:text-[#A1A1A6]">
               {primaryType}
             </span>

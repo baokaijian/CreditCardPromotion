@@ -10,7 +10,9 @@ import {
 import clsx from 'clsx';
 import dayjs from 'dayjs';
 import { useFilters } from '../hooks/useFilters';
+import { useMyCards } from '../hooks/useMyCards';
 import { downloadCSV } from '../lib/export';
+import { matchActivityToCards } from '../lib/myCards';
 import { formatAreaLabel } from '../lib/scope';
 import {
   ACTIVITY_TYPE_LABELS,
@@ -60,6 +62,7 @@ export const ActivityTable: React.FC<ActivityTableProps> = ({
   const toggleCompare = useFilters((s) => s.toggleCompare);
   const openDetail = useFilters((s) => s.openDetail);
   const resetFilters = useFilters((s) => s.resetFilters);
+  const myCards = useMyCards((s) => s.cards);
 
   const [columnVisibility, setColumnVisibility] = useState<VisibilityState>({});
   const [colMenuOpen, setColMenuOpen] = useState(false);
@@ -94,10 +97,16 @@ export const ActivityTable: React.FC<ActivityTableProps> = ({
         cell: ({ row }) => {
           const item = row.original;
           const primaryType = ACTIVITY_TYPE_LABELS[item.activity_types[0]] ?? item.activity_types[0];
+          const matchedMine = myCards.length > 0 && matchActivityToCards(item, myCards).matched;
           return (
             <div className="min-w-0 max-w-[340px]">
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-1.5">
                 {item.is_new && <NewBadge />}
+                {matchedMine && (
+                  <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded-full bg-ok/12 text-[#167934] dark:text-[#5EE07F] shrink-0">
+                    适配我的卡
+                  </span>
+                )}
                 <span className="font-medium text-ink dark:text-[#F5F5F7] truncate">{item.title}</span>
                 <span className="text-[11px] px-2 py-0.5 rounded-full bg-panel dark:bg-white/10 text-muted dark:text-[#A1A1A6] shrink-0">
                   {primaryType}
@@ -224,7 +233,7 @@ export const ActivityTable: React.FC<ActivityTableProps> = ({
         ),
       },
     ],
-    [bankMap, compareIds, toggleCompare]
+    [bankMap, compareIds, toggleCompare, myCards]
   );
 
   const table = useReactTable({

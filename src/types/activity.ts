@@ -4,7 +4,7 @@ export type IssuerTier = 'T1' | 'T2' | 'T3' | 'T4';
 export type AreaScope = 'national' | 'province' | 'city' | 'branch' | 'online';
 export type ActivityStatus = 'upcoming' | 'active' | 'ending_soon' | 'ended';
 export type RegionView = 'national' | 'national_only' | 'zj_excl_nb' | 'zj_all';
-export type ViewMode = 'banks' | 'list' | 'matrix' | 'charts' | 'timeline';
+export type ViewMode = 'banks' | 'my_cards' | 'list' | 'matrix' | 'charts' | 'timeline';
 export type SortKey = 'default' | 'score_desc' | 'score_asc' | 'end_asc' | 'start_desc' | 'updated_desc';
 export type TimePreset = 'all' | 'today' | 'week' | 'month' | 'quarter' | 'custom';
 
@@ -186,6 +186,34 @@ export interface DataManifest {
   };
   daily_sync?: DailySyncRecord;
 }
+
+export type UserCardLevel =
+  | 'standard'
+  | 'platinum'
+  | 'diamond'
+  | 'car_owner'
+  | 'cobrand'
+  | 'new_user';
+
+export interface UserCard {
+  id: string;
+  bankCode: string;
+  cardLevel: UserCardLevel;
+  cardBrands: string[];
+  cardName?: string;
+  createdAt: string;
+}
+
+export const USER_CARD_LEVEL_LABELS: Record<UserCardLevel, string> = {
+  standard: '标准 / 普金卡',
+  platinum: '白金卡',
+  diamond: '钻石 / 无限 / 黑金卡',
+  car_owner: '车主卡',
+  cobrand: '联名 / 主题卡',
+  new_user: '新户 / 拟申办',
+};
+
+export const CARD_BRAND_OPTIONS = ['银联', 'Visa', 'Mastercard', 'AMEX', 'JCB', '大来'] as const;
 
 export interface FilterCriteria {
   banks: string[];

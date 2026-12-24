@@ -5,6 +5,7 @@ import { CompareBar } from '../components/CompareBar';
 import { FilterBar } from '../components/FilterBar';
 import { KpiRow } from '../components/KpiRow';
 import { MatrixView } from '../components/MatrixView';
+import { MyCardsView } from '../components/MyCardsView';
 import { NewActivityBanner } from '../components/NewActivityBanner';
 import { EmptyState } from '../components/States';
 import { TimelineView } from '../components/TimelineView';
@@ -61,6 +62,14 @@ export const Dashboard: React.FC<DashboardProps> = ({
       <div className="pb-16">
         {viewMode === 'banks' && (
           <BankSummaryView
+            activities={sortedActivities}
+            banks={banks}
+            excludedNingboCount={excludedNingboCount}
+          />
+        )}
+
+        {viewMode === 'my_cards' && (
+          <MyCardsView
             activities={sortedActivities}
             banks={banks}
             excludedNingboCount={excludedNingboCount}

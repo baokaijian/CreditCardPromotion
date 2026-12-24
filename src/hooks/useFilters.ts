@@ -24,7 +24,7 @@ const VALID_SORTS = new Set<SortKey>([
   'start_desc',
   'updated_desc',
 ]);
-const VALID_MODES = new Set<ViewMode>(['banks', 'list', 'matrix', 'charts', 'timeline']);
+const VALID_MODES = new Set<ViewMode>(['banks', 'my_cards', 'list', 'matrix', 'charts', 'timeline']);
 const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 export interface FilterStore extends FilterCriteria {

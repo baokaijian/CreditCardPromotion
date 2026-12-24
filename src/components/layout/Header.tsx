@@ -1,9 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import clsx from 'clsx';
 import { useFilters } from '../../hooks/useFilters';
+import { useMyCards } from '../../hooks/useMyCards';
 import { ThemeMode } from '../../hooks/useTheme';
 import { REGION_VIEW_LABELS, RegionView } from '../../types/activity';
-import { CheckIcon, CloseIcon, HealthIcon, MoonIcon, SearchIcon, ShareIcon, SunIcon } from '../Icons';
+import { CheckIcon, CloseIcon, CreditCardIcon, HealthIcon, MoonIcon, SearchIcon, ShareIcon, SunIcon } from '../Icons';
 
 interface HeaderProps {
   route: 'dashboard' | 'health';
@@ -23,6 +24,8 @@ export const Header: React.FC<HeaderProps> = ({ route, onNavigate, theme, onTogg
   const setView = useFilters((s) => s.setView);
   const search = useFilters((s) => s.search);
   const setSearch = useFilters((s) => s.setSearch);
+  const myCardsCount = useMyCards((s) => s.cards.length);
+  const setWalletOpen = useMyCards((s) => s.setWalletOpen);
 
   const [inputVal, setInputVal] = useState(search);
   const [copied, setCopied] = useState(false);
@@ -137,6 +140,22 @@ export const Header: React.FC<HeaderProps> = ({ route, onNavigate, theme, onTogg
                 )}
               </div>
             )}
+
+            <button
+              type="button"
+              onClick={() => setWalletOpen(true)}
+              title="管理我的银行卡清单"
+              aria-label="管理我的银行卡清单"
+              className="h-10 sm:h-9 px-2.5 sm:px-3 inline-flex items-center gap-1.5 rounded-[10px] bg-accent/10 text-accent text-xs font-medium hover:bg-accent/15 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            >
+              <CreditCardIcon className="w-4 h-4 sm:w-3.5 sm:h-3.5" />
+              <span className="hidden sm:inline">我的卡包</span>
+              {myCardsCount > 0 && (
+                <span className="num px-1.5 py-0.5 rounded-full bg-accent text-white text-[10px] leading-none">
+                  {myCardsCount}
+                </span>
+              )}
+            </button>
 
             <button
               type="button"

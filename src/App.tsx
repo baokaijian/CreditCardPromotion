@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { DataHealth } from './components/DataHealth';
 import { DetailDrawer } from './components/DetailDrawer';
 import { Header } from './components/layout/Header';
+import { MyCardsModal } from './components/MyCardsModal';
 import { ErrorState, LoadingSkeleton } from './components/States';
 import { useData } from './hooks/useData';
 import { useFilters } from './hooks/useFilters';
@@ -70,6 +71,7 @@ export const App: React.FC = () => {
       </div>
 
       <DetailDrawer banks={banks} />
+      <MyCardsModal banks={banks} activities={activities} />
 
       <footer className="border-t border-black/[0.06] dark:border-white/10 pt-5 safe-pb">
         <div className="max-w-[1360px] mx-auto safe-px sm:px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-faint">

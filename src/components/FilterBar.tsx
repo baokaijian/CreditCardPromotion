@@ -29,6 +29,7 @@ const TIME_PRESETS: Array<{ value: TimePreset; label: string }> = [
 
 const VIEW_MODES: Array<{ value: ViewMode; label: string }> = [
   { value: 'banks', label: '银行汇总' },
+  { value: 'my_cards', label: '适合我的' },
   { value: 'list', label: '全部列表' },
   { value: 'matrix', label: '矩阵' },
   { value: 'charts', label: '图表' },

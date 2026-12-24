@@ -1,12 +1,14 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { loadActivityDetail } from '../hooks/useData';
 import { useFilters } from '../hooks/useFilters';
+import { useMyCards } from '../hooks/useMyCards';
 import {
   buildAppLaunchInfo,
   copyKeywordToClipboard,
   isMobileBrowser,
   launchBankApp,
 } from '../lib/appLauncher';
+import { matchActivityToCards } from '../lib/myCards';
 import { formatAreaLabel } from '../lib/scope';
 import { SCORE_WEIGHT_BREAKDOWN } from '../lib/score';
 import {
@@ -16,6 +18,7 @@ import {
   Bank,
   CAP_PERIOD_LABELS,
   CHANNEL_LABELS,
+  USER_CARD_LEVEL_LABELS,
 } from '../types/activity';
 import { BankBadge, CardBrandBadge, ConfidenceBadge, NewBadge, StatusBadge } from './Badges';
 import {
@@ -42,6 +45,7 @@ type LaunchFeedback =
 export const DetailDrawer: React.FC<DetailDrawerProps> = ({ banks }) => {
   const selected = useFilters((s) => s.selectedActivity);
   const closeDetail = useFilters((s) => s.closeDetail);
+  const myCards = useMyCards((s) => s.cards);
 
   const [detail, setDetail] = useState<Activity | null>(null);
   const [loading, setLoading] = useState(false);
@@ -141,6 +145,11 @@ export const DetailDrawer: React.FC<DetailDrawerProps> = ({ banks }) => {
   const launchInfo = useMemo(
     () => (detail ? buildAppLaunchInfo(detail, bank) : null),
     [detail, bank]
+  );
+
+  const myCardMatch = useMemo(
+    () => (detail && myCards.length > 0 ? matchActivityToCards(detail, myCards) : null),
+    [detail, myCards]
   );
 
   if (!selected) return null;
@@ -459,6 +468,20 @@ export const DetailDrawer: React.FC<DetailDrawerProps> = ({ banks }) => {
                     )}
                   </div>
                 </div>
+
+                {myCardMatch?.matched && (
+                  <div className="rounded-[10px] bg-ok/12 text-[#167934] dark:text-[#5EE07F] px-3 py-2 text-xs flex items-center gap-2">
+                    <CheckIcon className="w-3.5 h-3.5 shrink-0" />
+                    <span>
+                      已匹配您的持卡：
+                      <strong>
+                        {myCardMatch.matchedCards
+                          .map((c) => c.cardName || USER_CARD_LEVEL_LABELS[c.cardLevel])
+                          .join(' / ')}
+                      </strong>
+                    </span>
+                  </div>
+                )}
               </section>
 
               {/* Benefit Card */}

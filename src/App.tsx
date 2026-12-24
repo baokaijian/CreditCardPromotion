@@ -1,0 +1,87 @@
+import React, { useEffect, useState } from 'react';
+import { DataHealth } from './components/DataHealth';
+import { DetailDrawer } from './components/DetailDrawer';
+import { Header } from './components/layout/Header';
+import { ErrorState, LoadingSkeleton } from './components/States';
+import { useData } from './hooks/useData';
+import { useFilters } from './hooks/useFilters';
+import { useTheme } from './hooks/useTheme';
+import { Dashboard } from './pages/Dashboard';
+
+type AppRoute = 'dashboard' | 'health';
+
+function getRouteFromHash(): AppRoute {
+  return window.location.hash === '#/health' ? 'health' : 'dashboard';
+}
+
+export const App: React.FC = () => {
+  const { manifest, activities, banks, loading, error, fromCache, reload } = useData();
+  const { theme, toggleTheme } = useTheme();
+  const openDetail = useFilters((s) => s.openDetail);
+  const [route, setRoute] = useState<AppRoute>(getRouteFromHash);
+
+  useEffect(() => {
+    const onHashChange = () => setRoute(getRouteFromHash());
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
+  const navigate = (next: AppRoute) => {
+    const targetHash = next === 'health' ? '#/health' : '';
+    if (window.location.hash !== targetHash) {
+      window.location.hash = targetHash;
+    }
+    setRoute(next);
+  };
+
+  return (
+    <div className="min-h-screen flex flex-col bg-bg dark:bg-black text-ink dark:text-[#F5F5F7]">
+      <Header
+        route={route}
+        onNavigate={navigate}
+        theme={theme}
+        onToggleTheme={toggleTheme}
+      />
+
+      <div className="flex-1">
+        {loading ? (
+          <LoadingSkeleton />
+        ) : error ? (
+          <ErrorState message={error} onRetry={reload} />
+        ) : route === 'health' ? (
+          <DataHealth
+            manifest={manifest}
+            activities={activities}
+            banks={banks}
+            onInspectActivity={(id, code) => openDetail(id, code)}
+            onBack={() => navigate('dashboard')}
+          />
+        ) : (
+          <Dashboard
+            manifest={manifest}
+            activities={activities}
+            banks={banks}
+            theme={theme}
+            fromCache={fromCache}
+            onOpenHealth={() => navigate('health')}
+          />
+        )}
+      </div>
+
+      <DetailDrawer banks={banks} />
+
+      <footer className="border-t border-black/[0.06] dark:border-white/10 py-5">
+        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-faint">
+          <span className="num">
+            {manifest
+              ? `${manifest.mock ? '示例数据' : '已收录活动'} ${manifest.total_activities} 条，最后更新 ${manifest.last_updated}（版本 ${manifest.version}）`
+              : '信用卡活动统计看板'}
+          </span>
+          <span>不采集个人数据 · 权益分为估算值 · 活动金额、费率与规则以银行官方公告为准</span>
+        </div>
+      </footer>
+    </div>
+  );
+};
+
+export default App;

@@ -1,0 +1,153 @@
+[
+  {
+    "id": "CZBANK-2026-001",
+    "issuer_code": "CZBANK",
+    "issuer_name": "浙商银行",
+    "issuer_tier": "T1",
+    "title": "示例：红利卡全国线上消费2%返现",
+    "title_raw": "【示例公告】红利卡全国线上消费2%返现活动细则",
+    "activity_types": [
+      "cashback",
+      "online"
+    ],
+    "card_products": [
+      "红利信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-11-14",
+    "end_date": "2027-03-14",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "浙商红利卡指定线上快捷支付享2%返现，单月封顶100元",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 2.0,
+      "discount_rate": null,
+      "cap_amount": 100.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 51
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/czbank-2026-001",
+        "published_at": "2026-11-14",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-23"
+    },
+    "tags": [
+      "返现",
+      "浙商"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CZBANK-2026-001：浙商红利卡指定线上快捷支付享2%返现，单月封顶100元。活动周期 2026-11-14 至 2027-03-14。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-11-19T10:00:00+08:00",
+    "updated_at": "2026-12-23T15:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "CZBANK-2026-002",
+    "issuer_code": "CZBANK",
+    "issuer_name": "浙商银行",
+    "issuer_tier": "T1",
+    "title": "示例：浙江地区餐饮商超满100减30",
+    "title_raw": "【示例公告】浙江地区餐饮商超满100减30活动细则",
+    "activity_types": [
+      "threshold_reduction",
+      "dining"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "province",
+    "area_codes": [
+      "330000"
+    ],
+    "exclude_area_codes": [],
+    "start_date": "2026-11-29",
+    "end_date": "2027-01-28",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "浙江省内指定商圈餐饮与商超消费满100元立减30元（全省口径）",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.7,
+      "cap_amount": 60.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 76
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "app",
+      "wechat",
+      "offline"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/czbank-2026-002",
+        "published_at": "2026-11-29",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-23"
+    },
+    "tags": [
+      "浙江专属",
+      "餐饮"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CZBANK-2026-002：浙江省内指定商圈餐饮与商超消费满100元立减30元（全省口径）。活动周期 2026-11-29 至 2027-01-28。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-12-21T10:00:00+08:00",
+    "updated_at": "2026-12-23T15:00:00+08:00",
+    "version": 1
+  }
+]

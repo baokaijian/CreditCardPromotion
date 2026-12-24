@@ -1,0 +1,77 @@
+[
+  {
+    "id": "SCB_CN-2026-001",
+    "issuer_code": "SCB_CN",
+    "issuer_name": "渣打银行（中国）",
+    "issuer_tier": "T3",
+    "title": "示例：渣打臻程海淘返现8%",
+    "title_raw": "【示例公告】渣打臻程海淘返现8%活动细则",
+    "activity_types": [
+      "cashback",
+      "overseas"
+    ],
+    "card_products": [
+      "臻程白金卡"
+    ],
+    "card_brands": [
+      "Visa"
+    ],
+    "target_audience": [
+      "高端",
+      "跨境"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-10-25",
+    "end_date": "2027-03-24",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "渣打臻程信用卡境外线上商户单月满额享8%返现，月封顶500元",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 8.0,
+      "discount_rate": null,
+      "cap_amount": 500.0,
+      "cap_period": "per_month",
+      "threshold_amount": 2000.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 78
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/scb_cn-2026-001",
+        "published_at": "2026-10-25",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "C",
+      "verified": false,
+      "verified_at": null
+    },
+    "tags": [
+      "外资行",
+      "境外"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 SCB_CN-2026-001：渣打臻程信用卡境外线上商户单月满额享8%返现，月封顶500元。活动周期 2026-10-25 至 2027-03-24。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-10-30T10:00:00+08:00",
+    "updated_at": "2026-12-06T15:00:00+08:00",
+    "version": 1
+  }
+]

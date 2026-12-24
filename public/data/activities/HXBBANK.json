@@ -1,0 +1,76 @@
+[
+  {
+    "id": "HXBBANK-2026-001",
+    "issuer_code": "HXBBANK",
+    "issuer_name": "华夏银行",
+    "issuer_tier": "T1",
+    "title": "示例：华夏周二满88减15元",
+    "title_raw": "【示例公告】华夏周二满88减15元活动细则",
+    "activity_types": [
+      "threshold_reduction",
+      "dining"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-12-02",
+    "end_date": "2027-02-10",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "每周二指定口碑商圈餐饮消费满88元立减15元",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.83,
+      "cap_amount": 30.0,
+      "cap_period": "per_month",
+      "threshold_amount": 88.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 79
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/hxbbank-2026-001",
+        "published_at": "2026-12-02",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "tags": [
+      "周二",
+      "餐饮"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 HXBBANK-2026-001：每周二指定口碑商圈餐饮消费满88元立减15元。活动周期 2026-12-02 至 2027-02-10。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-12-04T10:00:00+08:00",
+    "updated_at": "2026-12-08T15:00:00+08:00",
+    "version": 1
+  }
+]

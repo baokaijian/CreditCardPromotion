@@ -1,0 +1,76 @@
+[
+  {
+    "id": "PSBC-2026-001",
+    "issuer_code": "PSBC",
+    "issuer_name": "中国邮政储蓄银行",
+    "issuer_tier": "T1",
+    "title": "示例：悦享周末商超满100减20",
+    "title_raw": "【示例公告】悦享周末商超满100减20活动细则",
+    "activity_types": [
+      "threshold_reduction",
+      "supermarket"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-11-14",
+    "end_date": "2026-12-27",
+    "is_long_term": false,
+    "status": "ending_soon",
+    "summary": "每周六日在指定商超使用云闪付绑定邮储信用卡满100减20元",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.8,
+      "cap_amount": 40.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 79
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "app",
+      "unionpay"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/psbc-2026-001",
+        "published_at": "2026-11-14",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-22"
+    },
+    "tags": [
+      "周末",
+      "商超"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 PSBC-2026-001：每周六日在指定商超使用云闪付绑定邮储信用卡满100减20元。活动周期 2026-11-14 至 2026-12-27。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-11-19T10:00:00+08:00",
+    "updated_at": "2026-12-22T15:00:00+08:00",
+    "version": 1
+  }
+]

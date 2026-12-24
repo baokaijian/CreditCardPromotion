@@ -1,0 +1,248 @@
+{
+  "activity_groups": [
+    {
+      "key": "acquisition",
+      "label": "获客",
+      "types": [
+        "new_card",
+        "first_spend",
+        "referral"
+      ]
+    },
+    {
+      "key": "consumption",
+      "label": "消费",
+      "types": [
+        "cashback",
+        "threshold_reduction",
+        "merchant",
+        "online"
+      ]
+    },
+    {
+      "key": "points",
+      "label": "积分",
+      "types": [
+        "points_multiplier",
+        "points_exchange"
+      ]
+    },
+    {
+      "key": "credit",
+      "label": "信贷",
+      "types": [
+        "installment",
+        "bill",
+        "cash_advance"
+      ]
+    },
+    {
+      "key": "benefit",
+      "label": "权益",
+      "types": [
+        "lounge",
+        "travel",
+        "health",
+        "insurance",
+        "other_benefit"
+      ]
+    },
+    {
+      "key": "scene",
+      "label": "场景",
+      "types": [
+        "dining",
+        "fuel",
+        "supermarket",
+        "transport",
+        "overseas",
+        "entertainment"
+      ]
+    },
+    {
+      "key": "festival",
+      "label": "节日抽奖",
+      "types": [
+        "festival",
+        "lottery"
+      ]
+    },
+    {
+      "key": "other",
+      "label": "其他",
+      "types": [
+        "other"
+      ]
+    }
+  ],
+  "activity_types": {
+    "new_card": {
+      "label": "新户开卡礼",
+      "group": "acquisition"
+    },
+    "first_spend": {
+      "label": "首刷礼",
+      "group": "acquisition"
+    },
+    "referral": {
+      "label": "推荐办卡",
+      "group": "acquisition"
+    },
+    "cashback": {
+      "label": "消费返现",
+      "group": "consumption"
+    },
+    "threshold_reduction": {
+      "label": "满减/立减",
+      "group": "consumption"
+    },
+    "merchant": {
+      "label": "商户专属优惠",
+      "group": "consumption"
+    },
+    "online": {
+      "label": "线上支付优惠",
+      "group": "consumption"
+    },
+    "points_multiplier": {
+      "label": "多倍积分",
+      "group": "points"
+    },
+    "points_exchange": {
+      "label": "积分兑换/抽奖",
+      "group": "points"
+    },
+    "installment": {
+      "label": "分期优惠",
+      "group": "credit"
+    },
+    "bill": {
+      "label": "账单/还款优惠",
+      "group": "credit"
+    },
+    "cash_advance": {
+      "label": "取现优惠",
+      "group": "credit"
+    },
+    "lounge": {
+      "label": "机场/高铁贵宾厅",
+      "group": "benefit"
+    },
+    "travel": {
+      "label": "酒店/接送机/旅游",
+      "group": "benefit"
+    },
+    "health": {
+      "label": "医疗/体检",
+      "group": "benefit"
+    },
+    "insurance": {
+      "label": "保险权益",
+      "group": "benefit"
+    },
+    "other_benefit": {
+      "label": "其他权益",
+      "group": "benefit"
+    },
+    "dining": {
+      "label": "餐饮",
+      "group": "scene"
+    },
+    "fuel": {
+      "label": "加油/充电",
+      "group": "scene"
+    },
+    "supermarket": {
+      "label": "商超",
+      "group": "scene"
+    },
+    "transport": {
+      "label": "出行",
+      "group": "scene"
+    },
+    "overseas": {
+      "label": "境外/海淘",
+      "group": "scene"
+    },
+    "entertainment": {
+      "label": "观影/娱乐",
+      "group": "scene"
+    },
+    "festival": {
+      "label": "节日/生日",
+      "group": "festival"
+    },
+    "lottery": {
+      "label": "抽奖活动",
+      "group": "festival"
+    },
+    "other": {
+      "label": "其他",
+      "group": "other"
+    }
+  },
+  "channels": {
+    "official_site": "信用卡官网",
+    "app": "手机银行 / App",
+    "wechat": "官方微信公众号",
+    "offline": "线下网点 / 商户",
+    "unionpay": "云闪付"
+  },
+  "statuses": {
+    "active": {
+      "label": "进行中",
+      "color": "#34C759"
+    },
+    "ending_soon": {
+      "label": "即将结束",
+      "color": "#FF9F0A"
+    },
+    "upcoming": {
+      "label": "即将开始",
+      "color": "#0A84FF"
+    },
+    "ended": {
+      "label": "已结束",
+      "color": "#86868B"
+    }
+  },
+  "confidence": {
+    "A": {
+      "label": "已核实",
+      "color": "#34C759",
+      "desc": "官方原文 + 人工复核"
+    },
+    "B": {
+      "label": "待复核",
+      "color": "#86868B",
+      "desc": "官方原文，待人工复核"
+    },
+    "C": {
+      "label": "待确认",
+      "color": "#FF9F0A",
+      "desc": "第三方线索，待官方佐证"
+    }
+  },
+  "areas": {
+    "330000": "浙江省",
+    "330100": "杭州市",
+    "330200": "宁波市",
+    "330300": "温州市",
+    "330400": "嘉兴市",
+    "330500": "湖州市",
+    "330600": "绍兴市",
+    "330700": "金华市",
+    "330800": "衢州市",
+    "330900": "舟山市",
+    "331000": "台州市",
+    "331100": "丽水市",
+    "110000": "北京市",
+    "310000": "上海市",
+    "320000": "江苏省",
+    "320100": "南京市",
+    "440000": "广东省",
+    "440100": "广州市",
+    "440300": "深圳市",
+    "510000": "四川省"
+  }
+}

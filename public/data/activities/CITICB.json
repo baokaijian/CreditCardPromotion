@@ -1,0 +1,76 @@
+[
+  {
+    "id": "CITICB-2026-001",
+    "issuer_code": "CITICB",
+    "issuer_name": "中信银行",
+    "issuer_tier": "T1",
+    "title": "示例：9分享兑与9元享看",
+    "title_raw": "【示例公告】9分享兑与9元享看活动细则",
+    "activity_types": [
+      "merchant",
+      "entertainment"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-10-05",
+    "end_date": "2027-04-03",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "月消费达标获权益点，9元购影票或兑换餐饮茶饮代金券",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.7,
+      "cap_amount": 60.0,
+      "cap_period": "per_month",
+      "threshold_amount": 299.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 82
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/citicb-2026-001",
+        "published_at": "2026-10-05",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-22"
+    },
+    "tags": [
+      "商户优惠",
+      "观影"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CITICB-2026-001：月消费达标获权益点，9元购影票或兑换餐饮茶饮代金券。活动周期 2026-10-05 至 2027-04-03。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-10-15T10:00:00+08:00",
+    "updated_at": "2026-12-22T15:00:00+08:00",
+    "version": 1
+  }
+]

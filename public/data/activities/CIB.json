@@ -1,0 +1,78 @@
+[
+  {
+    "id": "CIB-2026-001",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "示例：兴业行悠白酒店接送机权益",
+    "title_raw": "【示例公告】兴业行悠白酒店接送机权益活动细则",
+    "activity_types": [
+      "travel",
+      "lounge"
+    ],
+    "card_products": [
+      "行悠白金卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "高端",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-06-07",
+    "end_date": "2099-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "summary": "行悠白金卡持卡人每年享4次境内机场免费接送机及2晚合作酒店礼遇",
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": null
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/cib-2026-001",
+        "published_at": "2026-06-07",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-21"
+    },
+    "tags": [
+      "商旅",
+      "接送机",
+      "非数值权益"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CIB-2026-001：行悠白金卡持卡人每年享4次境内机场免费接送机及2晚合作酒店礼遇。活动周期 2026-06-07 至 2099-12-31。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-06-17T10:00:00+08:00",
+    "updated_at": "2026-12-21T15:00:00+08:00",
+    "version": 1
+  }
+]

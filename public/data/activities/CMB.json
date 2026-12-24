@@ -1,0 +1,301 @@
+[
+  {
+    "id": "CMB-2026-001",
+    "issuer_code": "CMB",
+    "issuer_name": "招商银行",
+    "issuer_tier": "T1",
+    "title": "示例：周三5折餐饮饭票",
+    "title_raw": "【示例公告】周三5折餐饮饭票活动细则",
+    "activity_types": [
+      "threshold_reduction",
+      "dining"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-07-27",
+    "end_date": "2099-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "summary": "每周三指定餐饮商户5折代金券，单笔最高优惠50元",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.5,
+      "cap_amount": 50.0,
+      "cap_period": "per_txn",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 85
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "app",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/cmb-2026-001",
+        "published_at": "2026-07-27",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-23"
+    },
+    "tags": [
+      "周三",
+      "餐饮"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CMB-2026-001：每周三指定餐饮商户5折代金券，单笔最高优惠50元。活动周期 2026-07-27 至 2099-12-31。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-08-06T10:00:00+08:00",
+    "updated_at": "2026-12-23T15:00:00+08:00",
+    "version": 4
+  },
+  {
+    "id": "CMB-2026-002",
+    "issuer_code": "CMB",
+    "issuer_name": "招商银行",
+    "issuer_tier": "T1",
+    "title": "示例：掌上生活积分兑咖啡盲盒",
+    "title_raw": "【示例公告】掌上生活积分兑咖啡盲盒活动细则",
+    "activity_types": [
+      "points_exchange",
+      "dining"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-12-14",
+    "end_date": "2027-02-12",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "999积分起兑合作连锁咖啡饮品券，每人每周限兑2张",
+    "benefit": {
+      "type": "points",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 30.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
+      "points_multiplier": 2.0,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 45
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/cmb-2026-002",
+        "published_at": "2026-12-14",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "tags": [
+      "积分兑换",
+      "餐饮"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CMB-2026-002：999积分起兑合作连锁咖啡饮品券，每人每周限兑2张。活动周期 2026-12-14 至 2027-02-12。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-12-18T10:00:00+08:00",
+    "updated_at": "2026-12-21T15:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "CMB-2026-003",
+    "issuer_code": "CMB",
+    "issuer_name": "招商银行",
+    "issuer_tier": "T1",
+    "title": "示例：高端白金体检与口腔护理礼遇",
+    "title_raw": "【示例公告】高端白金体检与口腔护理礼遇活动细则",
+    "activity_types": [
+      "health",
+      "other_benefit"
+    ],
+    "card_products": [
+      "经典白",
+      "钻石卡",
+      "无限卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "高端"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-08-26",
+    "end_date": "2027-08-21",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "经典白金卡及以上持卡人享年度免费全面体检1次及洁牙服务",
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": null
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/cmb-2026-003",
+        "published_at": "2026-08-26",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-19"
+    },
+    "tags": [
+      "医疗体检",
+      "非数值权益"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CMB-2026-003：经典白金卡及以上持卡人享年度免费全面体检1次及洁牙服务。活动周期 2026-08-26 至 2027-08-21。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-09-05T10:00:00+08:00",
+    "updated_at": "2026-12-19T15:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "CMB-2026-004",
+    "issuer_code": "CMB",
+    "issuer_name": "招商银行",
+    "issuer_tier": "T1",
+    "title": "示例：秋季餐饮消费返现（已结束）",
+    "title_raw": "【示例公告】秋季餐饮消费返现（已结束）活动细则",
+    "activity_types": [
+      "cashback",
+      "dining"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-08-26",
+    "end_date": "2026-11-19",
+    "is_long_term": false,
+    "status": "ended",
+    "summary": "秋季合作餐饮消费满300元返30元刷卡金（历史已结束样本）",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 10.0,
+      "discount_rate": null,
+      "cap_amount": 90.0,
+      "cap_period": "per_month",
+      "threshold_amount": 300.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 82
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/cmb-2026-004",
+        "published_at": "2026-08-26",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-11-19"
+    },
+    "tags": [
+      "历史活动",
+      "餐饮"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CMB-2026-004：秋季合作餐饮消费满300元返30元刷卡金（历史已结束样本）。活动周期 2026-08-26 至 2026-11-19。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-08-26T10:00:00+08:00",
+    "updated_at": "2026-11-19T15:00:00+08:00",
+    "version": 1
+  }
+]

@@ -1,0 +1,151 @@
+[
+  {
+    "id": "CGB-2026-001",
+    "issuer_code": "CGB",
+    "issuer_name": "广发银行",
+    "issuer_tier": "T1",
+    "title": "示例：发现精彩新户首刷享300元立减金",
+    "title_raw": "【示例公告】发现精彩新户首刷享300元立减金活动细则",
+    "activity_types": [
+      "new_card",
+      "first_spend"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "新户"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-12-09",
+    "end_date": "2027-03-09",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "新户发卡30天内累计消费满3笔每笔满99元赠300元立减金",
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 300.0,
+      "cap_period": "per_year",
+      "threshold_amount": 297.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 300.0,
+      "benefit_score": 71
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/cgb-2026-001",
+        "published_at": "2026-12-09",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-23"
+    },
+    "tags": [
+      "新户礼"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CGB-2026-001：新户发卡30天内累计消费满3笔每笔满99元赠300元立减金。活动周期 2026-12-09 至 2027-03-09。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-12-20T10:00:00+08:00",
+    "updated_at": "2026-12-23T15:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "CGB-2026-002",
+    "issuer_code": "CGB",
+    "issuer_name": "广发银行",
+    "issuer_tier": "T1",
+    "title": "示例：广东地区早茶餐饮满100减25",
+    "title_raw": "【示例公告】广东地区早茶餐饮满100减25活动细则",
+    "activity_types": [
+      "threshold_reduction",
+      "dining"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "province",
+    "area_codes": [
+      "440000"
+    ],
+    "exclude_area_codes": [],
+    "start_date": "2026-11-19",
+    "end_date": "2027-02-17",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "广东省合作早茶酒楼周末满100元立减25元",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.75,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 78
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "app",
+      "offline"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/cgb-2026-002",
+        "published_at": "2026-11-19",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-22"
+    },
+    "tags": [
+      "广东专属",
+      "餐饮"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CGB-2026-002：广东省合作早茶酒楼周末满100元立减25元。活动周期 2026-11-19 至 2027-02-17。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-11-22T10:00:00+08:00",
+    "updated_at": "2026-12-22T15:00:00+08:00",
+    "version": 1
+  }
+]

@@ -1,0 +1,153 @@
+[
+  {
+    "id": "BOC-2026-001",
+    "issuer_code": "BOC",
+    "issuer_name": "中国银行",
+    "issuer_tier": "T1",
+    "title": "示例：境外消费笔笔返现10%",
+    "title_raw": "【示例公告】境外消费笔笔返现10%活动细则",
+    "activity_types": [
+      "cashback",
+      "overseas"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "Visa",
+      "Mastercard",
+      "JCB"
+    ],
+    "target_audience": [
+      "跨境",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-09-25",
+    "end_date": "2027-03-24",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "境外线下及指定海淘商户消费享10%返现，单月封顶600元",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 10.0,
+      "discount_rate": null,
+      "cap_amount": 600.0,
+      "cap_period": "per_month",
+      "threshold_amount": 500.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 89
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/boc-2026-001",
+        "published_at": "2026-09-25",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-21"
+    },
+    "tags": [
+      "境外",
+      "高返现"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 BOC-2026-001：境外线下及指定海淘商户消费享10%返现，单月封顶600元。活动周期 2026-09-25 至 2027-03-24。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-09-30T10:00:00+08:00",
+    "updated_at": "2026-12-21T15:00:00+08:00",
+    "version": 3
+  },
+  {
+    "id": "BOC-2026-002",
+    "issuer_code": "BOC",
+    "issuer_name": "中国银行",
+    "issuer_tier": "T1",
+    "title": "示例：冬日观影立减20元",
+    "title_raw": "【示例公告】冬日观影立减20元活动细则",
+    "activity_types": [
+      "threshold_reduction",
+      "entertainment"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-28",
+    "is_long_term": false,
+    "status": "ending_soon",
+    "summary": "每周五至周日通过指定影票平台购票满50元立减20元",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.6,
+      "cap_amount": 20.0,
+      "cap_period": "per_txn",
+      "threshold_amount": 50.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 78
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/boc-2026-002",
+        "published_at": "2026-11-29",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-23"
+    },
+    "tags": [
+      "观影",
+      "周末"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 BOC-2026-002：每周五至周日通过指定影票平台购票满50元立减20元。活动周期 2026-11-29 至 2026-12-28。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-12-04T10:00:00+08:00",
+    "updated_at": "2026-12-23T15:00:00+08:00",
+    "version": 1
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "HFBANK-2026-001",
+    "issuer_code": "HFBANK",
+    "issuer_name": "恒丰银行",
+    "issuer_tier": "T1",
+    "title": "示例：恒丰推荐好友办卡双人礼",
+    "title_raw": "【示例公告】恒丰推荐好友办卡双人礼活动细则",
+    "activity_types": [
+      "referral",
+      "new_card"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量",
+      "新户"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-12-06",
+    "end_date": "2027-02-04",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "每成功推荐1位新户激活首刷，推荐人享120元商城券，无上限",
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 600.0,
+      "cap_period": "per_year",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 120.0,
+      "benefit_score": 56
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/hfbank-2026-001",
+        "published_at": "2026-12-06",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "tags": [
+      "推荐办卡"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 HFBANK-2026-001：每成功推荐1位新户激活首刷，推荐人享120元商城券，无上限。活动周期 2026-12-06 至 2027-02-04。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-12-09T10:00:00+08:00",
+    "updated_at": "2026-12-20T15:00:00+08:00",
+    "version": 1
+  }
+]

@@ -1,0 +1,382 @@
+[
+  {
+    "id": "ICBC-2026-001",
+    "issuer_code": "ICBC",
+    "issuer_name": "中国工商银行",
+    "issuer_tier": "T1",
+    "title": "示例：爱购消费返现季",
+    "title_raw": "【示例公告】爱购消费返现季活动细则",
+    "activity_types": [
+      "cashback",
+      "online"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-11-09",
+    "end_date": "2027-02-07",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "线上指定支付渠道单笔满200元享6%返现，月封顶120元",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 6.0,
+      "discount_rate": null,
+      "cap_amount": 120.0,
+      "cap_period": "per_month",
+      "threshold_amount": 200.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 67
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/icbc-2026-001",
+        "published_at": "2026-11-09",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-23"
+    },
+    "tags": [
+      "返现",
+      "线上支付"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 ICBC-2026-001：线上指定支付渠道单笔满200元享6%返现，月封顶120元。活动周期 2026-11-09 至 2027-02-07。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-12-21T10:00:00+08:00",
+    "updated_at": "2026-12-23T15:00:00+08:00",
+    "version": 2
+  },
+  {
+    "id": "ICBC-2026-002",
+    "issuer_code": "ICBC",
+    "issuer_name": "中国工商银行",
+    "issuer_tier": "T1",
+    "title": "示例：商旅白金机场贵宾厅礼遇",
+    "title_raw": "【示例公告】商旅白金机场贵宾厅礼遇活动细则",
+    "activity_types": [
+      "lounge",
+      "travel"
+    ],
+    "card_products": [
+      "白金卡",
+      "环球旅行白金"
+    ],
+    "card_brands": [
+      "银联",
+      "Mastercard"
+    ],
+    "target_audience": [
+      "高端",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-06-27",
+    "end_date": "2099-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "summary": "白金卡持卡人享全年不限次境内机场自营贵宾厅权益",
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": null
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/icbc-2026-002",
+        "published_at": "2026-06-27",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-20"
+    },
+    "tags": [
+      "贵宾厅",
+      "非数值权益"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 ICBC-2026-002：白金卡持卡人享全年不限次境内机场自营贵宾厅权益。活动周期 2026-06-27 至 2099-12-31。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-07-27T10:00:00+08:00",
+    "updated_at": "2026-12-20T15:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "ICBC-2026-003",
+    "issuer_code": "ICBC",
+    "issuer_name": "中国工商银行",
+    "issuer_tier": "T1",
+    "title": "示例：浙江片区商户立减（规则标明不含宁波）",
+    "title_raw": "【示例公告】浙江片区商户立减（规则标明不含宁波）活动细则",
+    "activity_types": [
+      "threshold_reduction",
+      "merchant"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "province",
+    "area_codes": [
+      "330000"
+    ],
+    "exclude_area_codes": [
+      "330200"
+    ],
+    "start_date": "2026-12-04",
+    "end_date": "2027-02-02",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "工行浙江省分行联动立减活动（条款显式标注不含宁波地区，用于验证排除优先级）",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.85,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 76
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "app",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/icbc-2026-003",
+        "published_at": "2026-12-04",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-22"
+    },
+    "tags": [
+      "排除边界样本",
+      "浙江"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 ICBC-2026-003：工行浙江省分行联动立减活动（条款显式标注不含宁波地区，用于验证排除优先级）。活动周期 2026-12-04 至 2027-02-02。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-12-06T10:00:00+08:00",
+    "updated_at": "2026-12-22T15:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "ICBC-2026-004",
+    "issuer_code": "ICBC",
+    "issuer_name": "中国工商银行",
+    "issuer_tier": "T1",
+    "title": "示例：工商银行宁波分行专属加油立减",
+    "title_raw": "【示例公告】工商银行宁波分行专属加油立减活动细则",
+    "activity_types": [
+      "threshold_reduction",
+      "fuel"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "车主"
+    ],
+    "area_scope": "branch",
+    "area_codes": [
+      "330200"
+    ],
+    "exclude_area_codes": [],
+    "start_date": "2026-12-09",
+    "end_date": "2027-02-07",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "仅限宁波分行发卡持卡人于宁波合作油站满200元立减25元",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.875,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
+      "threshold_amount": 200.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 72
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "app",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/icbc-2026-004",
+        "published_at": "2026-12-09",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-23"
+    },
+    "tags": [
+      "宁波分行专属",
+      "加油"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 ICBC-2026-004：仅限宁波分行发卡持卡人于宁波合作油站满200元立减25元。活动周期 2026-12-09 至 2027-02-07。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-12-12T10:00:00+08:00",
+    "updated_at": "2026-12-23T15:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "ICBC-2026-005",
+    "issuer_code": "ICBC",
+    "issuer_name": "中国工商银行",
+    "issuer_tier": "T1",
+    "title": "示例：暑期出游机酒满1000减100（已结束）",
+    "title_raw": "【示例公告】暑期出游机酒满1000减100（已结束）活动细则",
+    "activity_types": [
+      "threshold_reduction",
+      "travel"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-07-07",
+    "end_date": "2026-10-05",
+    "is_long_term": false,
+    "status": "ended",
+    "summary": "暑期指定航司及酒店平台消费满1000元立减100元（历史已结束样本）",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.9,
+      "cap_amount": 200.0,
+      "cap_period": "per_year",
+      "threshold_amount": 1000.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 83
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/icbc-2026-005",
+        "published_at": "2026-07-07",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-10-05"
+    },
+    "tags": [
+      "历史活动",
+      "暑期"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 ICBC-2026-005：暑期指定航司及酒店平台消费满1000元立减100元（历史已结束样本）。活动周期 2026-07-07 至 2026-10-05。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-07-07T10:00:00+08:00",
+    "updated_at": "2026-10-05T15:00:00+08:00",
+    "version": 1
+  }
+]

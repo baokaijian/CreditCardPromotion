@@ -1,0 +1,79 @@
+[
+  {
+    "id": "HSBC_CN-2026-001",
+    "issuer_code": "HSBC_CN",
+    "issuer_name": "汇丰银行（中国）",
+    "issuer_tier": "T3",
+    "title": "示例：汇丰中国卓越理财旅行保险权益",
+    "title_raw": "【示例公告】汇丰中国卓越理财旅行保险权益活动细则",
+    "activity_types": [
+      "insurance",
+      "travel"
+    ],
+    "card_products": [
+      "卓越理财旅行卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Mastercard"
+    ],
+    "target_audience": [
+      "高端",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-07-27",
+    "end_date": "2099-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "summary": "使用汇丰中国信用卡支付机票全款享最高300万元航意及延误险",
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": null
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/hsbc_cn-2026-001",
+        "published_at": "2026-07-27",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-20"
+    },
+    "tags": [
+      "保险权益",
+      "外资行",
+      "非数值权益"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 HSBC_CN-2026-001：使用汇丰中国信用卡支付机票全款享最高300万元航意及延误险。活动周期 2026-07-27 至 2099-12-31。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-08-06T10:00:00+08:00",
+    "updated_at": "2026-12-20T15:00:00+08:00",
+    "version": 1
+  }
+]

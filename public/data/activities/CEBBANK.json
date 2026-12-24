@@ -1,0 +1,76 @@
+[
+  {
+    "id": "CEBBANK-2026-001",
+    "issuer_code": "CEBBANK",
+    "issuer_name": "中国光大银行",
+    "issuer_tier": "T1",
+    "title": "示例：阳光惠生活地铁1分钱乘车",
+    "title_raw": "【示例公告】阳光惠生活地铁1分钱乘车活动细则",
+    "activity_types": [
+      "threshold_reduction",
+      "transport"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-10-30",
+    "end_date": "2027-02-27",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "绑定云闪付乘车码享每日1笔最高立减2元出行优惠",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.5,
+      "cap_amount": 40.0,
+      "cap_period": "per_month",
+      "threshold_amount": 2.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 82
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "app",
+      "unionpay"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/cebbank-2026-001",
+        "published_at": "2026-10-30",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-21"
+    },
+    "tags": [
+      "出行",
+      "地铁"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CEBBANK-2026-001：绑定云闪付乘车码享每日1笔最高立减2元出行优惠。活动周期 2026-10-30 至 2027-02-27。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-11-04T10:00:00+08:00",
+    "updated_at": "2026-12-21T15:00:00+08:00",
+    "version": 1
+  }
+]

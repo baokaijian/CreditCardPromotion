@@ -1,0 +1,78 @@
+[
+  {
+    "id": "JHBANK-2026-001",
+    "issuer_code": "JHBANK",
+    "issuer_name": "金华银行",
+    "issuer_tier": "T2",
+    "title": "示例：金华银行超市周末满80减16",
+    "title_raw": "【示例公告】金华银行超市周末满80减16活动细则",
+    "activity_types": [
+      "threshold_reduction",
+      "supermarket"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "city",
+    "area_codes": [
+      "330700"
+    ],
+    "exclude_area_codes": [],
+    "start_date": "2026-12-06",
+    "end_date": "2027-02-07",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "金华市区合作连锁超市周六日满80元立减16元",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.8,
+      "cap_amount": 32.0,
+      "cap_period": "per_month",
+      "threshold_amount": 80.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 73
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "app",
+      "offline"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/jhbank-2026-001",
+        "published_at": "2026-12-06",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-21"
+    },
+    "tags": [
+      "金华专属",
+      "商超"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 JHBANK-2026-001：金华市区合作连锁超市周六日满80元立减16元。活动周期 2026-12-06 至 2027-02-07。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-12-09T10:00:00+08:00",
+    "updated_at": "2026-12-21T15:00:00+08:00",
+    "version": 1
+  }
+]

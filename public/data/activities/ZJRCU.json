@@ -1,0 +1,157 @@
+[
+  {
+    "id": "ZJRCU-2026-001",
+    "issuer_code": "ZJRCU",
+    "issuer_name": "浙江农商联合银行",
+    "issuer_tier": "T2",
+    "title": "示例：丰收信用卡新户首刷满50送88元立减金",
+    "title_raw": "【示例公告】丰收信用卡新户首刷满50送88元立减金活动细则",
+    "activity_types": [
+      "new_card",
+      "first_spend"
+    ],
+    "card_products": [
+      "丰收信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "新户"
+    ],
+    "area_scope": "province",
+    "area_codes": [
+      "330000"
+    ],
+    "exclude_area_codes": [],
+    "start_date": "2026-11-04",
+    "end_date": "2027-03-24",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "浙江农商体系丰收信用卡新户首刷满50元即赠88元微信立减金",
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 88.0,
+      "cap_period": "per_year",
+      "threshold_amount": 50.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 88.0,
+      "benefit_score": 46
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "app",
+      "wechat",
+      "offline"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/zjrcu-2026-001",
+        "published_at": "2026-11-04",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-23"
+    },
+    "tags": [
+      "浙江专属",
+      "丰收卡",
+      "新户礼"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 ZJRCU-2026-001：浙江农商体系丰收信用卡新户首刷满50元即赠88元微信立减金。活动周期 2026-11-04 至 2027-03-24。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-11-14T10:00:00+08:00",
+    "updated_at": "2026-12-23T15:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "ZJRCU-2026-002",
+    "issuer_code": "ZJRCU",
+    "issuer_name": "浙江农商联合银行",
+    "issuer_tier": "T2",
+    "title": "示例：丰收驿站县域商超满60减15",
+    "title_raw": "【示例公告】丰收驿站县域商超满60减15活动细则",
+    "activity_types": [
+      "threshold_reduction",
+      "supermarket"
+    ],
+    "card_products": [
+      "全币种/标准信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "province",
+    "area_codes": [
+      "330000"
+    ],
+    "exclude_area_codes": [],
+    "start_date": "2026-11-19",
+    "end_date": "2026-12-30",
+    "is_long_term": false,
+    "status": "ending_soon",
+    "summary": "浙江省辖内合作县域商超使用丰收互联扫码满60元立减15元",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.75,
+      "cap_amount": 45.0,
+      "cap_period": "per_month",
+      "threshold_amount": 60.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 76
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发卡行官方 App 活动专区报名",
+      "使用指定信用卡完成达标消费",
+      "达标后按规则自动入账或领取权益"
+    ],
+    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "channel": [
+      "app",
+      "offline"
+    ],
+    "sources": [
+      {
+        "name": "信用卡官网",
+        "url": "https://example.com/credit-card-demo/zjrcu-2026-002",
+        "published_at": "2026-11-19",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-22"
+    },
+    "tags": [
+      "浙江专属",
+      "商超",
+      "即将结束"
+    ],
+    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 ZJRCU-2026-002：浙江省辖内合作县域商超使用丰收互联扫码满60元立减15元。活动周期 2026-11-19 至 2026-12-30。每户每月限参与1次，名额有限，以银行官方公告为准",
+    "created_at": "2026-11-24T10:00:00+08:00",
+    "updated_at": "2026-12-22T15:00:00+08:00",
+    "version": 1
+  }
+]

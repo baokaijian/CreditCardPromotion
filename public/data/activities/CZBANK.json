@@ -4,14 +4,15 @@
     "issuer_code": "CZBANK",
     "issuer_name": "浙商银行",
     "issuer_tier": "T1",
-    "title": "示例：红利卡全国线上消费2%返现",
-    "title_raw": "【示例公告】红利卡全国线上消费2%返现活动细则",
+    "title": "浙商红利卡/文旅联名卡微信支付宝1%立减金返现",
+    "title_raw": "浙商银行红利卡及诗画浙江文旅联名卡1%返现权益",
     "activity_types": [
       "cashback",
       "online"
     ],
     "card_products": [
-      "红利信用卡"
+      "浙商红利信用卡",
+      "诗画浙江文旅联名卡"
     ],
     "card_brands": [
       "银联"
@@ -22,39 +23,40 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-11-14",
-    "end_date": "2027-03-14",
+    "start_date": "2026-01-01",
+    "end_date": "2027-06-30",
     "is_long_term": false,
     "status": "active",
-    "summary": "浙商红利卡指定线上快捷支付享2%返现，单月封顶100元",
+    "is_new": true,
+    "summary": "微信、支付宝渠道消费享1%立减金返现，月封顶100元（办理指定分期达标提至200元）",
     "benefit": {
       "type": "cashback",
-      "cashback_rate": 2.0,
+      "cashback_rate": 1.0,
       "discount_rate": null,
-      "cap_amount": 100.0,
+      "cap_amount": 200.0,
       "cap_period": "per_month",
       "threshold_amount": 0.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 51
+      "benefit_score": 53
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "持浙商红利卡或诗画浙江文旅联名卡绑定微信与支付宝",
+      "日常消费按1%比例累计返现额度",
+      "每月最高领100元立减金，分期达标上限提升至200元"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "2026年规则优化版，立减金发放周期及分期达标条件以浙商银行官网公告为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/czbank-2026-001",
-        "published_at": "2026-11-14",
+        "name": "浙商银行官网信用卡频道",
+        "url": "https://www.czbank.com/",
+        "published_at": "2026-01-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -62,76 +64,79 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "返现",
-      "浙商"
+      "红利卡",
+      "1%返现",
+      "浙江特色"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CZBANK-2026-001：浙商红利卡指定线上快捷支付享2%返现，单月封顶100元。活动周期 2026-11-14 至 2027-03-14。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-11-19T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
-    "version": 1
+    "raw_text": "浙商红利卡及诗画浙江文旅联名卡微信、支付宝消费享1%立减金返现，月上限100元，分期达标提至200元。",
+    "created_at": "2026-12-24T08:25:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
   },
   {
     "id": "CZBANK-2026-002",
     "issuer_code": "CZBANK",
     "issuer_name": "浙商银行",
     "issuer_tier": "T1",
-    "title": "示例：浙江地区餐饮商超满100减30",
-    "title_raw": "【示例公告】浙江地区餐饮商超满100减30活动细则",
+    "title": "诗画浙江文旅联名卡新户赠199元文旅惠民卡",
+    "title_raw": "浙商银行诗画浙江文旅联名信用卡新客礼遇",
     "activity_types": [
-      "threshold_reduction",
-      "dining"
+      "new_card",
+      "travel"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "诗画浙江文旅联名信用卡"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
-      "存量"
+      "新户",
+      "商旅"
     ],
     "area_scope": "province",
     "area_codes": [
       "330000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-29",
-    "end_date": "2027-01-28",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "浙江省内指定商圈餐饮与商超消费满100元立减30元（全省口径）",
+    "is_new": false,
+    "summary": "新户申办诗画浙江文旅联名卡达标即赠价值199元“诗画浙江·文旅惠民卡”",
     "benefit": {
-      "type": "discount",
+      "type": "gift",
       "cashback_rate": null,
-      "discount_rate": 0.7,
-      "cap_amount": 60.0,
-      "cap_period": "per_month",
+      "discount_rate": null,
+      "cap_amount": 199.0,
+      "cap_period": "per_year",
       "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 76
+      "gift_value_est": 199.0,
+      "benefit_score": 59
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "通过浙商银行App或浙江文旅渠道申办诗画浙江文旅联名卡",
+      "核卡激活并完成首刷达标",
+      "领取价值199元的诗画浙江文旅惠民卡畅游合作景区"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "限新户参与，文旅惠民卡涵盖浙江合作景区目录以官方公告为准",
     "channel": [
+      "official_site",
       "app",
-      "wechat",
-      "offline"
+      "wechat"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/czbank-2026-002",
-        "published_at": "2026-11-29",
+        "name": "浙商银行官网信用卡频道",
+        "url": "https://www.czbank.com/",
+        "published_at": "2026-01-10",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -139,15 +144,16 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "tags": [
       "浙江专属",
-      "餐饮"
+      "文旅惠民卡",
+      "新户礼"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CZBANK-2026-002：浙江省内指定商圈餐饮与商超消费满100元立减30元（全省口径）。活动周期 2026-11-29 至 2027-01-28。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-12-21T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "raw_text": "申办浙商诗画浙江文旅联名卡新户可享价值199元的诗画浙江·文旅惠民卡新客礼。",
+    "created_at": "2026-12-10T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

@@ -11,6 +11,7 @@
     "test:watch": "vitest",
     "lint": "eslint src tests --ext .ts,.tsx --max-warnings 0",
     "data:build": "python3 scripts/build_data.py",
+    "data:sync": "python3 scripts/daily_sync.py",
     "data:validate": "python3 scripts/validate.py"
   },
   "browserslist": [

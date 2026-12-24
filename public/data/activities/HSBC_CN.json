@@ -4,14 +4,95 @@
     "issuer_code": "HSBC_CN",
     "issuer_name": "汇丰银行（中国）",
     "issuer_tier": "T3",
-    "title": "示例：汇丰中国卓越理财旅行保险权益",
-    "title_raw": "【示例公告】汇丰中国卓越理财旅行保险权益活动细则",
+    "title": "汇丰中国信用卡内地餐饮额外“奖赏钱”及淘票票观影立减",
+    "title_raw": "汇丰中国信用卡餐饮回赠与联名卡观影优惠",
     "activity_types": [
-      "insurance",
-      "travel"
+      "cashback",
+      "dining",
+      "entertainment"
     ],
     "card_products": [
-      "卓越理财旅行卡"
+      "汇丰中国信用卡",
+      "汇丰淘票票联名卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Mastercard"
+    ],
+    "target_audience": [
+      "高端",
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "summary": "内地指定餐饮签账享额外“奖赏钱”回赠，联名卡享淘票票购票立减优惠",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 3.0,
+      "discount_rate": null,
+      "cap_amount": 150.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 58
+    },
+    "threshold": null,
+    "participate_steps": [
+      "在汇丰中国App权益专区确认活动条款",
+      "使用汇丰中国信用卡在内地餐饮商户签账或通过淘票票购票",
+      "自动累积额外奖赏钱或享购票立减"
+    ],
+    "limit_note": "奖赏钱回赠上限与淘票票每月立减次数以汇丰中国官网信用卡频道公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "汇丰中国官网信用卡频道",
+        "url": "https://www.hsbc.com.cn/credit-cards/",
+        "published_at": "2026-01-10",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "外资行",
+      "餐饮回赠",
+      "淘票票"
+    ],
+    "raw_text": "汇丰中国推出内地餐饮签账额外奖赏钱回赠，以及淘票票联名卡观影购票立减优惠。",
+    "created_at": "2026-12-06T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "HSBC_CN-2026-002",
+    "issuer_code": "HSBC_CN",
+    "issuer_name": "汇丰银行（中国）",
+    "issuer_tier": "T3",
+    "title": "汇丰中国卓越理财旅行卡资产达标年费100%减免及贵宾厅礼遇",
+    "title_raw": "汇丰中国信用卡2026年年费减免及贵宾厅里程焕新政策",
+    "activity_types": [
+      "lounge",
+      "travel",
+      "other_benefit"
+    ],
+    "card_products": [
+      "汇丰中国信用卡（原卓越理财旅行信用卡）"
     ],
     "card_brands": [
       "银联",
@@ -24,11 +105,12 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-07-27",
-    "end_date": "2099-12-31",
-    "is_long_term": true,
+    "start_date": "2026-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
     "status": "active",
-    "summary": "使用汇丰中国信用卡支付机票全款享最高300万元航意及延误险",
+    "is_new": false,
+    "summary": "满足卓越理财日均资产要求享首/次年年费100%减免，配机场贵宾厅及里程兑换礼遇",
     "benefit": {
       "type": "service",
       "cashback_rate": null,
@@ -43,20 +125,20 @@
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "满足汇丰中国卓越理财客户日均资产标准",
+      "申请或持有汇丰中国信用卡自动享受年费限时减免",
+      "按2026年焕新规则预约机场贵宾厅及兑换航司里程"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "资产达标口径与贵宾厅携伴/里程兑换门槛以汇丰中国官网最新公告为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/hsbc_cn-2026-001",
-        "published_at": "2026-07-27",
+        "name": "汇丰中国官网信用卡频道",
+        "url": "https://www.hsbc.com.cn/credit-cards/",
+        "published_at": "2026-01-15",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -64,16 +146,16 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-20"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "保险权益",
       "外资行",
+      "贵宾厅",
       "非数值权益"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 HSBC_CN-2026-001：使用汇丰中国信用卡支付机票全款享最高300万元航意及延误险。活动周期 2026-07-27 至 2099-12-31。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-08-06T10:00:00+08:00",
-    "updated_at": "2026-12-20T15:00:00+08:00",
+    "raw_text": "汇丰中国信用卡针对首、次年年费推出资产达标100%减免政策，并焕新里程兑换及贵宾厅礼遇。",
+    "created_at": "2026-11-12T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

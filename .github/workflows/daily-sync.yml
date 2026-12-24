@@ -1,0 +1,59 @@
+name: Daily Credit Card Promotions Sync
+
+on:
+  schedule:
+    # 每日 UTC 00:00（北京时间 08:00）自动执行新活动巡检与过期活动下线
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-promo-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python dependencies
+        run: pip install pydantic
+
+      - name: Run daily promotion sync and auto-offline check
+        run: |
+          python3 scripts/daily_sync.py
+          python3 scripts/validate.py
+
+      - name: Setup Node.js and verify frontend contract tests
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install npm dependencies
+        run: npm ci
+
+      - name: Run Vitest contract & logic tests
+        run: npm run test
+
+      - name: Commit and push updated promotion data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ public/data/
+          if git diff --cached --quiet; then
+            echo "No data changes detected today."
+            exit 0
+          fi
+          TODAY=$(TZ='Asia/Shanghai' date +%Y-%m-%d)
+          git commit -m "chore(data): daily promotion sync ${TODAY}"
+          git push origin main

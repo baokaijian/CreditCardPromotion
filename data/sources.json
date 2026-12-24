@@ -1,0 +1,18 @@
+[
+  { "issuer_code": "ICBC", "name": "工商银行信用卡公告页", "url": "https://www.icbc.com.cn/column/1438058341816746003.html", "area_scope": "national", "area_codes": [] },
+  { "issuer_code": "ABC", "name": "农业银行信用卡优惠页", "url": "https://www.abchina.com/cn/CreditCard/Special02/", "area_scope": "national", "area_codes": [] },
+  { "issuer_code": "BOC", "name": "中国银行信用卡活动页", "url": "https://www.boc.cn/bcservice/bi3/", "area_scope": "national", "area_codes": [] },
+  { "issuer_code": "CCB", "name": "建设银行龙卡信用卡优惠页", "url": "https://creditcard.ccb.com/cn/creditcard/favorable.html", "area_scope": "national", "area_codes": [] },
+  { "issuer_code": "BANKCOMM", "name": "交通银行信用卡优惠页", "url": "https://creditcard.bankcomm.com/content/dam/pc/yhhd/index.html", "area_scope": "national", "area_codes": [] },
+  { "issuer_code": "CMB", "name": "招商银行信用卡活动页", "url": "https://cc.cmbchina.com/", "area_scope": "national", "area_codes": [] },
+  { "issuer_code": "CITICB", "name": "中信银行信用卡优惠页", "url": "https://creditcard.ecitic.com/youhui/", "area_scope": "national", "area_codes": [] },
+  { "issuer_code": "CEBBANK", "name": "光大银行信用卡优惠页", "url": "https://xyk.cebbank.com/cebmms/apply/ps/card-list.htm", "area_scope": "national", "area_codes": [] },
+  { "issuer_code": "CIB", "name": "兴业银行信用卡活动页", "url": "https://creditcard.cib.com.cn/promotion/national/index.html", "area_scope": "national", "area_codes": [] },
+  { "issuer_code": "CMBC", "name": "民生银行信用卡优惠页", "url": "https://creditcard.cmbc.com.cn/", "area_scope": "national", "area_codes": [] },
+  { "issuer_code": "CGB", "name": "广发银行信用卡优惠页", "url": "https://card.cgbchina.com.cn/", "area_scope": "national", "area_codes": [] },
+  { "issuer_code": "PAB", "name": "平安银行信用卡优惠页", "url": "https://creditcard.pingan.com/", "area_scope": "national", "area_codes": [] },
+  { "issuer_code": "CZBANK", "name": "浙商银行信用卡专区", "url": "https://www.czbank.com/", "area_scope": "national", "area_codes": [] },
+  { "issuer_code": "HZBANK", "name": "杭州银行信用卡专区", "url": "https://www.hzbank.com.cn/", "area_scope": "city", "area_codes": ["330100"] },
+  { "issuer_code": "ZJRCU", "name": "浙江农商联合银行丰收信用卡", "url": "https://www.zj96596.com/", "area_scope": "province", "area_codes": ["330000"] },
+  { "issuer_code": "NBCB", "name": "宁波银行信用卡专区", "url": "https://www.nbcb.com.cn/", "area_scope": "national", "area_codes": [] }
+]

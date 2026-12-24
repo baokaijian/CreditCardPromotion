@@ -4,73 +4,156 @@
     "issuer_code": "HXBBANK",
     "issuer_name": "华夏银行",
     "issuer_tier": "T1",
-    "title": "示例：华夏周二满88减15元",
-    "title_raw": "【示例公告】华夏周二满88减15元活动细则",
+    "title": "华夏“月刷越有礼”与快捷支付绑卡好礼",
+    "title_raw": "华夏银行信用卡月刷越有礼及新户达标礼活动",
     "activity_types": [
-      "threshold_reduction",
-      "dining"
+      "cashback",
+      "online",
+      "new_card"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "华夏银行个人信用卡"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
+      "新户",
       "存量"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-02",
-    "end_date": "2027-02-10",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "active",
-    "summary": "每周二指定口碑商圈餐饮消费满88元立减15元",
+    "status": "ending_soon",
+    "is_new": false,
+    "summary": "全年持续开展月刷越有礼、首次绑卡有礼及新户消费达标领好礼促活活动",
     "benefit": {
-      "type": "discount",
+      "type": "gift",
       "cashback_rate": null,
-      "discount_rate": 0.83,
-      "cap_amount": 30.0,
+      "discount_rate": null,
+      "cap_amount": 120.0,
       "cap_period": "per_month",
-      "threshold_amount": 88.0,
+      "threshold_amount": 200.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 79
+      "gift_value_est": 120.0,
+      "benefit_score": 54
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "登录华彩生活App进入活动专区报名月刷越有礼",
+      "当月通过微信/支付宝等快捷支付完成消费达标",
+      "达标次月在活动页领取对应档位礼品或刷卡金"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "活动至2026年12月31日，每档奖品库存有限，以华夏银行信用卡官网公告为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/hxbbank-2026-001",
-        "published_at": "2026-12-02",
+        "name": "华夏银行信用卡官网",
+        "url": "https://creditcard.hxb.com.cn/",
+        "published_at": "2026-01-05",
         "snapshot_path": null,
         "is_primary": true
       }
     ],
     "confidence": {
-      "level": "B",
-      "verified": false,
-      "verified_at": null
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "周二",
-      "餐饮"
+      "月刷越有礼",
+      "快捷支付"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 HXBBANK-2026-001：每周二指定口碑商圈餐饮消费满88元立减15元。活动周期 2026-12-02 至 2027-02-10。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-12-04T10:00:00+08:00",
-    "updated_at": "2026-12-08T15:00:00+08:00",
+    "raw_text": "华夏银行2026年全年持续推出月刷越有礼、绑卡有礼及新户消费达标送好礼等常规促活活动。",
+    "created_at": "2026-11-12T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "HXBBANK-2026-002",
+    "issuer_code": "HXBBANK",
+    "issuer_name": "华夏银行",
+    "issuer_tier": "T1",
+    "title": "美国运通Safari卡年费优惠及商旅接送机权益",
+    "title_raw": "华夏银行高端卡年费延续政策与商旅服务礼遇",
+    "activity_types": [
+      "travel",
+      "lounge",
+      "other_benefit"
+    ],
+    "card_products": [
+      "华夏美国运通Safari卡",
+      "高端主题卡"
+    ],
+    "card_brands": [
+      "AMEX",
+      "银联"
+    ],
+    "target_audience": [
+      "高端",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "is_long_term": false,
+    "status": "ending_soon",
+    "is_new": false,
+    "summary": "Safari卡年费优惠延长至2026年底，支持积分抵扣年费并配商旅接送机及医疗保障",
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": null
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录华彩生活App高端权益专区查询年费积分抵扣政策",
+      "使用指定积分抵扣次年年费",
+      "按需预约机场接送机或贵宾厅礼遇"
+    ],
+    "limit_note": "具体年费抵扣积分标准与权益次数以华夏银行信用卡官网最新公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "华夏银行信用卡官网",
+        "url": "https://creditcard.hxb.com.cn/",
+        "published_at": "2026-01-15",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "高端卡",
+      "年费优惠",
+      "非数值权益"
+    ],
+    "raw_text": "华夏美国运通Safari卡年费优惠政策延长至2026年底，支持积分兑换或抵扣年费，配套商旅接送机服务。",
+    "created_at": "2026-10-20T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

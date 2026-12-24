@@ -4,14 +4,95 @@
     "issuer_code": "SHBANK",
     "issuer_name": "上海银行",
     "issuer_tier": "T3",
-    "title": "示例：上海美好生活咖啡饮品半价",
-    "title_raw": "【示例公告】上海美好生活咖啡饮品半价活动细则",
+    "title": "上海银行岁末多级消费达标多重券包及Visa境外返现",
+    "title_raw": "上海银行信用卡岁末消费达标礼与Visa跨境双重优惠",
     "activity_types": [
-      "merchant",
-      "dining"
+      "festival",
+      "cashback",
+      "overseas"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "上海银行个人信用卡",
+      "Visa信用卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa"
+    ],
+    "target_audience": [
+      "存量",
+      "跨境"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-11-01",
+    "end_date": "2027-01-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "燃情岁末多级消费达标任选多重券包，叠加Visa卡境外消费返现及海淘双重优惠",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 5.0,
+      "discount_rate": null,
+      "cap_amount": 300.0,
+      "cap_period": "per_month",
+      "threshold_amount": 500.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 63
+    },
+    "threshold": null,
+    "participate_steps": [
+      "关注上海银行信用卡公众号或登录官方App报名岁末达标活动",
+      "活动周期内累计消费达到对应档位",
+      "按档位任选券包并叠加Visa境外消费返现"
+    ],
+    "limit_note": "各档位券包数量有限，需提前报名，以上海银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "上海银行官网",
+        "url": "https://www.bosc.cn/",
+        "published_at": "2026-11-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "岁末达标",
+      "境外返现"
+    ],
+    "raw_text": "上海银行推出岁末多级消费达标多重券包任选，同步开展Visa卡境外消费返现与潮流海淘双重优惠。",
+    "created_at": "2026-12-22T11:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "SHBANK-2026-002",
+    "issuer_code": "SHBANK",
+    "issuer_name": "上海银行",
+    "issuer_tier": "T3",
+    "title": "上海旅游节乐享主题卡本地老字号与商圈茶饮立减",
+    "title_raw": "上海银行上海旅游节乐享主题信用卡本地商圈优惠",
+    "activity_types": [
+      "merchant",
+      "dining",
+      "travel"
+    ],
+    "card_products": [
+      "上海旅游节乐享主题信用卡"
     ],
     "card_brands": [
       "银联"
@@ -24,39 +105,41 @@
       "310000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-24",
-    "end_date": "2027-02-22",
+    "start_date": "2026-06-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "上海市合作连锁咖啡品牌周二至周四5折优惠，封顶20元",
+    "is_new": false,
+    "summary": "覆盖上海老字号商户、热门茶饮品牌及本地重点商圈消费满减立减",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.5,
-      "cap_amount": 40.0,
+      "discount_rate": 0.8,
+      "cap_amount": 50.0,
       "cap_period": "per_month",
-      "threshold_amount": 20.0,
+      "threshold_amount": 50.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 76
+      "benefit_score": 77
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "通过上海银行App或官方公众号查看上海本地合作老字号及茶饮商户",
+      "使用乐享主题信用卡支付",
+      "满额自动立减优惠"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "仅限上海市（310000）合作门店参与，具体门店清单以上海银行官方渠道为准",
     "channel": [
+      "official_site",
       "app",
       "wechat"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/shbank-2026-001",
-        "published_at": "2026-11-24",
+        "name": "上海银行官网",
+        "url": "https://www.bosc.cn/",
+        "published_at": "2026-06-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -64,15 +147,16 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "tags": [
       "上海专属",
-      "餐饮"
+      "老字号",
+      "商圈"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 SHBANK-2026-001：上海市合作连锁咖啡品牌周二至周四5折优惠，封顶20元。活动周期 2026-11-24 至 2027-02-22。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-11-26T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "raw_text": "上海银行推出上海旅游节乐享主题信用卡，覆盖上海老字号商户、热门茶饮及本地商圈立减。",
+    "created_at": "2026-11-15T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

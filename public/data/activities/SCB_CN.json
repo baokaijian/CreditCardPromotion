@@ -4,74 +4,79 @@
     "issuer_code": "SCB_CN",
     "issuer_name": "渣打银行（中国）",
     "issuer_tier": "T3",
-    "title": "示例：渣打臻程海淘返现8%",
-    "title_raw": "【示例公告】渣打臻程海淘返现8%活动细则",
+    "title": "渣打中国新客及高端理财达标享IHG优悦会/东航/携程积分礼遇",
+    "title_raw": "渣打银行（中国）2026年新客与白金钻石达标积分及跨境礼遇",
     "activity_types": [
-      "cashback",
-      "overseas"
+      "new_card",
+      "travel",
+      "points_exchange"
     ],
     "card_products": [
-      "臻程白金卡"
+      "渣打白金/钻石卡",
+      "东航/携程联名卡"
     ],
     "card_brands": [
+      "银联",
       "Visa"
     ],
     "target_audience": [
       "高端",
-      "跨境"
+      "商旅"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-10-25",
-    "end_date": "2027-03-24",
+    "start_date": "2026-02-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "渣打臻程信用卡境外线上商户单月满额享8%返现，月封顶500元",
+    "is_new": false,
+    "summary": "新客及白金/钻石理财达标享洲际IHG优悦会、东航、携程积分兑换及全球电汇礼遇",
     "benefit": {
-      "type": "cashback",
-      "cashback_rate": 8.0,
+      "type": "gift",
+      "cashback_rate": null,
       "discount_rate": null,
       "cap_amount": 500.0,
-      "cap_period": "per_month",
-      "threshold_amount": 2000.0,
+      "cap_period": "per_year",
+      "threshold_amount": 1000.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 78
+      "gift_value_est": 500.0,
+      "benefit_score": 87
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "联系渣打中国客户经理或登录官方App了解新客达标礼遇",
+      "在规定周期内完成新客理财或联名卡达标要求",
+      "兑换洲际IHG优悦会、东航或携程积分礼遇"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "适用客群及达标资产/消费要求以渣打中国官网最新条款为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/scb_cn-2026-001",
-        "published_at": "2026-10-25",
+        "name": "渣打银行（中国）官网",
+        "url": "https://www.sc.com/cn/",
+        "published_at": "2026-02-01",
         "snapshot_path": null,
         "is_primary": true
       }
     ],
     "confidence": {
-      "level": "C",
+      "level": "B",
       "verified": false,
       "verified_at": null
     },
     "tags": [
       "外资行",
-      "境外"
+      "IHG",
+      "商旅"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 SCB_CN-2026-001：渣打臻程信用卡境外线上商户单月满额享8%返现，月封顶500元。活动周期 2026-10-25 至 2027-03-24。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-10-30T10:00:00+08:00",
-    "updated_at": "2026-12-06T15:00:00+08:00",
+    "raw_text": "渣打中国2026年推出白金/钻石及理财新客达标礼，涵盖IHG优悦会、京东、东航及携程积分礼遇。",
+    "created_at": "2026-11-10T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

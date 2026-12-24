@@ -1,13 +1,14 @@
 import React, { useMemo } from 'react';
 import clsx from 'clsx';
 import dayjs from 'dayjs';
-import { ActivityIndexItem, Bank, DataManifest } from '../types/activity';
+import { ActivityIndexItem, Bank, DailySyncRecord, DataManifest } from '../types/activity';
 import { BankBadge, ConfidenceBadge } from './Badges';
 
 interface DataHealthProps {
   manifest: DataManifest | null;
   activities: ActivityIndexItem[];
   banks: Bank[];
+  syncLog: DailySyncRecord[];
   onInspectActivity: (id: string, issuerCode: string) => void;
   onBack: () => void;
 }
@@ -22,6 +23,7 @@ export const DataHealth: React.FC<DataHealthProps> = ({
   manifest,
   activities,
   banks,
+  syncLog,
   onInspectActivity,
   onBack,
 }) => {
@@ -139,7 +141,7 @@ export const DataHealth: React.FC<DataHealthProps> = ({
           </h1>
           <p className="mt-1 text-sm text-muted dark:text-[#A1A1A6]">
             数据版本 {manifest?.version ?? '—'} · 生成于 {manifest?.generated_at.slice(0, 16).replace('T', ' ') ?? '—'} ·{' '}
-            {manifest?.mock ? '当前为结构示例数据' : '生产数据'}
+            {manifest?.mock ? '结构示例数据' : '真实银行公开活动数据（每日 08:00 自动巡检更新与过期下线）'}
           </p>
         </div>
         <button
@@ -191,6 +193,57 @@ export const DataHealth: React.FC<DataHealthProps> = ({
           </div>
         </div>
       </div>
+
+      {/* Daily Auto-Sync Log */}
+      <section className="rounded-[18px] bg-bg dark:bg-[#1C1C1E] border border-black/[0.06] dark:border-white/10 shadow-apple dark:shadow-apple-dark p-5">
+        <div className="mb-4">
+          <h2 className="text-sm font-semibold text-ink dark:text-[#F5F5F7]">
+            每日定时任务执行记录（自动更新新活动 · 下线过期活动）
+          </h2>
+          <p className="text-xs text-faint mt-0.5">
+            GitHub Actions 每日北京时间 08:00 自动执行 scripts/daily_sync.py，巡检官网公开活动并将已过期活动自动切换为下线状态
+          </p>
+        </div>
+
+        {syncLog.length === 0 ? (
+          <p className="py-6 text-center text-xs text-faint">暂无历史同步日志</p>
+        ) : (
+          <div className="overflow-x-auto">
+            <table className="w-full text-left border-collapse text-[13px]">
+              <thead>
+                <tr className="border-b border-black/[0.06] dark:border-white/10 text-[11px] text-faint">
+                  <th className="py-2.5 pr-4">执行时间（北京时间）</th>
+                  <th className="py-2.5 px-3 text-right">巡检来源（可达/总数）</th>
+                  <th className="py-2.5 px-3 text-right">新增活动数</th>
+                  <th className="py-2.5 px-3 text-right">本次下线过期</th>
+                  <th className="py-2.5 pl-3 text-right">累计已下线归档</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-black/[0.05] dark:divide-white/[0.07]">
+                {syncLog.slice(0, 10).map((log, idx) => (
+                  <tr key={`${log.last_run_at}-${idx}`}>
+                    <td className="py-2.5 pr-4 num font-medium text-ink dark:text-[#F5F5F7]">
+                      {log.last_run_at.slice(0, 19).replace('T', ' ')}
+                    </td>
+                    <td className="py-2.5 px-3 text-right num text-muted">
+                      {log.reachable_sources} / {log.checked_sources}
+                    </td>
+                    <td className="py-2.5 px-3 text-right num font-semibold text-accent">
+                      +{log.newly_added_ids.length}
+                    </td>
+                    <td className="py-2.5 px-3 text-right num text-muted">
+                      {log.newly_offline_ids.length}
+                    </td>
+                    <td className="py-2.5 pl-3 text-right num text-faint">
+                      {log.total_offline_count}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </section>
 
       {/* Anomaly & Watch List */}
       <section className="rounded-[18px] bg-bg dark:bg-[#1C1C1E] border border-black/[0.06] dark:border-white/10 shadow-apple dark:shadow-apple-dark p-5">

@@ -4,14 +4,15 @@
     "issuer_code": "JXBANK",
     "issuer_name": "嘉兴银行",
     "issuer_tier": "T2",
-    "title": "示例：嘉兴南湖商圈餐饮满100减20",
-    "title_raw": "【示例公告】嘉兴南湖商圈餐饮满100减20活动细则",
+    "title": "嘉兴银行数字人民币及微信银行民生商户支付立减",
+    "title_raw": "嘉兴银行微信银行与手机银行民生消费立减活动",
     "activity_types": [
       "threshold_reduction",
-      "dining"
+      "online",
+      "merchant"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "嘉兴银行个人银行卡/信用卡"
     ],
     "card_brands": [
       "银联"
@@ -24,55 +25,57 @@
       "330400"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-24",
-    "end_date": "2027-02-17",
+    "start_date": "2026-04-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "嘉兴合作餐饮商户每周五六满100元立减20元",
+    "is_new": false,
+    "summary": "嘉兴地区通过数字人民币、手机银行及微信银行在合作民生商户享消费立减",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.8,
-      "cap_amount": 40.0,
+      "discount_rate": 0.85,
+      "cap_amount": 30.0,
       "cap_period": "per_month",
-      "threshold_amount": 100.0,
+      "threshold_amount": 50.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 73
+      "benefit_score": 78
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "关注嘉兴银行官方微信银行或登录手机银行App",
+      "领取当期数字人民币或民生商户立减券",
+      "在嘉兴合作商户扫码消费抵扣"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "活动细则以嘉兴银行官网重要公告及服务热线0573-96528为准",
     "channel": [
+      "official_site",
       "app",
-      "offline"
+      "wechat"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/jxbank-2026-001",
-        "published_at": "2026-11-24",
+        "name": "嘉兴银行官网",
+        "url": "https://www.bojx.com/",
+        "published_at": "2026-04-01",
         "snapshot_path": null,
         "is_primary": true
       }
     ],
     "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-23"
+      "level": "B",
+      "verified": false,
+      "verified_at": null
     },
     "tags": [
       "嘉兴专属",
-      "餐饮"
+      "数字人民币"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 JXBANK-2026-001：嘉兴合作餐饮商户每周五六满100元立减20元。活动周期 2026-11-24 至 2027-02-17。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-11-28T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "raw_text": "嘉兴银行落地数字人民币及零售创新，通过官方微信银行与手机银行发布民生商户支付立减活动。",
+    "created_at": "2026-11-22T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

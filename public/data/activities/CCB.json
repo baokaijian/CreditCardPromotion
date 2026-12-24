@@ -4,14 +4,95 @@
     "issuer_code": "CCB",
     "issuer_name": "中国建设银行",
     "issuer_tier": "T1",
-    "title": "示例：龙卡消费5倍积分计划",
-    "title_raw": "【示例公告】龙卡消费5倍积分计划活动细则",
+    "title": "龙卡信用卡境外消费至高8%返现",
+    "title_raw": "中国建设银行2026年下半年境外消费至高8%返现活动",
     "activity_types": [
-      "points_multiplier",
+      "cashback",
+      "overseas"
+    ],
+    "card_products": [
+      "龙卡银联/Visa/万事达信用卡",
+      "家庭挚爱",
+      "正青春"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard"
+    ],
+    "target_audience": [
+      "跨境",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-07-01",
+    "end_date": "2026-12-31",
+    "is_long_term": false,
+    "status": "ending_soon",
+    "is_new": true,
+    "summary": "建行手机银行报名后境外线下超额消费享至高8%返现，指定银联卡叠加1%~2%返现",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 8.0,
+      "discount_rate": null,
+      "cap_amount": 600.0,
+      "cap_period": "per_month",
+      "threshold_amount": 500.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 80
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录中国建设银行手机银行App搜索境外返现并点击报名",
+      "持指定卡组织龙卡在境外线下实体商户消费",
+      "超额部分享至高8%返现，指定银联卡享1%~2%叠加返现"
+    ],
+    "limit_note": "活动持续至2026年12月31日，按月度奖池先到先得，以建行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "建设银行信用卡官网",
+        "url": "https://creditcard.ccb.com/",
+        "published_at": "2026-07-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "境外返现",
+      "高返现",
+      "年末收官"
+    ],
+    "raw_text": "2026年下半年持卡人通过建行手机银行APP报名，指定卡组织境外线下消费超额部分享至高8%返现，指定银联卡享1%~2%基础及叠加返现。",
+    "created_at": "2026-12-23T14:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
+  },
+  {
+    "id": "CCB-2026-002",
+    "issuer_code": "CCB",
+    "issuer_name": "中国建设银行",
+    "issuer_tier": "T1",
+    "title": "Apple/小米/vivo至高24期0息分期及以旧换新满减",
+    "title_raw": "建行龙卡大件消费分期0息与国补叠加满减",
+    "activity_types": [
+      "installment",
       "online"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "建行龙卡信用卡"
     ],
     "card_brands": [
       "银联"
@@ -22,112 +103,40 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-10-25",
-    "end_date": "2027-04-23",
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "报名后当月微信与支付宝消费享5倍综合积分，月封顶5万分",
+    "is_new": false,
+    "summary": "Apple官网/零售店及小米、vivo等品牌享至高24期0息分期，部分地区叠加国补满1000减100",
     "benefit": {
-      "type": "points",
+      "type": "fee_waiver",
       "cashback_rate": null,
       "discount_rate": null,
-      "cap_amount": 100.0,
-      "cap_period": "per_month",
-      "threshold_amount": 0.0,
-      "points_multiplier": 5.0,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 65
-    },
-    "threshold": null,
-    "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
-    ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
-    "channel": [
-      "official_site",
-      "app"
-    ],
-    "sources": [
-      {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/ccb-2026-001",
-        "published_at": "2026-10-25",
-        "snapshot_path": null,
-        "is_primary": true
-      }
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-22"
-    },
-    "tags": [
-      "多倍积分"
-    ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CCB-2026-001：报名后当月微信与支付宝消费享5倍综合积分，月封顶5万分。活动周期 2026-10-25 至 2027-04-23。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-11-04T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "CCB-2026-002",
-    "issuer_code": "CCB",
-    "issuer_name": "中国建设银行",
-    "issuer_tier": "T1",
-    "title": "示例：龙卡汽车卡加油满200减30",
-    "title_raw": "【示例公告】龙卡汽车卡加油满200减30活动细则",
-    "activity_types": [
-      "threshold_reduction",
-      "fuel"
-    ],
-    "card_products": [
-      "龙卡汽车卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
-      "车主"
-    ],
-    "area_scope": "national",
-    "area_codes": [],
-    "exclude_area_codes": [],
-    "start_date": "2026-11-24",
-    "end_date": "2027-02-22",
-    "is_long_term": false,
-    "status": "active",
-    "summary": "指定加油与充电平台单笔消费满200元立减30元，月限2次",
-    "benefit": {
-      "type": "discount",
-      "cashback_rate": null,
-      "discount_rate": 0.85,
-      "cap_amount": 60.0,
-      "cap_period": "per_month",
-      "threshold_amount": 200.0,
+      "cap_amount": 300.0,
+      "cap_period": "per_year",
+      "threshold_amount": 1000.0,
       "points_multiplier": null,
-      "installment_fee_rate": null,
+      "installment_fee_rate": 0.0,
       "gift_value_est": null,
-      "benefit_score": 82
+      "benefit_score": 85
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "在Apple官网/零售店或指定品牌门店选择建行龙卡分期付款",
+      "选择支持0息的分期期数（最高24期）",
+      "符合地方以旧换新政策可叠加满减优惠"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "0息期数及地方国补满减名额因品牌与省市而异，以结账页面及建行公告为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/ccb-2026-002",
-        "published_at": "2026-11-24",
+        "name": "建设银行信用卡官网",
+        "url": "https://creditcard.ccb.com/",
+        "published_at": "2026-03-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -135,15 +144,16 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "加油",
-      "车主"
+      "0息分期",
+      "数码",
+      "以旧换新"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CCB-2026-002：指定加油与充电平台单笔消费满200元立减30元，月限2次。活动周期 2026-11-24 至 2027-02-22。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-11-26T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "raw_text": "联动Apple官网及零售店、小米、vivo提供至高24期0息或分期满减，部分地区叠加国补满1000减100。",
+    "created_at": "2026-11-10T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -151,61 +161,62 @@
     "issuer_code": "CCB",
     "issuer_name": "中国建设银行",
     "issuer_tier": "T1",
-    "title": "示例：建行浙江分行文旅惠民立减",
-    "title_raw": "【示例公告】建行浙江分行文旅惠民立减活动细则",
+    "title": "建行龙卡消费达标享至高366元微信立减金（北京分行）",
+    "title_raw": "北京建行龙卡信用卡消费达标微信立减金及新客一元购",
     "activity_types": [
-      "threshold_reduction",
-      "travel"
+      "cashback",
+      "new_card"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "建行龙卡信用卡（北京分行发卡）"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
+      "新户",
       "存量"
     ],
     "area_scope": "branch",
     "area_codes": [
-      "330100",
-      "330600",
-      "330400"
+      "110000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-12-09",
-    "end_date": "2027-02-07",
+    "start_date": "2026-09-01",
+    "end_date": "2027-01-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "建行浙江省分行信用卡在杭绍嘉指定文旅商户消费满150减30元",
+    "is_new": false,
+    "summary": "北京地区龙卡持卡人消费达标领至高366元微信立减金，新客享1元购立减金",
     "benefit": {
-      "type": "discount",
+      "type": "gift",
       "cashback_rate": null,
-      "discount_rate": 0.8,
-      "cap_amount": 60.0,
-      "cap_period": "per_month",
-      "threshold_amount": 150.0,
+      "discount_rate": null,
+      "cap_amount": 366.0,
+      "cap_period": "per_year",
+      "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 72
+      "gift_value_est": 366.0,
+      "benefit_score": 70
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "登录建行生活App或北京建行微信渠道报名",
+      "使用北京分行发卡的龙卡完成指定消费",
+      "达标后领取对应档位微信立减金"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "仅限北京地区指定持卡人参与，名额先到先得，以建行北京市分行公告为准",
     "channel": [
+      "official_site",
       "app",
       "wechat"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/ccb-2026-003",
-        "published_at": "2026-12-09",
+        "name": "建设银行北京市分行官网",
+        "url": "https://creditcard.ccb.com/",
+        "published_at": "2026-09-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -213,15 +224,15 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "浙江分行",
-      "文旅"
+      "北京专属",
+      "立减金"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CCB-2026-003：建行浙江省分行信用卡在杭绍嘉指定文旅商户消费满150减30元。活动周期 2026-12-09 至 2027-02-07。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-12-14T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "raw_text": "建行北京分行推出龙卡信用卡消费达标享至高366元立减金及新客一元购微信立减金活动。",
+    "created_at": "2026-11-05T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

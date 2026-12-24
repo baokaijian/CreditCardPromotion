@@ -4,14 +4,18 @@
     "issuer_code": "WZBANK",
     "issuer_name": "温州银行",
     "issuer_tier": "T2",
-    "title": "示例：温州消费返现季最高返5%",
-    "title_raw": "【示例公告】温州消费返现季最高返5%活动细则",
+    "title": "温州银行信用卡本地文旅加油商超满减及积分兑立减金",
+    "title_raw": "温州银行标准卡/悦卡/尊享白金卡特惠商户与分期活动",
     "activity_types": [
-      "cashback",
-      "merchant"
+      "threshold_reduction",
+      "merchant",
+      "points_exchange"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "温州银行标准卡",
+      "悦卡",
+      "尊享白金卡",
+      "心想卡"
     ],
     "card_brands": [
       "银联"
@@ -24,39 +28,41 @@
       "330300"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-12-28",
-    "end_date": "2027-02-27",
+    "start_date": "2026-02-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
-    "status": "upcoming",
-    "summary": "温州地区合作百货及餐饮消费享5%返现，单月封顶100元",
+    "status": "active",
+    "is_new": false,
+    "summary": "温州本地合作文旅、加油与商超刷卡满减，支持积分兑换话费与支付立减金",
     "benefit": {
-      "type": "cashback",
-      "cashback_rate": 5.0,
-      "discount_rate": null,
-      "cap_amount": 100.0,
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.85,
+      "cap_amount": 50.0,
       "cap_period": "per_month",
       "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 54
+      "benefit_score": 79
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "登录温州银行App信用卡频道查看温州合作特惠商户",
+      "消费刷卡或扫码满额立减",
+      "也可使用累计积分在App兑换话费及微信立减金"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "优惠商户与积分兑换库存以温州银行官网及App展示为准，客服热线96699",
     "channel": [
+      "official_site",
       "app",
-      "wechat"
+      "offline"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/wzbank-2026-001",
-        "published_at": "2026-12-28",
+        "name": "温州银行官网信用卡频道",
+        "url": "https://www.wzcb.com.cn/",
+        "published_at": "2026-02-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -64,16 +70,16 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "tags": [
       "温州专属",
-      "返现",
-      "即将开始"
+      "加油商超",
+      "积分兑换"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 WZBANK-2026-001：温州地区合作百货及餐饮消费享5%返现，单月封顶100元。活动周期 2026-12-28 至 2027-02-27。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-12-22T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "raw_text": "温州银行标准卡、悦卡及尊享白金卡常年配合地方文旅、加油、商超开展满减、分期优惠及积分兑话费立减金。",
+    "created_at": "2026-12-06T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

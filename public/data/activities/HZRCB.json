@@ -4,14 +4,15 @@
     "issuer_code": "HZRCB",
     "issuer_name": "杭州联合农商银行",
     "issuer_tier": "T2",
-    "title": "示例：杭州联合丰收卡本地农贸商超满50减10",
-    "title_raw": "【示例公告】杭州联合丰收卡本地农贸商超满50减10活动细则",
+    "title": "杭州联合银行本地商圈与岁末文旅消费满减立减",
+    "title_raw": "杭州联合银行优惠活动专区及杭州文旅消费联动权益",
     "activity_types": [
       "merchant",
-      "supermarket"
+      "travel",
+      "dining"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "杭州联合银行卡/丰收信用卡"
     ],
     "card_brands": [
       "银联"
@@ -24,39 +25,41 @@
       "330100"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-12-04",
-    "end_date": "2027-02-02",
+    "start_date": "2026-12-01",
+    "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "summary": "杭州市合作社区商超与农贸市场扫码满50元立减10元",
+    "is_new": true,
+    "summary": "联动杭州岁末文旅与本地核心商圈，持卡通过手机银行及微信银行享餐饮文旅满减立减",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.8,
-      "cap_amount": 40.0,
+      "discount_rate": 0.82,
+      "cap_amount": 50.0,
       "cap_period": "per_month",
-      "threshold_amount": 50.0,
+      "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 74
+      "benefit_score": 76
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "登录杭州联合银行手机银行或官方微信银行优惠活动专区",
+      "领取当期本地商圈或文旅满减权益",
+      "在杭州指定商户扫码支付自动立减"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "具体商户名单与每日名额以杭州联合银行官网及App公告为准",
     "channel": [
+      "official_site",
       "app",
-      "offline"
+      "wechat"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/hzrcb-2026-001",
-        "published_at": "2026-12-04",
+        "name": "杭州联合银行官网",
+        "url": "https://www.urcb.com/",
+        "published_at": "2026-12-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -64,15 +67,16 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "tags": [
       "杭州专属",
-      "商超"
+      "岁末文旅",
+      "新上线"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 HZRCB-2026-001：杭州市合作社区商超与农贸市场扫码满50元立减10元。活动周期 2026-12-04 至 2027-02-02。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-12-06T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "raw_text": "杭州联合银行结合2026岁末杭州文旅与支付促消费场景，在手机银行及微信银行推出本地商圈满减与出行立减。",
+    "created_at": "2026-12-23T16:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

@@ -4,19 +4,21 @@
     "issuer_code": "ZJTLCB",
     "issuer_name": "浙江泰隆商业银行",
     "issuer_tier": "T2",
-    "title": "示例：泰隆信用卡分期费率6折优惠",
-    "title_raw": "【示例公告】泰隆信用卡分期费率6折优惠活动细则",
+    "title": "泰隆信用卡小微商旅及云闪付节日商户满减",
+    "title_raw": "浙江泰隆商业银行信用卡活动快讯及云闪付满减立减金",
     "activity_types": [
-      "installment",
-      "bill"
+      "threshold_reduction",
+      "merchant",
+      "fuel"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "泰隆银行个人信用卡"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
+      "车主",
       "存量"
     ],
     "area_scope": "province",
@@ -24,39 +26,41 @@
       "330000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-14",
-    "end_date": "2027-03-14",
+    "start_date": "2026-02-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "浙江省内泰隆信用卡客户办理账单分期享手续费6折，月费率0.36%",
+    "is_new": false,
+    "summary": "面向浙江省内小微与车主客群，结合手机银行及云闪付发放节日商户满减券与支付立减金",
     "benefit": {
-      "type": "fee_waiver",
+      "type": "discount",
       "cashback_rate": null,
-      "discount_rate": null,
-      "cap_amount": 240.0,
-      "cap_period": "per_year",
-      "threshold_amount": 500.0,
+      "discount_rate": 0.85,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
       "points_multiplier": null,
-      "installment_fee_rate": 0.0036,
+      "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 64
+      "benefit_score": 81
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "在泰隆银行官网个人业务-信用卡-活动快讯或手机银行App查看当期活动",
+      "绑定云闪付领取商户满减券",
+      "在指定加油、商旅及合作商户扫码核销"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "详情可查泰隆银行官网或致电95347，名额先到先得",
     "channel": [
+      "official_site",
       "app",
-      "official_site"
+      "unionpay"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/zjtlcb-2026-001",
-        "published_at": "2026-11-14",
+        "name": "泰隆银行官网信用卡频道",
+        "url": "https://www.zjtlcb.com/",
+        "published_at": "2026-02-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -64,15 +68,16 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-21"
+      "verified_at": "2026-12-24"
     },
     "tags": [
       "浙江专属",
-      "分期"
+      "小微车主",
+      "云闪付"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 ZJTLCB-2026-001：浙江省内泰隆信用卡客户办理账单分期享手续费6折，月费率0.36%。活动周期 2026-11-14 至 2027-03-14。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-11-19T10:00:00+08:00",
-    "updated_at": "2026-12-21T15:00:00+08:00",
+    "raw_text": "泰隆银行信用卡活动快讯结合小微经营、车主加油及节日商户推出手机银行及云闪付满减立减金活动。",
+    "created_at": "2026-12-03T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

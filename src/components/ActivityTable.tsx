@@ -19,7 +19,7 @@ import {
   SortKey,
 } from '../types/activity';
 import { ActivityCard } from './ActivityCard';
-import { BankBadge, ConfidenceBadge, StatusBadge } from './Badges';
+import { BankBadge, ConfidenceBadge, NewBadge, StatusBadge } from './Badges';
 import { ColumnsIcon, DownloadIcon, InfoIcon } from './Icons';
 import { EmptyState } from './States';
 
@@ -96,6 +96,7 @@ export const ActivityTable: React.FC<ActivityTableProps> = ({
           return (
             <div className="min-w-0 max-w-[340px]">
               <div className="flex items-center gap-2">
+                {item.is_new && <NewBadge />}
                 <span className="font-medium text-ink dark:text-[#F5F5F7] truncate">{item.title}</span>
                 <span className="text-[11px] px-2 py-0.5 rounded-full bg-panel dark:bg-white/10 text-muted dark:text-[#A1A1A6] shrink-0">
                   {primaryType}

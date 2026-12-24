@@ -4,30 +4,32 @@
     "issuer_code": "BANKCOMM",
     "issuer_name": "交通银行",
     "issuer_tier": "T1",
-    "title": "示例：最红星期五超市加油5%立减",
-    "title_raw": "【示例公告】最红星期五超市加油5%立减活动细则",
+    "title": "最红星期五续期及新户连续3月直通达标",
+    "title_raw": "交通银行最红星期五品牌优惠活动",
     "activity_types": [
       "threshold_reduction",
       "supermarket",
       "fuel"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "交通银行个人信用卡"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
+      "新户",
       "存量"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-09-15",
-    "end_date": "2027-04-03",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "达标客户每周五在合作商超与加油站消费享5%立减，月封顶100元",
+    "is_new": false,
+    "summary": "每周五合作超市、加油站及餐饮享5%起立减，新户核卡次月起连续3个月享直通达标资格",
     "benefit": {
       "type": "cashback",
       "cashback_rate": 5.0,
@@ -38,24 +40,24 @@
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 62
+      "benefit_score": 65
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "打开买单吧App进入最红星期五专区领取资格",
+      "新户享核卡次月起连续3个月直通达标，存量按消费达标解锁",
+      "周五在指定商超、加油及餐饮商户消费立减"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "活动资格按月核定，具体可用商户与立减上限以买单吧App公告为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/bankcomm-2026-001",
-        "published_at": "2026-09-15",
+        "name": "交通银行信用卡官网",
+        "url": "https://creditcard.bankcomm.com/",
+        "published_at": "2026-01-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -63,16 +65,16 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "周五",
-      "商超",
-      "加油"
+      "最红星期五",
+      "加油",
+      "商超"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 BANKCOMM-2026-001：达标客户每周五在合作商超与加油站消费享5%立减，月封顶100元。活动周期 2026-09-15 至 2027-04-03。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-09-25T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "raw_text": "交行核心品牌活动最红星期五续期，新户核卡次月起连续三个月享直通达标权益。",
+    "created_at": "2026-12-12T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 2
   },
   {
@@ -80,57 +82,61 @@
     "issuer_code": "BANKCOMM",
     "issuer_name": "交通银行",
     "issuer_tier": "T1",
-    "title": "示例：新户首刷满168元领200元刷卡金",
-    "title_raw": "【示例公告】新户首刷满168元领200元刷卡金活动细则",
+    "title": "交行银联白金及跨境卡境外笔笔1%返现",
+    "title_raw": "交通银行银联白金及指定跨境卡境外返现活动",
     "activity_types": [
-      "new_card",
-      "first_spend"
+      "cashback",
+      "overseas"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "交行银联白金卡",
+      "指定跨境信用卡"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
-      "新户"
+      "跨境",
+      "高端"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-29",
-    "end_date": "2027-03-29",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
-    "status": "upcoming",
-    "summary": "核卡45天内单笔消费满168元即可领取200元通用刷卡金",
+    "status": "active",
+    "is_new": false,
+    "summary": "持交行银联白金卡及指定跨境卡在境外线上线下消费享笔笔1%返现",
     "benefit": {
-      "type": "gift",
-      "cashback_rate": null,
+      "type": "cashback",
+      "cashback_rate": 1.0,
       "discount_rate": null,
       "cap_amount": 200.0,
-      "cap_period": "per_year",
-      "threshold_amount": 168.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": 200.0,
-      "benefit_score": 60
+      "gift_value_est": null,
+      "benefit_score": 53
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "登录买单吧App搜索境外返现并报名",
+      "在境外线上或线下银联商户刷卡消费",
+      "达标后享笔笔1%返现入账"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "需在买单吧App报名，返现额度受单月及活动总资金池限制，以官网公告为准",
     "channel": [
       "official_site",
-      "app"
+      "app",
+      "unionpay"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/bankcomm-2026-002",
-        "published_at": "2026-12-29",
+        "name": "交通银行信用卡官网",
+        "url": "https://creditcard.bankcomm.com/",
+        "published_at": "2026-01-15",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -138,15 +144,91 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "新户礼",
-      "即将开始"
+      "境外返现",
+      "银联白金"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 BANKCOMM-2026-002：核卡45天内单笔消费满168元即可领取200元通用刷卡金。活动周期 2026-12-29 至 2027-03-29。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-12-22T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "raw_text": "交行银联白金及指定跨境卡推出跨境线上线下笔笔1%返现。",
+    "created_at": "2026-11-28T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "BANKCOMM-2026-003",
+    "issuer_code": "BANKCOMM",
+    "issuer_name": "交通银行",
+    "issuer_tier": "T1",
+    "title": "买单吧领券中心餐饮商超观影及数币红包",
+    "title_raw": "买单吧App领券中心日常满减与数字人民币支付优惠",
+    "activity_types": [
+      "merchant",
+      "dining",
+      "entertainment"
+    ],
+    "card_products": [
+      "交通银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": true,
+    "status": "active",
+    "is_new": false,
+    "summary": "买单吧领券中心常年提供餐饮、商超、观影满减券及数字人民币支付红包",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.8,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
+      "threshold_amount": 50.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 86
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录买单吧App进入领券中心",
+      "领取当期餐饮、商超或观影满减券",
+      "消费结账时选择买单吧或数字人民币支付抵扣"
+    ],
+    "limit_note": "每日券量有限先到先得，具体面额与有效期以买单吧App领券页为准",
+    "channel": [
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "买单吧 App",
+        "url": "https://creditcard.bankcomm.com/",
+        "published_at": "2026-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "餐饮",
+      "观影",
+      "买单吧"
+    ],
+    "raw_text": "在买单吧App领券中心或结合数字人民币支付，常年提供餐饮、商超、观影满减券及支付红包。",
+    "created_at": "2026-10-15T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

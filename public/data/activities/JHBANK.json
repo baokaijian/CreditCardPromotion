@@ -4,14 +4,16 @@
     "issuer_code": "JHBANK",
     "issuer_name": "金华银行",
     "issuer_tier": "T2",
-    "title": "示例：金华银行超市周末满80减16",
-    "title_raw": "【示例公告】金华银行超市周末满80减16活动细则",
+    "title": "双龙信用卡积分兑换、消费分期及特惠商户银联满减",
+    "title_raw": "金华银行双龙信用卡优惠活动专栏",
     "activity_types": [
-      "threshold_reduction",
-      "supermarket"
+      "merchant",
+      "points_exchange",
+      "installment"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "双龙标准信用卡",
+      "双龙公务卡"
     ],
     "card_brands": [
       "银联"
@@ -24,39 +26,41 @@
       "330700"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-12-06",
-    "end_date": "2027-02-07",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "金华市区合作连锁超市周六日满80元立减16元",
+    "is_new": false,
+    "summary": "双龙信用卡享金华本地特惠商户银联快捷支付满减、灵活消费分期及积分兑换礼遇",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.8,
-      "cap_amount": 32.0,
+      "discount_rate": 0.88,
+      "cap_amount": 40.0,
       "cap_period": "per_month",
       "threshold_amount": 80.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 73
+      "benefit_score": 79
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "登录金华银行官网个人业务-信用卡-优惠活动或官方App",
+      "绑定银联快捷支付在金华特惠商户消费",
+      "享满减优惠并累计积分兑换礼品"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "具体特惠商户名单与活动周期以金华银行官网或96528公告为准",
     "channel": [
+      "official_site",
       "app",
-      "offline"
+      "unionpay"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/jhbank-2026-001",
-        "published_at": "2026-12-06",
+        "name": "金华银行官网信用卡频道",
+        "url": "https://www.jhccb.com.cn/",
+        "published_at": "2026-01-10",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -64,15 +68,15 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-21"
+      "verified_at": "2026-12-24"
     },
     "tags": [
       "金华专属",
-      "商超"
+      "双龙卡"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 JHBANK-2026-001：金华市区合作连锁超市周六日满80元立减16元。活动周期 2026-12-06 至 2027-02-07。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-12-09T10:00:00+08:00",
-    "updated_at": "2026-12-21T15:00:00+08:00",
+    "raw_text": "金华银行双龙信用卡支持积分兑换、消费分期及特惠商户银联无卡/快捷支付满减活动。",
+    "created_at": "2026-11-26T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

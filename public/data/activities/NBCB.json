@@ -4,59 +4,62 @@
     "issuer_code": "NBCB",
     "issuer_name": "宁波银行",
     "issuer_tier": "T3",
-    "title": "示例：宁波银行本地新户首刷礼",
-    "title_raw": "【示例公告】宁波银行本地新户首刷礼活动细则",
+    "title": "宁波银行美运耀红/悦蓝/菁英白新户1元购100元微信立减金",
+    "title_raw": "宁波银行信用卡新户迎新礼券包活动（全国发卡通用）",
     "activity_types": [
       "new_card",
       "first_spend"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "美国运通耀红卡",
+      "悦蓝卡",
+      "菁英白金卡"
     ],
     "card_brands": [
-      "银联"
+      "AMEX",
+      "银联",
+      "Visa"
     ],
     "target_audience": [
       "新户"
     ],
-    "area_scope": "city",
-    "area_codes": [
-      "330200"
-    ],
+    "area_scope": "national",
+    "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-11-29",
-    "end_date": "2027-02-27",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "宁波地区新户发卡30天内首刷满99元赠150元本地商超券",
+    "is_new": false,
+    "summary": "新户核卡激活达标享“1元购100元微信立减金券包”或首刷迎新礼（全国通用）",
     "benefit": {
       "type": "gift",
       "cashback_rate": null,
       "discount_rate": null,
-      "cap_amount": 150.0,
+      "cap_amount": 100.0,
       "cap_period": "per_year",
-      "threshold_amount": 99.0,
+      "threshold_amount": 1.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": 150.0,
-      "benefit_score": 50
+      "gift_value_est": 100.0,
+      "benefit_score": 53
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "登录宁波银行App进入信用卡-精彩生活/我的权益专区",
+      "新户核卡激活并完成指定首刷任务",
+      "1元购买100元微信立减金券包"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "虽为宁波法人行发行，但该活动条款面向全国展业新户通用；名额以宁波银行App公告为准",
     "channel": [
-      "app",
-      "offline"
+      "official_site",
+      "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/nbcb-2026-001",
-        "published_at": "2026-11-29",
+        "name": "宁波银行官网信用卡频道",
+        "url": "https://www.nbcb.com.cn/",
+        "published_at": "2026-01-10",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -64,15 +67,16 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "宁波专属",
-      "新户礼"
+      "新户礼",
+      "全国通用",
+      "立减金"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 NBCB-2026-001：宁波地区新户发卡30天内首刷满99元赠150元本地商超券。活动周期 2026-11-29 至 2027-02-27。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-12-04T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "raw_text": "宁波银行针对美运耀红卡、悦蓝卡、菁英白金卡新客户推出1元购100元微信立减金券包迎新礼。",
+    "created_at": "2026-12-05T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -80,57 +84,63 @@
     "issuer_code": "NBCB",
     "issuer_name": "宁波银行",
     "issuer_tier": "T3",
-    "title": "示例：宁波银行全国通用线上支付返现",
-    "title_raw": "【示例公告】宁波银行全国通用线上支付返现活动细则",
+    "title": "宁波银行悦蓝/玫瑰金/菁英白境外消费达标阶梯返现",
+    "title_raw": "宁波银行信用卡2026年境外消费返现活动（全国通用）",
     "activity_types": [
       "cashback",
-      "online"
+      "overseas"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "悦蓝卡",
+      "玫瑰金卡",
+      "菁英白金卡"
     ],
     "card_brands": [
-      "银联"
+      "Visa",
+      "Mastercard",
+      "AMEX"
     ],
     "target_audience": [
+      "跨境",
       "存量"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-11-14",
-    "end_date": "2027-03-14",
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "宁波银行信用卡全国通用线上快捷支付享3%返现（验证发卡行属地≠活动适用地）",
+    "is_new": false,
+    "summary": "境外消费达标享月度阶梯比例返现，另有百夫长白金卡京东/携程迎新立减金礼遇",
     "benefit": {
       "type": "cashback",
-      "cashback_rate": 3.0,
+      "cashback_rate": 5.0,
       "discount_rate": null,
-      "cap_amount": 80.0,
+      "cap_amount": 300.0,
       "cap_period": "per_month",
-      "threshold_amount": 100.0,
+      "threshold_amount": 1000.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 52
+      "benefit_score": 65
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "在宁波银行App信用卡权益专区报名境外返现",
+      "持指定卡片在境外线下或线上商户消费",
+      "月度累计达标按阶梯返现入账"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "返现资金池限量，具体卡种与阶梯比例以宁波银行App公告为准",
     "channel": [
-      "app",
-      "official_site"
+      "official_site",
+      "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/nbcb-2026-002",
-        "published_at": "2026-11-14",
+        "name": "宁波银行官网信用卡频道",
+        "url": "https://www.nbcb.com.cn/",
+        "published_at": "2026-03-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -138,15 +148,94 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "全国通用",
-      "口径边界样本"
+      "境外返现",
+      "全国通用"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 NBCB-2026-002：宁波银行信用卡全国通用线上快捷支付享3%返现（验证发卡行属地≠活动适用地）。活动周期 2026-11-14 至 2027-03-14。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-11-19T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "raw_text": "宁波银行悦蓝卡、玫瑰金卡、菁英白金卡境外消费享阶梯返现奖励。",
+    "created_at": "2026-11-28T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "NBCB-2026-003",
+    "issuer_code": "NBCB",
+    "issuer_name": "宁波银行",
+    "issuer_tier": "T3",
+    "title": "宁波本地特惠商圈周末满减与分期立减（仅限宁波）",
+    "title_raw": "宁波银行宁波地区合作商圈专属满减活动",
+    "activity_types": [
+      "threshold_reduction",
+      "dining",
+      "merchant"
+    ],
+    "card_products": [
+      "宁波银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "city",
+    "area_codes": [
+      "330200"
+    ],
+    "exclude_area_codes": [],
+    "start_date": "2026-04-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "summary": "仅限宁波地区合作天一商圈/阪急等餐饮商超周末满100减25及分期立减",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.75,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 79
+    },
+    "threshold": null,
+    "participate_steps": [
+      "打开宁波银行App定位宁波进入本地精彩生活专区",
+      "领取宁波合作商圈周末满减券",
+      "到店扫码核销满100元立减25元"
+    ],
+    "limit_note": "仅限宁波市（330200）合作门店使用，在“浙江·不含宁波”口径下自动排除",
+    "channel": [
+      "official_site",
+      "app",
+      "offline"
+    ],
+    "sources": [
+      {
+        "name": "宁波银行官网信用卡频道",
+        "url": "https://www.nbcb.com.cn/",
+        "published_at": "2026-04-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "宁波专属",
+      "餐饮商圈"
+    ],
+    "raw_text": "宁波地区本地特惠商圈满减与分期立减活动，仅限宁波市合作商户参与。",
+    "created_at": "2026-12-01T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

@@ -4,57 +4,60 @@
     "issuer_code": "CITICB",
     "issuer_name": "中信银行",
     "issuer_tier": "T1",
-    "title": "示例：9分享兑与9元享看",
-    "title_raw": "【示例公告】9分享兑与9元享看活动细则",
+    "title": "Visa卡境外四大场景最高30%返现（月最高300美元）",
+    "title_raw": "中信银行Visa信用卡境外消费笔笔返/高额返/机酒返/留学返",
     "activity_types": [
-      "merchant",
-      "entertainment"
+      "cashback",
+      "overseas",
+      "travel"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "中信银行Visa信用卡"
     ],
     "card_brands": [
-      "银联"
+      "Visa"
     ],
     "target_audience": [
-      "存量"
+      "跨境",
+      "商旅"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-10-05",
-    "end_date": "2027-04-03",
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "月消费达标获权益点，9元购影票或兑换餐饮茶饮代金券",
+    "is_new": true,
+    "summary": "覆盖笔笔返、高额返、机酒返、留学返四大场景，最高30%返现，每户月封顶300美元",
     "benefit": {
-      "type": "discount",
-      "cashback_rate": null,
-      "discount_rate": 0.7,
-      "cap_amount": 60.0,
+      "type": "cashback",
+      "cashback_rate": 10.0,
+      "discount_rate": null,
+      "cap_amount": 2100.0,
       "cap_period": "per_month",
-      "threshold_amount": 299.0,
+      "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 82
+      "benefit_score": 97
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "登录动卡空间App搜索境外返现完成报名",
+      "使用中信Visa信用卡在境外四大场景消费或首绑Apple Pay消费",
+      "达标按场景规则返现至多300美元/月"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "另有万事达卡境外月最高返450美元活动，各场景返现池独立限量，以动卡空间公告为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/citicb-2026-001",
-        "published_at": "2026-10-05",
+        "name": "中信银行信用卡官网",
+        "url": "https://creditcard.ecitic.com/",
+        "published_at": "2026-03-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -62,15 +65,94 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "商户优惠",
-      "观影"
+      "境外返现",
+      "Visa",
+      "高返现"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CITICB-2026-001：月消费达标获权益点，9元购影票或兑换餐饮茶饮代金券。活动周期 2026-10-05 至 2027-04-03。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-10-15T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "raw_text": "中信Visa卡境外笔笔返、高额返、机酒返、留学返四大场景最高返30%，每月最高累积返300美元；万事达卡月最高返450美元。",
+    "created_at": "2026-12-24T08:15:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
+  },
+  {
+    "id": "CITICB-2026-002",
+    "issuer_code": "CITICB",
+    "issuer_name": "中信银行",
+    "issuer_tier": "T1",
+    "title": "推荐新户办卡达标领250元消费立减金",
+    "title_raw": "中信银行信用卡老户推荐达标领立减金活动",
+    "activity_types": [
+      "referral",
+      "new_card"
+    ],
+    "card_products": [
+      "中信银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard"
+    ],
+    "target_audience": [
+      "存量",
+      "新户"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-06-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "summary": "老用户成功邀请新户办卡并达标首刷，可兑换250元消费立减金",
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 250.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 250.0,
+      "benefit_score": 66
+    },
+    "threshold": null,
+    "participate_steps": [
+      "打开动卡空间App生成专属推荐办卡链接",
+      "好友通过链接核卡并在规定期限内完成首刷达标",
+      "推荐人在活动页兑换250元消费立减金"
+    ],
+    "limit_note": "被推荐人须为中信信用卡新户，每月奖励上限与兑换有效期以动卡空间App为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "中信银行信用卡官网",
+        "url": "https://creditcard.ecitic.com/",
+        "published_at": "2026-06-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "推荐办卡",
+      "立减金"
+    ],
+    "raw_text": "中信开展推荐达标领立减金活动，老用户成功邀请新户并达标可兑换250元消费立减金。",
+    "created_at": "2026-11-25T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

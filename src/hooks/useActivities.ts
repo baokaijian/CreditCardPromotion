@@ -11,6 +11,7 @@ export interface KpiMetrics {
   coveredBanks: number;
   targetBanks: number;
   addedThisWeek: number;
+  newCount: number;
   endingSoonCount: number;
   latestUpdatedAt: string | null;
   freshnessDays: number | null;
@@ -30,11 +31,20 @@ export function useActivities(
   const dateTo = useFilters((s) => s.dateTo);
   const minScore = useFilters((s) => s.minScore);
   const search = useFilters((s) => s.search);
+  const onlyNew = useFilters((s) => s.onlyNew);
   const sort = useFilters((s) => s.sort);
 
   const scopedActivities = useMemo(
     () => allActivities.filter((a) => inScope(a, view)),
     [allActivities, view]
+  );
+
+  const newActivitiesInScope = useMemo(
+    () =>
+      scopedActivities
+        .filter((a) => a.is_new && a.status !== 'ended')
+        .sort((a, b) => b.created_at.localeCompare(a.created_at)),
+    [scopedActivities]
   );
 
   const filteredActivities = useMemo(
@@ -50,10 +60,11 @@ export function useActivities(
           dateTo,
           minScore,
           search,
+          onlyNew,
         },
         view
       ),
-    [allActivities, selectedBanks, types, statuses, timePreset, dateFrom, dateTo, minScore, search, view]
+    [allActivities, selectedBanks, types, statuses, timePreset, dateFrom, dateTo, minScore, search, onlyNew, view]
   );
 
   const sortedActivities = useMemo(
@@ -72,9 +83,9 @@ export function useActivities(
       (a) => a.status === 'active' || a.status === 'ending_soon'
     ).length;
     const endingSoonCount = filteredActivities.filter((a) => a.status === 'ending_soon').length;
+    const newCount = nonEnded.filter((a) => a.is_new).length;
     const coveredSet = new Set(nonEnded.map((a) => a.issuer_code));
 
-    // 应覆盖银行分母：T1 + T2（按 PRD 5.4）
     const targetBanks =
       banks.filter((b) => (b.tier === 'T1' || b.tier === 'T2') && b.active).length ||
       (manifest ? manifest.coverage.T1.total + manifest.coverage.T2.total : 30);
@@ -88,7 +99,9 @@ export function useActivities(
         latest = a.updated_at;
       }
     }
-    const freshnessDays = latest ? Math.max(0, dayjs().startOf('day').diff(dayjs(latest).startOf('day'), 'day')) : null;
+    const freshnessDays = latest
+      ? Math.max(0, dayjs().startOf('day').diff(dayjs(latest).startOf('day'), 'day'))
+      : null;
 
     return {
       totalNonEnded: nonEnded.length,
@@ -96,6 +109,7 @@ export function useActivities(
       coveredBanks: coveredSet.size,
       targetBanks,
       addedThisWeek,
+      newCount,
       endingSoonCount,
       latestUpdatedAt: latest,
       freshnessDays,
@@ -104,6 +118,7 @@ export function useActivities(
 
   return {
     scopedActivities,
+    newActivitiesInScope,
     filteredActivities,
     sortedActivities,
     excludedNingboCount,

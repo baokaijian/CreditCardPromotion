@@ -4,57 +4,59 @@
     "issuer_code": "SPDB",
     "issuer_name": "上海浦东发展银行",
     "issuer_tier": "T1",
-    "title": "示例：超6红包消费天天抽",
-    "title_raw": "【示例公告】超6红包消费天天抽活动细则",
+    "title": "万事达卡境外Apple Pay首刷100%返现及笔笔2%返现",
+    "title_raw": "浦发银行万事达卡境外消费返现活动",
     "activity_types": [
-      "lottery",
-      "online"
+      "cashback",
+      "overseas"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "浦发万事达信用卡"
     ],
     "card_brands": [
-      "银联"
+      "Mastercard"
     ],
     "target_audience": [
+      "跨境",
       "存量"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-11-24",
-    "end_date": "2027-01-28",
+    "start_date": "2026-04-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "每日首笔快捷支付满16元获抽奖资格，最高得66元刷卡金",
+    "is_new": false,
+    "summary": "境外Apple Pay首刷享100%返现（至高20元）叠加境外交易笔笔2%返现",
     "benefit": {
-      "type": "gift",
-      "cashback_rate": null,
+      "type": "cashback",
+      "cashback_rate": 2.0,
       "discount_rate": null,
-      "cap_amount": 66.0,
+      "cap_amount": 200.0,
       "cap_period": "per_month",
-      "threshold_amount": 16.0,
+      "threshold_amount": 0.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": 66.0,
-      "benefit_score": 47
+      "gift_value_est": null,
+      "benefit_score": 57
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "在浦大喜奔App报名万事达境外返现活动",
+      "绑定浦发万事达卡至Apple Pay并在境外消费",
+      "首刷享最高20元100%返现，后续笔笔享2%返现"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "首刷与笔笔返名额均有限，以浦发银行信用卡官网及浦大喜奔App公告为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/spdb-2026-001",
-        "published_at": "2026-11-24",
+        "name": "浦发银行信用卡官网",
+        "url": "https://ccc.spdb.com.cn/",
+        "published_at": "2026-04-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -62,15 +64,91 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "抽奖",
-      "日常消费"
+      "境外返现",
+      "Apple Pay"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 SPDB-2026-001：每日首笔快捷支付满16元获抽奖资格，最高得66元刷卡金。活动周期 2026-11-24 至 2027-01-28。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-11-29T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "raw_text": "浦发万事达卡境外Apple Pay首刷100%返现（至高20元）及境外笔笔2%返现，另有银联卡境外笔笔1%返现。",
+    "created_at": "2026-12-10T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "SPDB-2026-002",
+    "issuer_code": "SPDB",
+    "issuer_name": "上海浦东发展银行",
+    "issuer_tier": "T1",
+    "title": "银联车主卡加油/充电85折返现（月最高70元）",
+    "title_raw": "浦发银联车主卡指定加油充电85折优惠活动",
+    "activity_types": [
+      "cashback",
+      "fuel"
+    ],
+    "card_products": [
+      "浦发银联车主信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "车主"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "当月消费达标享指定加油、新能源充电85折返现，每月最高70元刷卡金",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 15.0,
+      "discount_rate": null,
+      "cap_amount": 70.0,
+      "cap_period": "per_month",
+      "threshold_amount": 200.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 86
+    },
+    "threshold": null,
+    "participate_steps": [
+      "持浦发银联车主卡完成当月指定消费门槛",
+      "在浦大喜奔App指定加油或充电合作平台支付",
+      "享85折优惠，每月封顶返70元刷卡金"
+    ],
+    "limit_note": "另有美国运通车主卡开卡礼三选一及月达标领洗车权益，细则以浦大喜奔App为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "浦发银行信用卡官网",
+        "url": "https://ccc.spdb.com.cn/",
+        "published_at": "2026-01-10",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "车主卡",
+      "加油",
+      "充电"
+    ],
+    "raw_text": "浦发银联车主卡达标享指定加油、充电85折优惠，每月最高70元刷卡金。",
+    "created_at": "2026-12-23T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

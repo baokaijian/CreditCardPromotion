@@ -28,7 +28,8 @@ const TIME_PRESETS: Array<{ value: TimePreset; label: string }> = [
 ];
 
 const VIEW_MODES: Array<{ value: ViewMode; label: string }> = [
-  { value: 'list', label: '列表' },
+  { value: 'banks', label: '银行汇总' },
+  { value: 'list', label: '全部列表' },
   { value: 'matrix', label: '矩阵' },
   { value: 'charts', label: '图表' },
   { value: 'timeline', label: '时间轴' },
@@ -64,6 +65,9 @@ export const FilterBar: React.FC<FilterBarProps> = ({ banks, totalMatched }) => 
   const setViewMode = useFilters((s) => s.setViewMode);
   const search = useFilters((s) => s.search);
   const setSearch = useFilters((s) => s.setSearch);
+  const onlyNew = useFilters((s) => s.onlyNew);
+  const toggleOnlyNew = useFilters((s) => s.toggleOnlyNew);
+  const setOnlyNew = useFilters((s) => s.setOnlyNew);
   const resetFilters = useFilters((s) => s.resetFilters);
 
   const [openMenu, setOpenMenu] = useState<OpenDropdown>(null);
@@ -143,6 +147,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({ banks, totalMatched }) => 
     (!isDefaultStatus ? 1 : 0) +
     (timePreset !== 'all' ? 1 : 0) +
     (minScore > 0 ? 1 : 0) +
+    (onlyNew ? 1 : 0) +
     (search.trim() ? 1 : 0);
 
   const btnClass = (active: boolean) =>
@@ -475,6 +480,15 @@ export const FilterBar: React.FC<FilterBarProps> = ({ banks, totalMatched }) => 
             )}
           </div>
 
+          {/* Only New Toggle */}
+          <button
+            type="button"
+            onClick={toggleOnlyNew}
+            className={btnClass(onlyNew)}
+          >
+            <span>仅看新活动</span>
+          </button>
+
           {activeFilterCount > 0 && (
             <button
               type="button"
@@ -495,6 +509,15 @@ export const FilterBar: React.FC<FilterBarProps> = ({ banks, totalMatched }) => 
         >
           <FilterIcon className="w-3.5 h-3.5" />
           <span>筛选</span>
+          {/* Only New Toggle */}
+          <button
+            type="button"
+            onClick={toggleOnlyNew}
+            className={btnClass(onlyNew)}
+          >
+            <span>仅看新活动</span>
+          </button>
+
           {activeFilterCount > 0 && (
             <span className="num px-1.5 py-0.5 rounded-full bg-accent text-white text-[10px]">
               {activeFilterCount}
@@ -609,6 +632,20 @@ export const FilterBar: React.FC<FilterBarProps> = ({ banks, totalMatched }) => 
                 onClick={() => setMinScore(0)}
                 aria-label="清除权益分筛选"
                 className="p-0.5 text-faint hover:text-ink dark:hover:text-white rounded-full"
+              >
+                <CloseIcon className="w-3 h-3" />
+              </button>
+            </span>
+          )}
+
+          {onlyNew && (
+            <span className="inline-flex items-center gap-1 pl-2.5 pr-1.5 py-0.5 rounded-full bg-accent/12 text-xs text-accent font-medium">
+              <span>仅看近 3 天新上线</span>
+              <button
+                type="button"
+                onClick={() => setOnlyNew(false)}
+                aria-label="取消仅看新活动"
+                className="p-0.5 hover:opacity-75 rounded-full"
               >
                 <CloseIcon className="w-3 h-3" />
               </button>

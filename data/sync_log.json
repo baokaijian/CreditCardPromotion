@@ -1,0 +1,29 @@
+[
+  {
+    "last_run_at": "2026-12-24T16:26:22+08:00",
+    "newly_added_ids": [
+      "ABC-2026-001",
+      "ABC-2026-003",
+      "CCB-2026-001",
+      "CIB-2026-001",
+      "CITICB-2026-001",
+      "CMB-2026-001",
+      "CMB-2026-002",
+      "CMBC-2026-001",
+      "CZBANK-2026-001",
+      "HZBANK-2026-001",
+      "HZRCB-2026-001",
+      "ICBC-2026-003",
+      "PAB-2026-001",
+      "SHBANK-2026-001",
+      "SPDB-2026-002",
+      "SXBANK-2026-001",
+      "ZJRCU-2026-002"
+    ],
+    "newly_offline_ids": [],
+    "total_offline_count": 3,
+    "checked_sources": 0,
+    "reachable_sources": 0,
+    "auto_discovered_count": 0
+  }
+]

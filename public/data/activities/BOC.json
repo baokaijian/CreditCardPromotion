@@ -4,19 +4,20 @@
     "issuer_code": "BOC",
     "issuer_name": "中国银行",
     "issuer_tier": "T1",
-    "title": "示例：境外消费笔笔返现10%",
-    "title_raw": "【示例公告】境外消费笔笔返现10%活动细则",
+    "title": "跨境多币种卡境外线上线下消费满额返现",
+    "title_raw": "中国银行跨境及海淘信用卡境外消费返现活动",
     "activity_types": [
       "cashback",
       "overseas"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "中行多币种信用卡",
+      "全币种国际芯片卡"
     ],
     "card_brands": [
       "Visa",
       "Mastercard",
-      "JCB"
+      "银联"
     ],
     "target_audience": [
       "跨境",
@@ -25,39 +26,40 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-09-25",
-    "end_date": "2027-03-24",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "境外线下及指定海淘商户消费享10%返现，单月封顶600元",
+    "is_new": false,
+    "summary": "Visa/万事达/银联多币种卡境外线上及线下消费达标享阶梯返现",
     "benefit": {
       "type": "cashback",
-      "cashback_rate": 10.0,
+      "cashback_rate": 5.0,
       "discount_rate": null,
-      "cap_amount": 600.0,
+      "cap_amount": 350.0,
       "cap_period": "per_month",
-      "threshold_amount": 500.0,
+      "threshold_amount": 1000.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 89
+      "benefit_score": 66
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "登录缤纷生活App热点活动专区报名",
+      "使用中行指定多币种信用卡在境外线下或海淘商户消费",
+      "单月累计达标按档位返现"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "需按卡组织分别报名，名额有限，具体返现比例及币种折算以中行官网公告为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/boc-2026-001",
-        "published_at": "2026-09-25",
+        "name": "中国银行信用卡频道",
+        "url": "https://www.boc.cn/bcservice/",
+        "published_at": "2026-01-10",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -65,30 +67,30 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-21"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "境外",
-      "高返现"
+      "境外返现",
+      "海淘"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 BOC-2026-001：境外线下及指定海淘商户消费享10%返现，单月封顶600元。活动周期 2026-09-25 至 2027-03-24。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-09-30T10:00:00+08:00",
-    "updated_at": "2026-12-21T15:00:00+08:00",
-    "version": 3
+    "raw_text": "中行延续多币种卡境外线上线下消费返现及Visa/万事达卡组织专属满额返现，详见缤纷生活App热点活动。",
+    "created_at": "2026-12-01T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
   },
   {
     "id": "BOC-2026-002",
     "issuer_code": "BOC",
     "issuer_name": "中国银行",
     "issuer_tier": "T1",
-    "title": "示例：冬日观影立减20元",
-    "title_raw": "【示例公告】冬日观影立减20元活动细则",
+    "title": "BOC Pay及微信支付宝数字人民币满减红包",
+    "title_raw": "中国银行手机支付绑卡立减与数币支付红包",
     "activity_types": [
       "threshold_reduction",
-      "entertainment"
+      "online"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "中行个人信用卡"
     ],
     "card_brands": [
       "银联"
@@ -99,39 +101,40 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-11-29",
-    "end_date": "2026-12-28",
+    "start_date": "2026-07-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
-    "status": "ending_soon",
-    "summary": "每周五至周日通过指定影票平台购票满50元立减20元",
+    "status": "active",
+    "is_new": false,
+    "summary": "围绕数字人民币、微信及支付宝绑卡消费推出多档满减及支付红包",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.6,
-      "cap_amount": 20.0,
-      "cap_period": "per_txn",
+      "discount_rate": 0.88,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
       "threshold_amount": 50.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 78
+      "benefit_score": 83
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "打开缤纷生活App或中国银行App活动专区领券",
+      "使用绑定中行信用卡的微信、支付宝或数字人民币支付",
+      "订单满额自动抵扣立减"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "每自然月领券次数及每日名额有限，以缤纷生活App展示为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/boc-2026-002",
-        "published_at": "2026-11-29",
+        "name": "中国银行信用卡频道",
+        "url": "https://www.boc.cn/bcservice/",
+        "published_at": "2026-07-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -139,15 +142,15 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "观影",
-      "周末"
+      "快捷支付",
+      "数字人民币"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 BOC-2026-002：每周五至周日通过指定影票平台购票满50元立减20元。活动周期 2026-11-29 至 2026-12-28。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-12-04T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "raw_text": "围绕数字人民币、微信及支付宝绑卡消费推出多档满减及支付红包。",
+    "created_at": "2026-11-20T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

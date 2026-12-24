@@ -4,14 +4,15 @@
     "issuer_code": "ABC",
     "issuer_name": "中国农业银行",
     "issuer_tier": "T1",
-    "title": "示例：农行月月返现达标礼",
-    "summary": "当月累计消费满3000元享3%返现，单月最高返150元",
+    "title": "农行“天天返现”快捷支付满18元随机返现",
+    "summary": "掌银报名后微信/支付宝/京东单笔满18元享随机刷卡金返现，达标抽至高666元",
     "activity_types": [
       "cashback",
-      "supermarket"
+      "online",
+      "lottery"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "农行个人信用卡"
     ],
     "card_brands": [
       "银联"
@@ -22,21 +23,22 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-04",
-    "end_date": "2027-02-22",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": true,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 3.0,
       "discount_rate": null,
-      "cap_amount": 150.0,
+      "cap_amount": 100.0,
       "cap_period": "per_month",
-      "threshold_amount": 3000.0,
+      "threshold_amount": 18.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 49
+      "benefit_score": 57
     },
     "channel": [
       "official_site",
@@ -45,31 +47,31 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/abc-2026-001",
+    "primary_source_url": "https://www.abchina.com/cn/CreditCard/",
     "tags": [
-      "返现",
-      "商超"
+      "天天返现",
+      "快捷支付"
     ],
-    "created_at": "2026-12-19T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
-    "version": 1
+    "created_at": "2026-12-24T08:30:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 3
   },
   {
     "id": "ABC-2026-002",
     "issuer_code": "ABC",
     "issuer_name": "中国农业银行",
     "issuer_tier": "T1",
-    "title": "示例：账单分期手续费5折",
-    "summary": "办理6期及以上账单分期享分期费率5折优惠，折后月费率0.3%",
+    "title": "银联手机Pay境内消费1%返现",
+    "summary": "使用绑定农行信用卡的银联手机Pay（含Apple Pay）境内NFC消费享1%返现",
     "activity_types": [
-      "installment",
-      "bill"
+      "cashback",
+      "online"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "农行62开头银联信用卡"
     ],
     "card_brands": [
       "银联"
@@ -80,21 +82,82 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-29",
+    "start_date": "2026-10-01",
+    "end_date": "2026-12-31",
     "is_long_term": false,
     "status": "ending_soon",
+    "is_new": false,
     "benefit": {
-      "type": "fee_waiver",
-      "cashback_rate": null,
+      "type": "cashback",
+      "cashback_rate": 1.0,
       "discount_rate": null,
-      "cap_amount": 300.0,
-      "cap_period": "per_year",
-      "threshold_amount": 1000.0,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
       "points_multiplier": null,
-      "installment_fee_rate": 0.003,
+      "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 65
+      "benefit_score": 44
+    },
+    "channel": [
+      "official_site",
+      "app",
+      "unionpay"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.abchina.com/cn/CreditCard/",
+    "tags": [
+      "手机Pay",
+      "返现"
+    ],
+    "created_at": "2026-11-15T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "ABC-2026-003",
+    "issuer_code": "ABC",
+    "issuer_name": "中国农业银行",
+    "issuer_tier": "T1",
+    "title": "电商消费季及银联满5000返20大件满返",
+    "summary": "联动淘宝、京东、抖音、美团开展满减及银联渠道单笔满5000元返20元",
+    "activity_types": [
+      "threshold_reduction",
+      "online"
+    ],
+    "card_products": [
+      "农行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-12-01",
+    "end_date": "2027-02-28",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.96,
+      "cap_amount": 100.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 57
     },
     "channel": [
       "official_site",
@@ -103,16 +166,16 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/abc-2026-002",
+    "primary_source_url": "https://www.abchina.com/cn/CreditCard/",
     "tags": [
-      "分期",
-      "即将结束"
+      "电商满减",
+      "年货节"
     ],
-    "created_at": "2026-12-10T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "created_at": "2026-12-24T08:40:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -120,29 +183,31 @@
     "issuer_code": "BANKCOMM",
     "issuer_name": "交通银行",
     "issuer_tier": "T1",
-    "title": "示例：最红星期五超市加油5%立减",
-    "summary": "达标客户每周五在合作商超与加油站消费享5%立减，月封顶100元",
+    "title": "最红星期五续期及新户连续3月直通达标",
+    "summary": "每周五合作超市、加油站及餐饮享5%起立减，新户核卡次月起连续3个月享直通达标资格",
     "activity_types": [
       "threshold_reduction",
       "supermarket",
       "fuel"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "交通银行个人信用卡"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
+      "新户",
       "存量"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-09-15",
-    "end_date": "2027-04-03",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 5.0,
@@ -153,7 +218,7 @@
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 62
+      "benefit_score": 65
     },
     "channel": [
       "official_site",
@@ -162,17 +227,17 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/bankcomm-2026-001",
+    "primary_source_url": "https://creditcard.bankcomm.com/",
     "tags": [
-      "周五",
-      "商超",
-      "加油"
+      "最红星期五",
+      "加油",
+      "商超"
     ],
-    "created_at": "2026-09-25T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "created_at": "2026-12-12T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 2
   },
   {
@@ -180,57 +245,121 @@
     "issuer_code": "BANKCOMM",
     "issuer_name": "交通银行",
     "issuer_tier": "T1",
-    "title": "示例：新户首刷满168元领200元刷卡金",
-    "summary": "核卡45天内单笔消费满168元即可领取200元通用刷卡金",
+    "title": "交行银联白金及跨境卡境外笔笔1%返现",
+    "summary": "持交行银联白金卡及指定跨境卡在境外线上线下消费享笔笔1%返现",
     "activity_types": [
-      "new_card",
-      "first_spend"
+      "cashback",
+      "overseas"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "交行银联白金卡",
+      "指定跨境信用卡"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
-      "新户"
+      "跨境",
+      "高端"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-29",
-    "end_date": "2027-03-29",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
-    "status": "upcoming",
+    "status": "active",
+    "is_new": false,
     "benefit": {
-      "type": "gift",
-      "cashback_rate": null,
+      "type": "cashback",
+      "cashback_rate": 1.0,
       "discount_rate": null,
       "cap_amount": 200.0,
-      "cap_period": "per_year",
-      "threshold_amount": 168.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": 200.0,
-      "benefit_score": 60
+      "gift_value_est": null,
+      "benefit_score": 53
     },
     "channel": [
       "official_site",
+      "app",
+      "unionpay"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.bankcomm.com/",
+    "tags": [
+      "境外返现",
+      "银联白金"
+    ],
+    "created_at": "2026-11-28T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "BANKCOMM-2026-003",
+    "issuer_code": "BANKCOMM",
+    "issuer_name": "交通银行",
+    "issuer_tier": "T1",
+    "title": "买单吧领券中心餐饮商超观影及数币红包",
+    "summary": "买单吧领券中心常年提供餐饮、商超、观影满减券及数字人民币支付红包",
+    "activity_types": [
+      "merchant",
+      "dining",
+      "entertainment"
+    ],
+    "card_products": [
+      "交通银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": true,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.8,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
+      "threshold_amount": 50.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 86
+    },
+    "channel": [
       "app"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/bankcomm-2026-002",
+    "primary_source_url": "https://creditcard.bankcomm.com/",
     "tags": [
-      "新户礼",
-      "即将开始"
+      "餐饮",
+      "观影",
+      "买单吧"
     ],
-    "created_at": "2026-12-22T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "created_at": "2026-10-15T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -238,19 +367,23 @@
     "issuer_code": "BJBANK",
     "issuer_name": "北京银行",
     "issuer_tier": "T3",
-    "title": "示例：北京京彩商圈消费满200减40",
-    "summary": "北京市朝阳、海淀合作商圈餐饮购物满200元立减40元",
+    "title": "北京银行“掌上京彩”新户绑卡立减及美团点评满减",
+    "summary": "掌上京彩App领新户开卡绑卡立减金，联动美团、大众点评享餐饮消费满减与积分抵扣",
     "activity_types": [
+      "new_card",
       "threshold_reduction",
       "dining"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "万事达标准白金卡",
+      "北京银行银联卡"
     ],
     "card_brands": [
-      "银联"
+      "银联",
+      "Mastercard"
     ],
     "target_audience": [
+      "新户",
       "存量"
     ],
     "area_scope": "city",
@@ -258,194 +391,82 @@
       "110000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-29",
-    "end_date": "2027-02-17",
+    "start_date": "2026-02-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.8,
+      "discount_rate": 0.82,
       "cap_amount": 80.0,
       "cap_period": "per_month",
-      "threshold_amount": 200.0,
+      "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 76
+      "benefit_score": 81
     },
     "channel": [
-      "app",
-      "offline"
+      "official_site",
+      "app"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/bjbank-2026-001",
+    "primary_source_url": "https://www.bankofbeijing.com.cn/",
     "tags": [
-      "北京专属"
+      "北京专属",
+      "美团点评",
+      "新户礼"
     ],
-    "created_at": "2026-12-04T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "created_at": "2026-12-02T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
-    "id": "BOC-2026-001",
-    "issuer_code": "BOC",
-    "issuer_name": "中国银行",
-    "issuer_tier": "T1",
-    "title": "示例：境外消费笔笔返现10%",
-    "summary": "境外线下及指定海淘商户消费享10%返现，单月封顶600元",
+    "id": "BJBANK-2026-002",
+    "issuer_code": "BJBANK",
+    "issuer_name": "北京银行",
+    "issuer_tier": "T3",
+    "title": "北京银行银联境外最高2%返现及乐驾卡车主洗车代驾权益",
+    "summary": "银联卡境外消费最高享2%返现，乐驾卡达标享加油多倍积分、洗车、代驾及接送机兑换",
     "activity_types": [
       "cashback",
-      "overseas"
+      "overseas",
+      "fuel"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "乐驾卡",
+      "北京银行银联信用卡"
     ],
     "card_brands": [
-      "Visa",
-      "Mastercard",
-      "JCB"
+      "银联"
     ],
     "target_audience": [
-      "跨境",
-      "商旅"
+      "车主",
+      "跨境"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-09-25",
-    "end_date": "2027-03-24",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "cashback",
-      "cashback_rate": 10.0,
+      "cashback_rate": 2.0,
       "discount_rate": null,
-      "cap_amount": 600.0,
+      "cap_amount": 200.0,
       "cap_period": "per_month",
-      "threshold_amount": 500.0,
+      "threshold_amount": 100.0,
       "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 89
-    },
-    "channel": [
-      "official_site",
-      "app"
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-21"
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/boc-2026-001",
-    "tags": [
-      "境外",
-      "高返现"
-    ],
-    "created_at": "2026-09-30T10:00:00+08:00",
-    "updated_at": "2026-12-21T15:00:00+08:00",
-    "version": 3
-  },
-  {
-    "id": "BOC-2026-002",
-    "issuer_code": "BOC",
-    "issuer_name": "中国银行",
-    "issuer_tier": "T1",
-    "title": "示例：冬日观影立减20元",
-    "summary": "每周五至周日通过指定影票平台购票满50元立减20元",
-    "activity_types": [
-      "threshold_reduction",
-      "entertainment"
-    ],
-    "card_products": [
-      "全币种/标准信用卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
-      "存量"
-    ],
-    "area_scope": "national",
-    "area_codes": [],
-    "exclude_area_codes": [],
-    "start_date": "2026-11-29",
-    "end_date": "2026-12-28",
-    "is_long_term": false,
-    "status": "ending_soon",
-    "benefit": {
-      "type": "discount",
-      "cashback_rate": null,
-      "discount_rate": 0.6,
-      "cap_amount": 20.0,
-      "cap_period": "per_txn",
-      "threshold_amount": 50.0,
-      "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 78
-    },
-    "channel": [
-      "official_site",
-      "app"
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-23"
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/boc-2026-002",
-    "tags": [
-      "观影",
-      "周末"
-    ],
-    "created_at": "2026-12-04T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "BOHAIBANK-2026-001",
-    "issuer_code": "BOHAIBANK",
-    "issuer_name": "渤海银行",
-    "issuer_tier": "T1",
-    "title": "示例：渤海信用卡生日月3倍积分",
-    "summary": "持卡人生日当月计积分消费享3倍积分奖励，最高赠3万分",
-    "activity_types": [
-      "points_multiplier",
-      "festival"
-    ],
-    "card_products": [
-      "全币种/标准信用卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
-      "存量"
-    ],
-    "area_scope": "national",
-    "area_codes": [],
-    "exclude_area_codes": [],
-    "start_date": "2026-09-25",
-    "end_date": "2027-09-20",
-    "is_long_term": false,
-    "status": "active",
-    "benefit": {
-      "type": "points",
-      "cashback_rate": null,
-      "discount_rate": null,
-      "cap_amount": 60.0,
-      "cap_period": "per_year",
-      "threshold_amount": 0.0,
-      "points_multiplier": 3.0,
       "installment_fee_rate": null,
       "gift_value_est": null,
       "benefit_score": 54
@@ -457,31 +478,95 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-18"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/bohaibank-2026-001",
+    "primary_source_url": "https://www.bankofbeijing.com.cn/",
     "tags": [
-      "生日月",
-      "多倍积分"
+      "境外返现",
+      "乐驾卡",
+      "车主"
     ],
-    "created_at": "2026-10-05T10:00:00+08:00",
-    "updated_at": "2026-12-18T15:00:00+08:00",
+    "created_at": "2026-11-18T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
-    "id": "CCB-2026-001",
-    "issuer_code": "CCB",
-    "issuer_name": "中国建设银行",
+    "id": "BOC-2026-001",
+    "issuer_code": "BOC",
+    "issuer_name": "中国银行",
     "issuer_tier": "T1",
-    "title": "示例：龙卡消费5倍积分计划",
-    "summary": "报名后当月微信与支付宝消费享5倍综合积分，月封顶5万分",
+    "title": "跨境多币种卡境外线上线下消费满额返现",
+    "summary": "Visa/万事达/银联多币种卡境外线上及线下消费达标享阶梯返现",
     "activity_types": [
-      "points_multiplier",
+      "cashback",
+      "overseas"
+    ],
+    "card_products": [
+      "中行多币种信用卡",
+      "全币种国际芯片卡"
+    ],
+    "card_brands": [
+      "Visa",
+      "Mastercard",
+      "银联"
+    ],
+    "target_audience": [
+      "跨境",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 5.0,
+      "discount_rate": null,
+      "cap_amount": 350.0,
+      "cap_period": "per_month",
+      "threshold_amount": 1000.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 66
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.boc.cn/bcservice/",
+    "tags": [
+      "境外返现",
+      "海淘"
+    ],
+    "created_at": "2026-12-01T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
+  },
+  {
+    "id": "BOC-2026-002",
+    "issuer_code": "BOC",
+    "issuer_name": "中国银行",
+    "issuer_tier": "T1",
+    "title": "BOC Pay及微信支付宝数字人民币满减红包",
+    "summary": "围绕数字人民币、微信及支付宝绑卡消费推出多档满减及支付红包",
+    "activity_types": [
+      "threshold_reduction",
       "online"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "中行个人信用卡"
     ],
     "card_brands": [
       "银联"
@@ -492,19 +577,79 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-10-25",
-    "end_date": "2027-04-23",
+    "start_date": "2026-07-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
-      "type": "points",
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.88,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
+      "threshold_amount": 50.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 83
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.boc.cn/bcservice/",
+    "tags": [
+      "快捷支付",
+      "数字人民币"
+    ],
+    "created_at": "2026-11-20T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "BOHAIBANK-2026-001",
+    "issuer_code": "BOHAIBANK",
+    "issuer_name": "渤海银行",
+    "issuer_tier": "T1",
+    "title": "渤海信用卡账单分期与消费分期多档费率折扣",
+    "summary": "手机银行办理账单分期与消费分期享多档分期利率优惠折扣",
+    "activity_types": [
+      "installment",
+      "bill"
+    ],
+    "card_products": [
+      "渤海银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-07-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "fee_waiver",
       "cashback_rate": null,
       "discount_rate": null,
-      "cap_amount": 100.0,
-      "cap_period": "per_month",
-      "threshold_amount": 0.0,
-      "points_multiplier": 5.0,
-      "installment_fee_rate": null,
+      "cap_amount": 300.0,
+      "cap_period": "per_year",
+      "threshold_amount": 500.0,
+      "points_multiplier": null,
+      "installment_fee_rate": 0.0045,
       "gift_value_est": null,
       "benefit_score": 65
     },
@@ -515,55 +660,62 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/ccb-2026-001",
+    "primary_source_url": "https://www.cbhb.com.cn/",
     "tags": [
-      "多倍积分"
+      "分期优惠",
+      "账单分期"
     ],
-    "created_at": "2026-11-04T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "created_at": "2026-11-20T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
-    "id": "CCB-2026-002",
+    "id": "CCB-2026-001",
     "issuer_code": "CCB",
     "issuer_name": "中国建设银行",
     "issuer_tier": "T1",
-    "title": "示例：龙卡汽车卡加油满200减30",
-    "summary": "指定加油与充电平台单笔消费满200元立减30元，月限2次",
+    "title": "龙卡信用卡境外消费至高8%返现",
+    "summary": "建行手机银行报名后境外线下超额消费享至高8%返现，指定银联卡叠加1%~2%返现",
     "activity_types": [
-      "threshold_reduction",
-      "fuel"
+      "cashback",
+      "overseas"
     ],
     "card_products": [
-      "龙卡汽车卡"
+      "龙卡银联/Visa/万事达信用卡",
+      "家庭挚爱",
+      "正青春"
     ],
     "card_brands": [
-      "银联"
+      "银联",
+      "Visa",
+      "Mastercard"
     ],
     "target_audience": [
-      "车主"
+      "跨境",
+      "商旅"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-11-24",
-    "end_date": "2027-02-22",
+    "start_date": "2026-07-01",
+    "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "active",
+    "status": "ending_soon",
+    "is_new": true,
     "benefit": {
-      "type": "discount",
-      "cashback_rate": null,
-      "discount_rate": 0.85,
-      "cap_amount": 60.0,
+      "type": "cashback",
+      "cashback_rate": 8.0,
+      "discount_rate": null,
+      "cap_amount": 600.0,
       "cap_period": "per_month",
-      "threshold_amount": 200.0,
+      "threshold_amount": 500.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 82
+      "benefit_score": 80
     },
     "channel": [
       "official_site",
@@ -572,16 +724,77 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/ccb-2026-002",
+    "primary_source_url": "https://creditcard.ccb.com/",
     "tags": [
-      "加油",
-      "车主"
+      "境外返现",
+      "高返现",
+      "年末收官"
     ],
-    "created_at": "2026-11-26T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "created_at": "2026-12-23T14:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
+  },
+  {
+    "id": "CCB-2026-002",
+    "issuer_code": "CCB",
+    "issuer_name": "中国建设银行",
+    "issuer_tier": "T1",
+    "title": "Apple/小米/vivo至高24期0息分期及以旧换新满减",
+    "summary": "Apple官网/零售店及小米、vivo等品牌享至高24期0息分期，部分地区叠加国补满1000减100",
+    "activity_types": [
+      "installment",
+      "online"
+    ],
+    "card_products": [
+      "建行龙卡信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "fee_waiver",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 300.0,
+      "cap_period": "per_year",
+      "threshold_amount": 1000.0,
+      "points_multiplier": null,
+      "installment_fee_rate": 0.0,
+      "gift_value_est": null,
+      "benefit_score": 85
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.ccb.com/",
+    "tags": [
+      "0息分期",
+      "数码",
+      "以旧换新"
+    ],
+    "created_at": "2026-11-10T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -589,61 +802,62 @@
     "issuer_code": "CCB",
     "issuer_name": "中国建设银行",
     "issuer_tier": "T1",
-    "title": "示例：建行浙江分行文旅惠民立减",
-    "summary": "建行浙江省分行信用卡在杭绍嘉指定文旅商户消费满150减30元",
+    "title": "建行龙卡消费达标享至高366元微信立减金（北京分行）",
+    "summary": "北京地区龙卡持卡人消费达标领至高366元微信立减金，新客享1元购立减金",
     "activity_types": [
-      "threshold_reduction",
-      "travel"
+      "cashback",
+      "new_card"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "建行龙卡信用卡（北京分行发卡）"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
+      "新户",
       "存量"
     ],
     "area_scope": "branch",
     "area_codes": [
-      "330100",
-      "330600",
-      "330400"
+      "110000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-12-09",
-    "end_date": "2027-02-07",
+    "start_date": "2026-09-01",
+    "end_date": "2027-01-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
-      "type": "discount",
+      "type": "gift",
       "cashback_rate": null,
-      "discount_rate": 0.8,
-      "cap_amount": 60.0,
-      "cap_period": "per_month",
-      "threshold_amount": 150.0,
+      "discount_rate": null,
+      "cap_amount": 366.0,
+      "cap_period": "per_year",
+      "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 72
+      "gift_value_est": 366.0,
+      "benefit_score": 70
     },
     "channel": [
+      "official_site",
       "app",
       "wechat"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/ccb-2026-003",
+    "primary_source_url": "https://creditcard.ccb.com/",
     "tags": [
-      "浙江分行",
-      "文旅"
+      "北京专属",
+      "立减金"
     ],
-    "created_at": "2026-12-14T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "created_at": "2026-11-05T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -651,97 +865,42 @@
     "issuer_code": "CEBBANK",
     "issuer_name": "中国光大银行",
     "issuer_tier": "T1",
-    "title": "示例：阳光惠生活地铁1分钱乘车",
-    "summary": "绑定云闪付乘车码享每日1笔最高立减2元出行优惠",
+    "title": "Visa福主题卡首刷礼及境外至高10%返现",
+    "summary": "聚焦留学与跨境客群，享新户首刷礼、境外线上线下消费至高10%返现及国际救援保障",
     "activity_types": [
-      "threshold_reduction",
-      "transport"
+      "cashback",
+      "overseas",
+      "new_card"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "光大Visa福主题信用卡"
     ],
     "card_brands": [
-      "银联"
+      "Visa"
     ],
     "target_audience": [
-      "存量"
-    ],
-    "area_scope": "national",
-    "area_codes": [],
-    "exclude_area_codes": [],
-    "start_date": "2026-10-30",
-    "end_date": "2027-02-27",
-    "is_long_term": false,
-    "status": "active",
-    "benefit": {
-      "type": "discount",
-      "cashback_rate": null,
-      "discount_rate": 0.5,
-      "cap_amount": 40.0,
-      "cap_period": "per_month",
-      "threshold_amount": 2.0,
-      "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 82
-    },
-    "channel": [
-      "app",
-      "unionpay"
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-21"
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/cebbank-2026-001",
-    "tags": [
-      "出行",
-      "地铁"
-    ],
-    "created_at": "2026-11-04T10:00:00+08:00",
-    "updated_at": "2026-12-21T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "CGB-2026-001",
-    "issuer_code": "CGB",
-    "issuer_name": "广发银行",
-    "issuer_tier": "T1",
-    "title": "示例：发现精彩新户首刷享300元立减金",
-    "summary": "新户发卡30天内累计消费满3笔每笔满99元赠300元立减金",
-    "activity_types": [
-      "new_card",
-      "first_spend"
-    ],
-    "card_products": [
-      "全币种/标准信用卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
+      "跨境",
       "新户"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-09",
-    "end_date": "2027-03-09",
+    "start_date": "2026-05-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
-      "type": "gift",
-      "cashback_rate": null,
+      "type": "cashback",
+      "cashback_rate": 10.0,
       "discount_rate": null,
-      "cap_amount": 300.0,
-      "cap_period": "per_year",
-      "threshold_amount": 297.0,
+      "cap_amount": 500.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": 300.0,
-      "benefit_score": 71
+      "gift_value_est": null,
+      "benefit_score": 91
     },
     "channel": [
       "official_site",
@@ -750,30 +909,33 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/cgb-2026-001",
+    "primary_source_url": "https://xyk.cebbank.com/",
     "tags": [
-      "新户礼"
+      "境外返现",
+      "留学",
+      "首刷礼"
     ],
-    "created_at": "2026-12-20T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "created_at": "2026-12-18T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
-    "id": "CGB-2026-002",
-    "issuer_code": "CGB",
-    "issuer_name": "广发银行",
+    "id": "CEBBANK-2026-002",
+    "issuer_code": "CEBBANK",
+    "issuer_name": "中国光大银行",
     "issuer_tier": "T1",
-    "title": "示例：广东地区早茶餐饮满100减25",
-    "summary": "广东省合作早茶酒楼周末满100元立减25元",
+    "title": "支付宝/京东/美团/淘宝满减及分期至高立减200元",
+    "summary": "支付宝、京东、美团、淘宝支付享满减优惠，办理平台分期享随机立减最高200元",
     "activity_types": [
       "threshold_reduction",
-      "dining"
+      "online",
+      "installment"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "光大银行个人信用卡"
     ],
     "card_brands": [
       "银联"
@@ -781,74 +943,138 @@
     "target_audience": [
       "存量"
     ],
-    "area_scope": "province",
-    "area_codes": [
-      "440000"
-    ],
+    "area_scope": "national",
+    "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-11-19",
-    "end_date": "2027-02-17",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.75,
-      "cap_amount": 50.0,
+      "discount_rate": 0.9,
+      "cap_amount": 200.0,
       "cap_period": "per_month",
       "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 78
+      "benefit_score": 90
     },
     "channel": [
-      "app",
-      "offline"
+      "official_site",
+      "app"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/cgb-2026-002",
+    "primary_source_url": "https://xyk.cebbank.com/",
     "tags": [
-      "广东专属",
-      "餐饮"
+      "电商满减",
+      "分期立减"
     ],
-    "created_at": "2026-11-22T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "created_at": "2026-12-08T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
-    "id": "CIB-2026-001",
-    "issuer_code": "CIB",
-    "issuer_name": "兴业银行",
+    "id": "CGB-2026-001",
+    "issuer_code": "CGB",
+    "issuer_name": "广发银行",
     "issuer_tier": "T1",
-    "title": "示例：兴业行悠白酒店接送机权益",
-    "summary": "行悠白金卡持卡人每年享4次境内机场免费接送机及2晚合作酒店礼遇",
+    "title": "广发Huawei Card笔笔返现及车主加油充电返现",
+    "summary": "Huawei Pay及线上快捷消费享笔笔随机返现、分期返现及车主加油充电返现",
     "activity_types": [
-      "travel",
-      "lounge"
+      "cashback",
+      "fuel",
+      "online"
     ],
     "card_products": [
-      "行悠白金卡"
+      "广发Huawei Card信用卡"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
-      "高端",
+      "年轻/校园",
+      "车主"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 5.0,
+      "discount_rate": null,
+      "cap_amount": 100.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 68
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://card.cgbchina.com.cn/",
+    "tags": [
+      "Huawei Card",
+      "笔笔返现",
+      "加油"
+    ],
+    "created_at": "2026-12-05T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
+  },
+  {
+    "id": "CGB-2026-002",
+    "issuer_code": "CGB",
+    "issuer_name": "广发银行",
+    "issuer_tier": "T1",
+    "title": "广发U选信用卡“权益金”兑换商旅餐饮健身权益",
+    "summary": "首年免年费消费滚动免次年，达标获“权益金”可自由兑换商旅、餐饮与健身权益",
+    "activity_types": [
+      "other_benefit",
+      "dining",
+      "travel"
+    ],
+    "card_products": [
+      "广发U选信用卡金卡",
+      "U选白金畅享版"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量",
       "商旅"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-06-07",
-    "end_date": "2099-12-31",
-    "is_long_term": true,
+    "start_date": "2026-04-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "service",
       "cashback_rate": null,
@@ -868,32 +1094,94 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-21"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/cib-2026-001",
+    "primary_source_url": "https://card.cgbchina.com.cn/",
     "tags": [
-      "商旅",
-      "接送机",
+      "U选卡",
+      "权益金",
       "非数值权益"
     ],
-    "created_at": "2026-06-17T10:00:00+08:00",
-    "updated_at": "2026-12-21T15:00:00+08:00",
+    "created_at": "2026-11-22T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
-    "id": "CITICB-2026-001",
-    "issuer_code": "CITICB",
-    "issuer_name": "中信银行",
+    "id": "CGB-2026-003",
+    "issuer_code": "CGB",
+    "issuer_name": "广发银行",
     "issuer_tier": "T1",
-    "title": "示例：9分享兑与9元享看",
-    "summary": "月消费达标获权益点，9元购影票或兑换餐饮茶饮代金券",
+    "title": "广发Visa冠名巡回演唱会（广州站）达标赢门票抽奖（已结束）",
+    "summary": "广发Visa卡达标消费赢巡回演唱会（广州站）门票抽奖（活动已到期自动下线）",
     "activity_types": [
-      "merchant",
-      "entertainment"
+      "entertainment",
+      "lottery"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "广发Visa信用卡"
+    ],
+    "card_brands": [
+      "Visa"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "province",
+    "area_codes": [
+      "440000"
+    ],
+    "exclude_area_codes": [],
+    "start_date": "2026-08-01",
+    "end_date": "2026-10-31",
+    "is_long_term": false,
+    "status": "ended",
+    "is_new": false,
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": null
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-11-01"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://card.cgbchina.com.cn/",
+    "tags": [
+      "历史下线",
+      "文娱"
+    ],
+    "created_at": "2026-08-01T10:00:00+08:00",
+    "updated_at": "2026-11-01T10:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "CIB-2026-001",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "兴业达标笔笔返（单笔满18元最高刮2026元刷卡金）",
+    "summary": "单笔消费满18元即可在兴业生活App刮0.18元~2026元随机刷卡金/满减券，月限30次",
+    "activity_types": [
+      "cashback",
+      "lottery",
+      "online"
+    ],
+    "card_products": [
+      "兴业银行个人信用卡主卡"
     ],
     "card_brands": [
       "银联"
@@ -904,21 +1192,22 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-10-05",
-    "end_date": "2027-04-03",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "active",
+    "status": "ending_soon",
+    "is_new": true,
     "benefit": {
-      "type": "discount",
-      "cashback_rate": null,
-      "discount_rate": 0.7,
-      "cap_amount": 60.0,
+      "type": "cashback",
+      "cashback_rate": 4.0,
+      "discount_rate": null,
+      "cap_amount": 150.0,
       "cap_period": "per_month",
-      "threshold_amount": 299.0,
+      "threshold_amount": 18.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 82
+      "benefit_score": 63
     },
     "channel": [
       "official_site",
@@ -927,16 +1216,263 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/citicb-2026-001",
+    "primary_source_url": "https://creditcard.cib.com.cn/",
     "tags": [
-      "商户优惠",
-      "观影"
+      "笔笔返",
+      "刷卡金",
+      "年末收官"
     ],
-    "created_at": "2026-10-15T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "created_at": "2026-12-24T08:20:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
+  },
+  {
+    "id": "CIB-2026-002",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "抖音/美团/滴滴/京东/支付宝首绑立减礼包（至高168元）",
+    "summary": "抖音首绑享168元礼包、美团首绑享88元券包，滴滴/京东/支付宝首绑享专属立减",
+    "activity_types": [
+      "threshold_reduction",
+      "online"
+    ],
+    "card_products": [
+      "兴业银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量",
+      "新户"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 168.0,
+      "cap_period": "per_year",
+      "threshold_amount": 10.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 168.0,
+      "benefit_score": 61
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.cib.com.cn/",
+    "tags": [
+      "首绑立减",
+      "抖音",
+      "美团"
+    ],
+    "created_at": "2026-12-01T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "CIB-2026-003",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "兴业银联双标卡境外线下阶梯15%返现（月封顶900元）",
+    "summary": "境外（含港澳台）线下银联实体商户月消费超15000元部分享15%返现，月封顶900元",
+    "activity_types": [
+      "cashback",
+      "overseas"
+    ],
+    "card_products": [
+      "兴业银联双标信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "跨境",
+      "高端"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-05-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 15.0,
+      "discount_rate": null,
+      "cap_amount": 900.0,
+      "cap_period": "per_month",
+      "threshold_amount": 15000.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 90
+    },
+    "channel": [
+      "official_site",
+      "app",
+      "unionpay"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.cib.com.cn/",
+    "tags": [
+      "境外返现",
+      "15%返现"
+    ],
+    "created_at": "2026-12-10T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "CITICB-2026-001",
+    "issuer_code": "CITICB",
+    "issuer_name": "中信银行",
+    "issuer_tier": "T1",
+    "title": "Visa卡境外四大场景最高30%返现（月最高300美元）",
+    "summary": "覆盖笔笔返、高额返、机酒返、留学返四大场景，最高30%返现，每户月封顶300美元",
+    "activity_types": [
+      "cashback",
+      "overseas",
+      "travel"
+    ],
+    "card_products": [
+      "中信银行Visa信用卡"
+    ],
+    "card_brands": [
+      "Visa"
+    ],
+    "target_audience": [
+      "跨境",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 10.0,
+      "discount_rate": null,
+      "cap_amount": 2100.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 97
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.ecitic.com/",
+    "tags": [
+      "境外返现",
+      "Visa",
+      "高返现"
+    ],
+    "created_at": "2026-12-24T08:15:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
+  },
+  {
+    "id": "CITICB-2026-002",
+    "issuer_code": "CITICB",
+    "issuer_name": "中信银行",
+    "issuer_tier": "T1",
+    "title": "推荐新户办卡达标领250元消费立减金",
+    "summary": "老用户成功邀请新户办卡并达标首刷，可兑换250元消费立减金",
+    "activity_types": [
+      "referral",
+      "new_card"
+    ],
+    "card_products": [
+      "中信银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard"
+    ],
+    "target_audience": [
+      "存量",
+      "新户"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-06-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 250.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 250.0,
+      "benefit_score": 66
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.ecitic.com/",
+    "tags": [
+      "推荐办卡",
+      "立减金"
+    ],
+    "created_at": "2026-11-25T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -944,14 +1480,15 @@
     "issuer_code": "CMB",
     "issuer_name": "招商银行",
     "issuer_tier": "T1",
-    "title": "示例：周三5折餐饮饭票",
-    "summary": "每周三指定餐饮商户5折代金券，单笔最高优惠50元",
+    "title": "鲤迎新年（2026年末“10元风暴”升级版）",
+    "summary": "消费满额及天天消费集“锦鲤喵”，限时竞拍666元酒店券/500元机票金及满30喵抽奖",
     "activity_types": [
-      "threshold_reduction",
-      "dining"
+      "festival",
+      "lottery",
+      "merchant"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "招商银行个人信用卡（特邀持卡人）"
     ],
     "card_brands": [
       "银联",
@@ -964,10 +1501,139 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-07-27",
-    "end_date": "2099-12-31",
+    "start_date": "2026-12-08",
+    "end_date": "2027-01-27",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 666.0,
+      "cap_period": "per_year",
+      "threshold_amount": 99.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 500.0,
+      "benefit_score": 91
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://cc.cmbchina.com/",
+    "tags": [
+      "10元风暴",
+      "鲤迎新年",
+      "年终大促"
+    ],
+    "created_at": "2026-12-24T08:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
+  },
+  {
+    "id": "CMB-2026-002",
+    "issuer_code": "CMB",
+    "issuer_name": "招商银行",
+    "issuer_tier": "T1",
+    "title": "银联白金及全币种国际白金卡境外笔笔1%返现",
+    "summary": "掌上生活报名后境外线下刷/拍卡（含Apple Pay）笔笔1%返现，每自然月最高返1000元",
+    "activity_types": [
+      "cashback",
+      "overseas"
+    ],
+    "card_products": [
+      "钻石卡",
+      "自由人生白金卡",
+      "银联白金卡",
+      "全币种国际白金卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard"
+    ],
+    "target_audience": [
+      "高端",
+      "跨境"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-07-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 1.0,
+      "discount_rate": null,
+      "cap_amount": 1000.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 46
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://cc.cmbchina.com/",
+    "tags": [
+      "境外返现",
+      "高端卡"
+    ],
+    "created_at": "2026-12-22T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
+  },
+  {
+    "id": "CMB-2026-003",
+    "issuer_code": "CMB",
+    "issuer_name": "招商银行",
+    "issuer_tier": "T1",
+    "title": "掌上生活周三5折美食饭票与周末半价观影",
+    "summary": "每周三10点起抢购指定餐饮商户5折美食饭票，周末享影票半价/特惠",
+    "activity_types": [
+      "threshold_reduction",
+      "dining",
+      "entertainment"
+    ],
+    "card_products": [
+      "招商银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-12-31",
     "is_long_term": true,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -987,104 +1653,54 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/cmb-2026-001",
+    "primary_source_url": "https://cc.cmbchina.com/",
     "tags": [
-      "周三",
-      "餐饮"
+      "周三5折",
+      "餐饮",
+      "观影"
     ],
-    "created_at": "2026-08-06T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
-    "version": 4
+    "created_at": "2026-10-01T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 3
   },
   {
-    "id": "CMB-2026-002",
+    "id": "CMB-2026-004",
     "issuer_code": "CMB",
     "issuer_name": "招商银行",
     "issuer_tier": "T1",
-    "title": "示例：掌上生活积分兑咖啡盲盒",
-    "summary": "999积分起兑合作连锁咖啡饮品券，每人每周限兑2张",
+    "title": "2026-2027年度高端信用卡酒店与乐园礼遇",
+    "summary": "2026-2027年度高端卡延续精选酒店贵宾价入住、精选乐园门票及贵宾厅礼遇",
     "activity_types": [
-      "points_exchange",
-      "dining"
-    ],
-    "card_products": [
-      "全币种/标准信用卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
-      "存量"
-    ],
-    "area_scope": "national",
-    "area_codes": [],
-    "exclude_area_codes": [],
-    "start_date": "2026-12-14",
-    "end_date": "2027-02-12",
-    "is_long_term": false,
-    "status": "active",
-    "benefit": {
-      "type": "points",
-      "cashback_rate": null,
-      "discount_rate": null,
-      "cap_amount": 30.0,
-      "cap_period": "per_month",
-      "threshold_amount": 0.0,
-      "points_multiplier": 2.0,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 45
-    },
-    "channel": [
-      "app"
-    ],
-    "confidence": {
-      "level": "B",
-      "verified": false,
-      "verified_at": null
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/cmb-2026-002",
-    "tags": [
-      "积分兑换",
-      "餐饮"
-    ],
-    "created_at": "2026-12-18T10:00:00+08:00",
-    "updated_at": "2026-12-21T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "CMB-2026-003",
-    "issuer_code": "CMB",
-    "issuer_name": "招商银行",
-    "issuer_tier": "T1",
-    "title": "示例：高端白金体检与口腔护理礼遇",
-    "summary": "经典白金卡及以上持卡人享年度免费全面体检1次及洁牙服务",
-    "activity_types": [
-      "health",
+      "travel",
+      "lounge",
       "other_benefit"
     ],
     "card_products": [
-      "经典白",
-      "钻石卡",
+      "百夫长黑金卡",
+      "经典白金卡",
+      "钻石信用卡",
       "无限卡"
     ],
     "card_brands": [
-      "银联"
+      "银联",
+      "Visa",
+      "AMEX"
     ],
     "target_audience": [
-      "高端"
+      "高端",
+      "商旅"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-08-26",
-    "end_date": "2027-08-21",
+    "start_date": "2026-07-01",
+    "end_date": "2027-06-30",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "service",
       "cashback_rate": null,
@@ -1104,74 +1720,17 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-19"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/cmb-2026-003",
+    "primary_source_url": "https://cc.cmbchina.com/",
     "tags": [
-      "医疗体检",
+      "高端礼遇",
+      "酒店",
       "非数值权益"
     ],
-    "created_at": "2026-09-05T10:00:00+08:00",
-    "updated_at": "2026-12-19T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "CMB-2026-004",
-    "issuer_code": "CMB",
-    "issuer_name": "招商银行",
-    "issuer_tier": "T1",
-    "title": "示例：秋季餐饮消费返现（已结束）",
-    "summary": "秋季合作餐饮消费满300元返30元刷卡金（历史已结束样本）",
-    "activity_types": [
-      "cashback",
-      "dining"
-    ],
-    "card_products": [
-      "全币种/标准信用卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
-      "存量"
-    ],
-    "area_scope": "national",
-    "area_codes": [],
-    "exclude_area_codes": [],
-    "start_date": "2026-08-26",
-    "end_date": "2026-11-19",
-    "is_long_term": false,
-    "status": "ended",
-    "benefit": {
-      "type": "cashback",
-      "cashback_rate": 10.0,
-      "discount_rate": null,
-      "cap_amount": 90.0,
-      "cap_period": "per_month",
-      "threshold_amount": 300.0,
-      "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 82
-    },
-    "channel": [
-      "official_site",
-      "app"
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-11-19"
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/cmb-2026-004",
-    "tags": [
-      "历史活动",
-      "餐饮"
-    ],
-    "created_at": "2026-08-26T10:00:00+08:00",
-    "updated_at": "2026-11-19T15:00:00+08:00",
+    "created_at": "2026-11-01T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -1179,14 +1738,79 @@
     "issuer_code": "CMBC",
     "issuer_name": "中国民生银行",
     "issuer_tier": "T1",
-    "title": "示例：全民生活百城千店满100减25",
-    "summary": "全国重点商圈合作餐饮与烘焙商户满100元立减25元",
+    "title": "全民GO全球万事达境外返现及Visa全球公交10%返现",
+    "summary": "万事达境外消费阶梯返现/瓜分奖池，Visa卡搭乘全球公共交通享笔笔10%返现",
     "activity_types": [
-      "merchant",
-      "dining"
+      "cashback",
+      "overseas",
+      "transport"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "民生万事达信用卡",
+      "民生Visa信用卡"
+    ],
+    "card_brands": [
+      "Mastercard",
+      "Visa"
+    ],
+    "target_audience": [
+      "跨境",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 10.0,
+      "discount_rate": null,
+      "cap_amount": 300.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 95
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.cmbc.com.cn/",
+    "tags": [
+      "境外返现",
+      "全球公交"
+    ],
+    "created_at": "2026-12-22T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "CMBC-2026-002",
+    "issuer_code": "CMBC",
+    "issuer_name": "中国民生银行",
+    "issuer_tier": "T1",
+    "title": "山姆联名卡笔笔抽奖（赢10g积存金）及携程立减30元",
+    "summary": "刷山姆联名卡享笔笔抽奖（最高赢10g积存金/还款金），携程支付达标至高立减30元",
+    "activity_types": [
+      "lottery",
+      "threshold_reduction",
+      "supermarket"
+    ],
+    "card_products": [
+      "民生山姆联名信用卡",
+      "民生个人信用卡"
     ],
     "card_brands": [
       "银联"
@@ -1197,15 +1821,16 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-10-15",
-    "end_date": "2027-02-12",
+    "start_date": "2026-06-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.75,
-      "cap_amount": 50.0,
+      "discount_rate": 0.85,
+      "cap_amount": 60.0,
       "cap_period": "per_month",
       "threshold_amount": 100.0,
       "points_multiplier": null,
@@ -1220,16 +1845,17 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/cmbc-2026-001",
+    "primary_source_url": "https://creditcard.cmbc.com.cn/",
     "tags": [
-      "商圈",
-      "餐饮"
+      "山姆联名",
+      "携程立减",
+      "抽奖"
     ],
-    "created_at": "2026-10-25T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "created_at": "2026-12-15T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -1237,14 +1863,15 @@
     "issuer_code": "CZBANK",
     "issuer_name": "浙商银行",
     "issuer_tier": "T1",
-    "title": "示例：红利卡全国线上消费2%返现",
-    "summary": "浙商红利卡指定线上快捷支付享2%返现，单月封顶100元",
+    "title": "浙商红利卡/文旅联名卡微信支付宝1%立减金返现",
+    "summary": "微信、支付宝渠道消费享1%立减金返现，月封顶100元（办理指定分期达标提至200元）",
     "activity_types": [
       "cashback",
       "online"
     ],
     "card_products": [
-      "红利信用卡"
+      "浙商红利信用卡",
+      "诗画浙江文旅联名卡"
     ],
     "card_brands": [
       "银联"
@@ -1255,21 +1882,22 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-11-14",
-    "end_date": "2027-03-14",
+    "start_date": "2026-01-01",
+    "end_date": "2027-06-30",
     "is_long_term": false,
     "status": "active",
+    "is_new": true,
     "benefit": {
       "type": "cashback",
-      "cashback_rate": 2.0,
+      "cashback_rate": 1.0,
       "discount_rate": null,
-      "cap_amount": 100.0,
+      "cap_amount": 200.0,
       "cap_period": "per_month",
       "threshold_amount": 0.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 51
+      "benefit_score": 53
     },
     "channel": [
       "official_site",
@@ -1278,77 +1906,81 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/czbank-2026-001",
+    "primary_source_url": "https://www.czbank.com/",
     "tags": [
-      "返现",
-      "浙商"
+      "红利卡",
+      "1%返现",
+      "浙江特色"
     ],
-    "created_at": "2026-11-19T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
-    "version": 1
+    "created_at": "2026-12-24T08:25:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
   },
   {
     "id": "CZBANK-2026-002",
     "issuer_code": "CZBANK",
     "issuer_name": "浙商银行",
     "issuer_tier": "T1",
-    "title": "示例：浙江地区餐饮商超满100减30",
-    "summary": "浙江省内指定商圈餐饮与商超消费满100元立减30元（全省口径）",
+    "title": "诗画浙江文旅联名卡新户赠199元文旅惠民卡",
+    "summary": "新户申办诗画浙江文旅联名卡达标即赠价值199元“诗画浙江·文旅惠民卡”",
     "activity_types": [
-      "threshold_reduction",
-      "dining"
+      "new_card",
+      "travel"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "诗画浙江文旅联名信用卡"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
-      "存量"
+      "新户",
+      "商旅"
     ],
     "area_scope": "province",
     "area_codes": [
       "330000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-29",
-    "end_date": "2027-01-28",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
-      "type": "discount",
+      "type": "gift",
       "cashback_rate": null,
-      "discount_rate": 0.7,
-      "cap_amount": 60.0,
-      "cap_period": "per_month",
+      "discount_rate": null,
+      "cap_amount": 199.0,
+      "cap_period": "per_year",
       "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 76
+      "gift_value_est": 199.0,
+      "benefit_score": 59
     },
     "channel": [
+      "official_site",
       "app",
-      "wechat",
-      "offline"
+      "wechat"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/czbank-2026-002",
+    "primary_source_url": "https://www.czbank.com/",
     "tags": [
       "浙江专属",
-      "餐饮"
+      "文旅惠民卡",
+      "新户礼"
     ],
-    "created_at": "2026-12-21T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "created_at": "2026-12-10T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -1356,492 +1988,18 @@
     "issuer_code": "CZCB",
     "issuer_name": "浙江稠州商业银行",
     "issuer_tier": "T2",
-    "title": "示例：义乌金华商贸城采购双倍积分",
-    "summary": "金华及义乌合作商贸商户刷稠州信用卡享2倍积分加赠",
-    "activity_types": [
-      "points_multiplier",
-      "merchant"
-    ],
-    "card_products": [
-      "全币种/标准信用卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
-      "存量"
-    ],
-    "area_scope": "city",
-    "area_codes": [
-      "330700"
-    ],
-    "exclude_area_codes": [],
-    "start_date": "2026-11-04",
-    "end_date": "2027-03-04",
-    "is_long_term": false,
-    "status": "active",
-    "benefit": {
-      "type": "points",
-      "cashback_rate": null,
-      "discount_rate": null,
-      "cap_amount": 80.0,
-      "cap_period": "per_month",
-      "threshold_amount": 500.0,
-      "points_multiplier": 2.0,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 39
-    },
-    "channel": [
-      "app",
-      "offline"
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-20"
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/czcb-2026-001",
-    "tags": [
-      "金华专属",
-      "多倍积分"
-    ],
-    "created_at": "2026-11-09T10:00:00+08:00",
-    "updated_at": "2026-12-20T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "HFBANK-2026-001",
-    "issuer_code": "HFBANK",
-    "issuer_name": "恒丰银行",
-    "issuer_tier": "T1",
-    "title": "示例：恒丰推荐好友办卡双人礼",
-    "summary": "每成功推荐1位新户激活首刷，推荐人享120元商城券，无上限",
-    "activity_types": [
-      "referral",
-      "new_card"
-    ],
-    "card_products": [
-      "全币种/标准信用卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
-      "存量",
-      "新户"
-    ],
-    "area_scope": "national",
-    "area_codes": [],
-    "exclude_area_codes": [],
-    "start_date": "2026-12-06",
-    "end_date": "2027-02-04",
-    "is_long_term": false,
-    "status": "active",
-    "benefit": {
-      "type": "gift",
-      "cashback_rate": null,
-      "discount_rate": null,
-      "cap_amount": 600.0,
-      "cap_period": "per_year",
-      "threshold_amount": 100.0,
-      "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": 120.0,
-      "benefit_score": 56
-    },
-    "channel": [
-      "official_site",
-      "app"
-    ],
-    "confidence": {
-      "level": "B",
-      "verified": false,
-      "verified_at": null
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/hfbank-2026-001",
-    "tags": [
-      "推荐办卡"
-    ],
-    "created_at": "2026-12-09T10:00:00+08:00",
-    "updated_at": "2026-12-20T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "HSBC_CN-2026-001",
-    "issuer_code": "HSBC_CN",
-    "issuer_name": "汇丰银行（中国）",
-    "issuer_tier": "T3",
-    "title": "示例：汇丰中国卓越理财旅行保险权益",
-    "summary": "使用汇丰中国信用卡支付机票全款享最高300万元航意及延误险",
-    "activity_types": [
-      "insurance",
-      "travel"
-    ],
-    "card_products": [
-      "卓越理财旅行卡"
-    ],
-    "card_brands": [
-      "银联",
-      "Mastercard"
-    ],
-    "target_audience": [
-      "高端",
-      "商旅"
-    ],
-    "area_scope": "national",
-    "area_codes": [],
-    "exclude_area_codes": [],
-    "start_date": "2026-07-27",
-    "end_date": "2099-12-31",
-    "is_long_term": true,
-    "status": "active",
-    "benefit": {
-      "type": "service",
-      "cashback_rate": null,
-      "discount_rate": null,
-      "cap_amount": null,
-      "cap_period": null,
-      "threshold_amount": null,
-      "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": null
-    },
-    "channel": [
-      "official_site",
-      "app"
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-20"
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/hsbc_cn-2026-001",
-    "tags": [
-      "保险权益",
-      "外资行",
-      "非数值权益"
-    ],
-    "created_at": "2026-08-06T10:00:00+08:00",
-    "updated_at": "2026-12-20T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "HUBANK-2026-001",
-    "issuer_code": "HUBANK",
-    "issuer_name": "湖州银行",
-    "issuer_tier": "T2",
-    "title": "示例：湖州绿色出行新能源充电8折",
-    "summary": "湖州市指定新能源充电桩使用湖州银行信用卡支付享8折，月封顶30元",
+    "title": "稠行小C卡/红卡/白金卡商贸出行满减与分期优惠",
+    "summary": "稠州系列信用卡享金华/义乌及杭州合作商户云闪付满减券、商旅出行优惠与分期折扣",
     "activity_types": [
       "threshold_reduction",
-      "fuel"
-    ],
-    "card_products": [
-      "全币种/标准信用卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
-      "车主"
-    ],
-    "area_scope": "city",
-    "area_codes": [
-      "330500"
-    ],
-    "exclude_area_codes": [],
-    "start_date": "2026-11-26",
-    "end_date": "2027-02-24",
-    "is_long_term": false,
-    "status": "active",
-    "benefit": {
-      "type": "discount",
-      "cashback_rate": null,
-      "discount_rate": 0.8,
-      "cap_amount": 30.0,
-      "cap_period": "per_month",
-      "threshold_amount": 20.0,
-      "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 75
-    },
-    "channel": [
-      "app",
-      "wechat"
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-22"
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/hubank-2026-001",
-    "tags": [
-      "湖州专属",
-      "充电"
-    ],
-    "created_at": "2026-11-29T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "HXBBANK-2026-001",
-    "issuer_code": "HXBBANK",
-    "issuer_name": "华夏银行",
-    "issuer_tier": "T1",
-    "title": "示例：华夏周二满88减15元",
-    "summary": "每周二指定口碑商圈餐饮消费满88元立减15元",
-    "activity_types": [
-      "threshold_reduction",
-      "dining"
-    ],
-    "card_products": [
-      "全币种/标准信用卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
-      "存量"
-    ],
-    "area_scope": "national",
-    "area_codes": [],
-    "exclude_area_codes": [],
-    "start_date": "2026-12-02",
-    "end_date": "2027-02-10",
-    "is_long_term": false,
-    "status": "active",
-    "benefit": {
-      "type": "discount",
-      "cashback_rate": null,
-      "discount_rate": 0.83,
-      "cap_amount": 30.0,
-      "cap_period": "per_month",
-      "threshold_amount": 88.0,
-      "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 79
-    },
-    "channel": [
-      "official_site",
-      "app"
-    ],
-    "confidence": {
-      "level": "B",
-      "verified": false,
-      "verified_at": null
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/hxbbank-2026-001",
-    "tags": [
-      "周二",
-      "餐饮"
-    ],
-    "created_at": "2026-12-04T10:00:00+08:00",
-    "updated_at": "2026-12-08T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "HZBANK-2026-001",
-    "issuer_code": "HZBANK",
-    "issuer_name": "杭州银行",
-    "issuer_tier": "T2",
-    "title": "示例：杭州热门商圈周四餐饮5折",
-    "summary": "杭州市湖滨、武林、滨江指定餐饮门店周四消费5折，封顶50元",
-    "activity_types": [
-      "threshold_reduction",
-      "dining"
-    ],
-    "card_products": [
-      "全币种/标准信用卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
-      "存量"
-    ],
-    "area_scope": "city",
-    "area_codes": [
-      "330100"
-    ],
-    "exclude_area_codes": [],
-    "start_date": "2026-11-09",
-    "end_date": "2027-03-09",
-    "is_long_term": false,
-    "status": "active",
-    "benefit": {
-      "type": "discount",
-      "cashback_rate": null,
-      "discount_rate": 0.5,
-      "cap_amount": 50.0,
-      "cap_period": "per_txn",
-      "threshold_amount": 100.0,
-      "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 76
-    },
-    "channel": [
-      "app",
-      "wechat"
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-23"
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/hzbank-2026-001",
-    "tags": [
-      "杭州专属",
-      "餐饮",
-      "周四"
-    ],
-    "created_at": "2026-12-20T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
-    "version": 2
-  },
-  {
-    "id": "HZBANK-2026-002",
-    "issuer_code": "HZBANK",
-    "issuer_name": "杭州银行",
-    "issuer_tier": "T2",
-    "title": "示例：宝石山卡杭州地铁公交随机立减",
-    "summary": "杭州公交地铁刷卡或扫码享最高立减1.99元，每日限2次",
-    "activity_types": [
-      "threshold_reduction",
-      "transport"
-    ],
-    "card_products": [
-      "宝石山信用卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
-      "存量"
-    ],
-    "area_scope": "city",
-    "area_codes": [
-      "330100"
-    ],
-    "exclude_area_codes": [],
-    "start_date": "2026-10-25",
-    "end_date": "2027-04-23",
-    "is_long_term": false,
-    "status": "active",
-    "benefit": {
-      "type": "discount",
-      "cashback_rate": null,
-      "discount_rate": 0.6,
-      "cap_amount": 50.0,
-      "cap_period": "per_month",
-      "threshold_amount": 2.0,
-      "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 77
-    },
-    "channel": [
-      "app",
-      "unionpay"
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-22"
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/hzbank-2026-002",
-    "tags": [
-      "杭州专属",
-      "出行"
-    ],
-    "created_at": "2026-10-30T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "HZBANK-2026-003",
-    "issuer_code": "HZBANK",
-    "issuer_name": "杭州银行",
-    "issuer_tier": "T2",
-    "title": "示例：杭州春季茶饮节满30减10（已结束）",
-    "summary": "杭州合作茶饮门店春季满30元立减10元（历史已结束样本）",
-    "activity_types": [
-      "threshold_reduction",
-      "dining"
-    ],
-    "card_products": [
-      "全币种/标准信用卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
-      "存量"
-    ],
-    "area_scope": "city",
-    "area_codes": [
-      "330100"
-    ],
-    "exclude_area_codes": [],
-    "start_date": "2026-04-28",
-    "end_date": "2026-06-27",
-    "is_long_term": false,
-    "status": "ended",
-    "benefit": {
-      "type": "discount",
-      "cashback_rate": null,
-      "discount_rate": 0.67,
-      "cap_amount": 30.0,
-      "cap_period": "per_month",
-      "threshold_amount": 30.0,
-      "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 73
-    },
-    "channel": [
-      "official_site",
-      "app"
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-06-27"
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/hzbank-2026-003",
-    "tags": [
-      "历史活动",
-      "杭州专属"
-    ],
-    "created_at": "2026-04-28T10:00:00+08:00",
-    "updated_at": "2026-06-27T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "HZRCB-2026-001",
-    "issuer_code": "HZRCB",
-    "issuer_name": "杭州联合农商银行",
-    "issuer_tier": "T2",
-    "title": "示例：杭州联合丰收卡本地农贸商超满50减10",
-    "summary": "杭州市合作社区商超与农贸市场扫码满50元立减10元",
-    "activity_types": [
       "merchant",
-      "supermarket"
+      "installment"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "稠行小C卡",
+      "稠州红卡",
+      "金卡",
+      "白金卡"
     ],
     "card_brands": [
       "银联"
@@ -1851,195 +2009,15 @@
     ],
     "area_scope": "city",
     "area_codes": [
+      "330700",
       "330100"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-12-04",
-    "end_date": "2027-02-02",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "benefit": {
-      "type": "discount",
-      "cashback_rate": null,
-      "discount_rate": 0.8,
-      "cap_amount": 40.0,
-      "cap_period": "per_month",
-      "threshold_amount": 50.0,
-      "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 74
-    },
-    "channel": [
-      "app",
-      "offline"
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-22"
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/hzrcb-2026-001",
-    "tags": [
-      "杭州专属",
-      "商超"
-    ],
-    "created_at": "2026-12-06T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "ICBC-2026-001",
-    "issuer_code": "ICBC",
-    "issuer_name": "中国工商银行",
-    "issuer_tier": "T1",
-    "title": "示例：爱购消费返现季",
-    "summary": "线上指定支付渠道单笔满200元享6%返现，月封顶120元",
-    "activity_types": [
-      "cashback",
-      "online"
-    ],
-    "card_products": [
-      "全币种/标准信用卡"
-    ],
-    "card_brands": [
-      "银联",
-      "Visa"
-    ],
-    "target_audience": [
-      "存量"
-    ],
-    "area_scope": "national",
-    "area_codes": [],
-    "exclude_area_codes": [],
-    "start_date": "2026-11-09",
-    "end_date": "2027-02-07",
-    "is_long_term": false,
-    "status": "active",
-    "benefit": {
-      "type": "cashback",
-      "cashback_rate": 6.0,
-      "discount_rate": null,
-      "cap_amount": 120.0,
-      "cap_period": "per_month",
-      "threshold_amount": 200.0,
-      "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 67
-    },
-    "channel": [
-      "official_site",
-      "app"
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-23"
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/icbc-2026-001",
-    "tags": [
-      "返现",
-      "线上支付"
-    ],
-    "created_at": "2026-12-21T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
-    "version": 2
-  },
-  {
-    "id": "ICBC-2026-002",
-    "issuer_code": "ICBC",
-    "issuer_name": "中国工商银行",
-    "issuer_tier": "T1",
-    "title": "示例：商旅白金机场贵宾厅礼遇",
-    "summary": "白金卡持卡人享全年不限次境内机场自营贵宾厅权益",
-    "activity_types": [
-      "lounge",
-      "travel"
-    ],
-    "card_products": [
-      "白金卡",
-      "环球旅行白金"
-    ],
-    "card_brands": [
-      "银联",
-      "Mastercard"
-    ],
-    "target_audience": [
-      "高端",
-      "商旅"
-    ],
-    "area_scope": "national",
-    "area_codes": [],
-    "exclude_area_codes": [],
-    "start_date": "2026-06-27",
-    "end_date": "2099-12-31",
-    "is_long_term": true,
-    "status": "active",
-    "benefit": {
-      "type": "service",
-      "cashback_rate": null,
-      "discount_rate": null,
-      "cap_amount": null,
-      "cap_period": null,
-      "threshold_amount": null,
-      "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": null
-    },
-    "channel": [
-      "official_site",
-      "app"
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-20"
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/icbc-2026-002",
-    "tags": [
-      "贵宾厅",
-      "非数值权益"
-    ],
-    "created_at": "2026-07-27T10:00:00+08:00",
-    "updated_at": "2026-12-20T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "ICBC-2026-003",
-    "issuer_code": "ICBC",
-    "issuer_name": "中国工商银行",
-    "issuer_tier": "T1",
-    "title": "示例：浙江片区商户立减（规则标明不含宁波）",
-    "summary": "工行浙江省分行联动立减活动（条款显式标注不含宁波地区，用于验证排除优先级）",
-    "activity_types": [
-      "threshold_reduction",
-      "merchant"
-    ],
-    "card_products": [
-      "全币种/标准信用卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
-      "存量"
-    ],
-    "area_scope": "province",
-    "area_codes": [
-      "330000"
-    ],
-    "exclude_area_codes": [
-      "330200"
-    ],
-    "start_date": "2026-12-04",
-    "end_date": "2027-02-02",
-    "is_long_term": false,
-    "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -2050,100 +2028,42 @@
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 76
+      "benefit_score": 79
     },
     "channel": [
+      "official_site",
       "app",
-      "wechat"
+      "unionpay"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/icbc-2026-003",
+    "primary_source_url": "https://www.czcb.com.cn/",
     "tags": [
-      "排除边界样本",
-      "浙江"
+      "金华义乌",
+      "稠州小C卡"
     ],
-    "created_at": "2026-12-06T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "created_at": "2026-12-04T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
-    "id": "ICBC-2026-004",
-    "issuer_code": "ICBC",
-    "issuer_name": "中国工商银行",
+    "id": "HFBANK-2026-001",
+    "issuer_code": "HFBANK",
+    "issuer_name": "恒丰银行",
     "issuer_tier": "T1",
-    "title": "示例：工商银行宁波分行专属加油立减",
-    "summary": "仅限宁波分行发卡持卡人于宁波合作油站满200元立减25元",
+    "title": "恒星金卡微信支付宝1.5倍积分及终身免年费",
+    "summary": "2026年底前享终身免年费、微信支付宝1.5倍积分（额外月上限2000分）及循环利率9折",
     "activity_types": [
-      "threshold_reduction",
-      "fuel"
+      "points_multiplier",
+      "online",
+      "other_benefit"
     ],
     "card_products": [
-      "全币种/标准信用卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
-      "车主"
-    ],
-    "area_scope": "branch",
-    "area_codes": [
-      "330200"
-    ],
-    "exclude_area_codes": [],
-    "start_date": "2026-12-09",
-    "end_date": "2027-02-07",
-    "is_long_term": false,
-    "status": "active",
-    "benefit": {
-      "type": "discount",
-      "cashback_rate": null,
-      "discount_rate": 0.875,
-      "cap_amount": 50.0,
-      "cap_period": "per_month",
-      "threshold_amount": 200.0,
-      "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 72
-    },
-    "channel": [
-      "app",
-      "wechat"
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-23"
-    },
-    "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/icbc-2026-004",
-    "tags": [
-      "宁波分行专属",
-      "加油"
-    ],
-    "created_at": "2026-12-12T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "ICBC-2026-005",
-    "issuer_code": "ICBC",
-    "issuer_name": "中国工商银行",
-    "issuer_tier": "T1",
-    "title": "示例：暑期出游机酒满1000减100（已结束）",
-    "summary": "暑期指定航司及酒店平台消费满1000元立减100元（历史已结束样本）",
-    "activity_types": [
-      "threshold_reduction",
-      "travel"
-    ],
-    "card_products": [
-      "全币种/标准信用卡"
+      "恒丰恒星金卡"
     ],
     "card_brands": [
       "银联"
@@ -2154,21 +2074,22 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-07-07",
-    "end_date": "2026-10-05",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ended",
+    "status": "ending_soon",
+    "is_new": false,
     "benefit": {
-      "type": "discount",
+      "type": "points",
       "cashback_rate": null,
-      "discount_rate": 0.9,
-      "cap_amount": 200.0,
-      "cap_period": "per_year",
-      "threshold_amount": 1000.0,
-      "points_multiplier": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": 0.0,
+      "points_multiplier": 1.5,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 83
+      "benefit_score": 42
     },
     "channel": [
       "official_site",
@@ -2177,16 +2098,832 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-10-05"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/icbc-2026-005",
+    "primary_source_url": "https://www.hfbank.com.cn/",
     "tags": [
-      "历史活动",
-      "暑期"
+      "1.5倍积分",
+      "免年费",
+      "年末收官"
     ],
-    "created_at": "2026-07-07T10:00:00+08:00",
-    "updated_at": "2026-10-05T15:00:00+08:00",
+    "created_at": "2026-11-18T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "HFBANK-2026-002",
+    "issuer_code": "HFBANK",
+    "issuer_name": "恒丰银行",
+    "issuer_tier": "T1",
+    "title": "恒丰高频便民优惠（周二1分钱骑行/周四充电/观影5折）",
+    "summary": "周二1分钱骑行、周四电车充电满减、观影5折、加油满减及瑞幸咖啡立减",
+    "activity_types": [
+      "threshold_reduction",
+      "fuel",
+      "dining",
+      "entertainment"
+    ],
+    "card_products": [
+      "恒丰银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.5,
+      "cap_amount": 40.0,
+      "cap_period": "per_month",
+      "threshold_amount": 10.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 85
+    },
+    "channel": [
+      "official_site",
+      "app",
+      "wechat"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.hfbank.com.cn/",
+    "tags": [
+      "充电",
+      "观影5折",
+      "瑞幸"
+    ],
+    "created_at": "2026-12-08T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "HSBC_CN-2026-001",
+    "issuer_code": "HSBC_CN",
+    "issuer_name": "汇丰银行（中国）",
+    "issuer_tier": "T3",
+    "title": "汇丰中国信用卡内地餐饮额外“奖赏钱”及淘票票观影立减",
+    "summary": "内地指定餐饮签账享额外“奖赏钱”回赠，联名卡享淘票票购票立减优惠",
+    "activity_types": [
+      "cashback",
+      "dining",
+      "entertainment"
+    ],
+    "card_products": [
+      "汇丰中国信用卡",
+      "汇丰淘票票联名卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Mastercard"
+    ],
+    "target_audience": [
+      "高端",
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 3.0,
+      "discount_rate": null,
+      "cap_amount": 150.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 58
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.hsbc.com.cn/credit-cards/",
+    "tags": [
+      "外资行",
+      "餐饮回赠",
+      "淘票票"
+    ],
+    "created_at": "2026-12-06T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "HSBC_CN-2026-002",
+    "issuer_code": "HSBC_CN",
+    "issuer_name": "汇丰银行（中国）",
+    "issuer_tier": "T3",
+    "title": "汇丰中国卓越理财旅行卡资产达标年费100%减免及贵宾厅礼遇",
+    "summary": "满足卓越理财日均资产要求享首/次年年费100%减免，配机场贵宾厅及里程兑换礼遇",
+    "activity_types": [
+      "lounge",
+      "travel",
+      "other_benefit"
+    ],
+    "card_products": [
+      "汇丰中国信用卡（原卓越理财旅行信用卡）"
+    ],
+    "card_brands": [
+      "银联",
+      "Mastercard"
+    ],
+    "target_audience": [
+      "高端",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": null
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.hsbc.com.cn/credit-cards/",
+    "tags": [
+      "外资行",
+      "贵宾厅",
+      "非数值权益"
+    ],
+    "created_at": "2026-11-12T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "HUBANK-2026-001",
+    "issuer_code": "HUBANK",
+    "issuer_name": "湖州银行",
+    "issuer_tier": "T2",
+    "title": "湖州银行本土便民支付及特惠商户消费满减",
+    "summary": "湖州本地居民商超、便民缴费及合作商户刷卡/扫码消费满减优惠",
+    "activity_types": [
+      "merchant",
+      "supermarket"
+    ],
+    "card_products": [
+      "湖州银行个人银行卡/信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "city",
+    "area_codes": [
+      "330500"
+    ],
+    "exclude_area_codes": [],
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.88,
+      "cap_amount": 30.0,
+      "cap_period": "per_month",
+      "threshold_amount": 50.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 78
+    },
+    "channel": [
+      "official_site",
+      "app",
+      "offline"
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "sources_count": 1,
+    "primary_source_url": "http://www.hzccb.com/",
+    "tags": [
+      "湖州专属",
+      "本地便民"
+    ],
+    "created_at": "2026-11-20T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "HXBBANK-2026-001",
+    "issuer_code": "HXBBANK",
+    "issuer_name": "华夏银行",
+    "issuer_tier": "T1",
+    "title": "华夏“月刷越有礼”与快捷支付绑卡好礼",
+    "summary": "全年持续开展月刷越有礼、首次绑卡有礼及新户消费达标领好礼促活活动",
+    "activity_types": [
+      "cashback",
+      "online",
+      "new_card"
+    ],
+    "card_products": [
+      "华夏银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "新户",
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "is_long_term": false,
+    "status": "ending_soon",
+    "is_new": false,
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 120.0,
+      "cap_period": "per_month",
+      "threshold_amount": 200.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 120.0,
+      "benefit_score": 54
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.hxb.com.cn/",
+    "tags": [
+      "月刷越有礼",
+      "快捷支付"
+    ],
+    "created_at": "2026-11-12T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "HXBBANK-2026-002",
+    "issuer_code": "HXBBANK",
+    "issuer_name": "华夏银行",
+    "issuer_tier": "T1",
+    "title": "美国运通Safari卡年费优惠及商旅接送机权益",
+    "summary": "Safari卡年费优惠延长至2026年底，支持积分抵扣年费并配商旅接送机及医疗保障",
+    "activity_types": [
+      "travel",
+      "lounge",
+      "other_benefit"
+    ],
+    "card_products": [
+      "华夏美国运通Safari卡",
+      "高端主题卡"
+    ],
+    "card_brands": [
+      "AMEX",
+      "银联"
+    ],
+    "target_audience": [
+      "高端",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "is_long_term": false,
+    "status": "ending_soon",
+    "is_new": false,
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": null
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.hxb.com.cn/",
+    "tags": [
+      "高端卡",
+      "年费优惠",
+      "非数值权益"
+    ],
+    "created_at": "2026-10-20T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "HZBANK-2026-001",
+    "issuer_code": "HZBANK",
+    "issuer_name": "杭州银行",
+    "issuer_tier": "T2",
+    "title": "杭州银行核心商圈周三满100减30及快捷支付立减金",
+    "summary": "杭州核心商圈餐饮、影院及茶饮品牌周三满100减30，绑微信/支付宝/京东享立减金",
+    "activity_types": [
+      "threshold_reduction",
+      "dining",
+      "entertainment"
+    ],
+    "card_products": [
+      "杭州银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "city",
+    "area_codes": [
+      "330100"
+    ],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.7,
+      "cap_amount": 60.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 79
+    },
+    "channel": [
+      "official_site",
+      "app",
+      "wechat"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.hzbank.com.cn/",
+    "tags": [
+      "杭州专属",
+      "周三满减",
+      "商圈"
+    ],
+    "created_at": "2026-12-24T08:30:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
+  },
+  {
+    "id": "HZBANK-2026-002",
+    "issuer_code": "HZBANK",
+    "issuer_name": "杭州银行",
+    "issuer_tier": "T2",
+    "title": "杭州银行车主卡及美运联名卡消费分期与权益回馈",
+    "summary": "车主卡与美运联名卡享专属消费分期费率折扣及加油、洗车等主题权益回馈",
+    "activity_types": [
+      "installment",
+      "fuel",
+      "other_benefit"
+    ],
+    "card_products": [
+      "杭州银行车主卡",
+      "美国运通联名卡"
+    ],
+    "card_brands": [
+      "银联",
+      "AMEX"
+    ],
+    "target_audience": [
+      "车主",
+      "存量"
+    ],
+    "area_scope": "province",
+    "area_codes": [
+      "330000"
+    ],
+    "exclude_area_codes": [],
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "fee_waiver",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 200.0,
+      "cap_period": "per_year",
+      "threshold_amount": 500.0,
+      "points_multiplier": null,
+      "installment_fee_rate": 0.004,
+      "gift_value_est": null,
+      "benefit_score": 64
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.hzbank.com.cn/",
+    "tags": [
+      "杭州银行",
+      "车主卡",
+      "美运联名"
+    ],
+    "created_at": "2026-11-25T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "HZRCB-2026-001",
+    "issuer_code": "HZRCB",
+    "issuer_name": "杭州联合农商银行",
+    "issuer_tier": "T2",
+    "title": "杭州联合银行本地商圈与岁末文旅消费满减立减",
+    "summary": "联动杭州岁末文旅与本地核心商圈，持卡通过手机银行及微信银行享餐饮文旅满减立减",
+    "activity_types": [
+      "merchant",
+      "travel",
+      "dining"
+    ],
+    "card_products": [
+      "杭州联合银行卡/丰收信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "city",
+    "area_codes": [
+      "330100"
+    ],
+    "exclude_area_codes": [],
+    "start_date": "2026-12-01",
+    "end_date": "2027-02-28",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.82,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 76
+    },
+    "channel": [
+      "official_site",
+      "app",
+      "wechat"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.urcb.com/",
+    "tags": [
+      "杭州专属",
+      "岁末文旅",
+      "新上线"
+    ],
+    "created_at": "2026-12-23T16:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "ICBC-2026-001",
+    "issuer_code": "ICBC",
+    "issuer_name": "中国工商银行",
+    "issuer_tier": "T1",
+    "title": "2026年爱购新客礼",
+    "summary": "新客成功办卡并完成首笔消费即可参与爱购新客礼福利领取",
+    "activity_types": [
+      "new_card",
+      "first_spend"
+    ],
+    "card_products": [
+      "工银万事达/Visa/银联/运通/JCB信用卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard",
+      "AMEX",
+      "JCB"
+    ],
+    "target_audience": [
+      "新户"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-02-01",
+    "end_date": "2026-12-31",
+    "is_long_term": false,
+    "status": "ending_soon",
+    "is_new": false,
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 150.0,
+      "cap_period": "per_year",
+      "threshold_amount": 1.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 150.0,
+      "benefit_score": 56
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.icbc.com.cn/column/1438058341816746003.html",
+    "tags": [
+      "新户礼",
+      "爱购"
+    ],
+    "created_at": "2026-12-10T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
+  },
+  {
+    "id": "ICBC-2026-002",
+    "issuer_code": "ICBC",
+    "issuer_name": "中国工商银行",
+    "issuer_tier": "T1",
+    "title": "环球旅行Plus及留学卡境外消费返现",
+    "summary": "境外线上线下消费及指定平台交学费享1%~2%返现（受月上限及资金池限制）",
+    "activity_types": [
+      "cashback",
+      "overseas"
+    ],
+    "card_products": [
+      "工银环球旅行Plus信用卡",
+      "工银留学信用卡"
+    ],
+    "card_brands": [
+      "Visa",
+      "Mastercard"
+    ],
+    "target_audience": [
+      "跨境",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 2.0,
+      "discount_rate": null,
+      "cap_amount": 500.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 61
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.icbc.com.cn/column/1438058341816746003.html",
+    "tags": [
+      "境外返现",
+      "留学"
+    ],
+    "created_at": "2026-12-05T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
+  },
+  {
+    "id": "ICBC-2026-003",
+    "issuer_code": "ICBC",
+    "issuer_name": "中国工商银行",
+    "issuer_tier": "T1",
+    "title": "工银e生活爱车充电满15减5及天天抽刷卡金",
+    "summary": "工银e生活App爱车充电满15元减5元，常态化参与天天抽刷卡金及满减刮刮乐",
+    "activity_types": [
+      "threshold_reduction",
+      "fuel",
+      "lottery"
+    ],
+    "card_products": [
+      "工行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "车主",
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-06-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.67,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
+      "threshold_amount": 15.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 83
+    },
+    "channel": [
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.icbc.com.cn/column/1438058341816746003.html",
+    "tags": [
+      "新能源充电",
+      "刷卡金"
+    ],
+    "created_at": "2026-12-23T11:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "ICBC-2026-004",
+    "issuer_code": "ICBC",
+    "issuer_name": "中国工商银行",
+    "issuer_tier": "T1",
+    "title": "工行2026双十一电商消费满减专场（已结束）",
+    "summary": "2026年双十一期间淘宝、京东、拼多多使用工行信用卡享阶梯满减（已到期自动下线）",
+    "activity_types": [
+      "threshold_reduction",
+      "online"
+    ],
+    "card_products": [
+      "工行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-10-20",
+    "end_date": "2026-11-15",
+    "is_long_term": false,
+    "status": "ended",
+    "is_new": false,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.9,
+      "cap_amount": 100.0,
+      "cap_period": "per_month",
+      "threshold_amount": 500.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 76
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-11-16"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.icbc.com.cn/column/1438058341816746003.html",
+    "tags": [
+      "历史下线",
+      "双十一"
+    ],
+    "created_at": "2026-10-20T10:00:00+08:00",
+    "updated_at": "2026-11-16T10:00:00+08:00",
     "version": 1
   },
   {
@@ -2194,14 +2931,16 @@
     "issuer_code": "JHBANK",
     "issuer_name": "金华银行",
     "issuer_tier": "T2",
-    "title": "示例：金华银行超市周末满80减16",
-    "summary": "金华市区合作连锁超市周六日满80元立减16元",
+    "title": "双龙信用卡积分兑换、消费分期及特惠商户银联满减",
+    "summary": "双龙信用卡享金华本地特惠商户银联快捷支付满减、灵活消费分期及积分兑换礼遇",
     "activity_types": [
-      "threshold_reduction",
-      "supermarket"
+      "merchant",
+      "points_exchange",
+      "installment"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "双龙标准信用卡",
+      "双龙公务卡"
     ],
     "card_brands": [
       "银联"
@@ -2214,39 +2953,41 @@
       "330700"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-12-06",
-    "end_date": "2027-02-07",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.8,
-      "cap_amount": 32.0,
+      "discount_rate": 0.88,
+      "cap_amount": 40.0,
       "cap_period": "per_month",
       "threshold_amount": 80.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 73
+      "benefit_score": 79
     },
     "channel": [
+      "official_site",
       "app",
-      "offline"
+      "unionpay"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-21"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/jhbank-2026-001",
+    "primary_source_url": "https://www.jhccb.com.cn/",
     "tags": [
       "金华专属",
-      "商超"
+      "双龙卡"
     ],
-    "created_at": "2026-12-09T10:00:00+08:00",
-    "updated_at": "2026-12-21T15:00:00+08:00",
+    "created_at": "2026-11-26T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -2254,14 +2995,15 @@
     "issuer_code": "JSBANK",
     "issuer_name": "江苏银行",
     "issuer_tier": "T3",
-    "title": "示例：江苏苏宁商圈满150减30",
-    "summary": "江苏省内合作商超百货消费满150元立减30元",
+    "title": "江苏银行支付宝缴费满减及12306/滴滴高德打车立减",
+    "summary": "支付宝水电气缴费满减、12306购票及滴滴/高德打车随机立减，叠加淘宝京东分期满减",
     "activity_types": [
       "threshold_reduction",
-      "supermarket"
+      "transport",
+      "online"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "江苏银行个人信用卡"
     ],
     "card_brands": [
       "银联"
@@ -2274,38 +3016,102 @@
       "320000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-12-04",
-    "end_date": "2027-02-02",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.8,
+      "discount_rate": 0.88,
       "cap_amount": 60.0,
       "cap_period": "per_month",
-      "threshold_amount": 150.0,
+      "threshold_amount": 30.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 76
+      "benefit_score": 82
     },
     "channel": [
-      "app",
-      "offline"
+      "official_site",
+      "app"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-21"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/jsbank-2026-001",
+    "primary_source_url": "https://www.jsbchina.cn/",
     "tags": [
-      "江苏专属"
+      "江苏专属",
+      "12306",
+      "生活缴费"
     ],
-    "created_at": "2026-12-06T10:00:00+08:00",
-    "updated_at": "2026-12-21T15:00:00+08:00",
+    "created_at": "2026-12-08T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "JSBANK-2026-002",
+    "issuer_code": "JSBANK",
+    "issuer_name": "江苏银行",
+    "issuer_tier": "T3",
+    "title": "江苏银行62银联信用卡境外（含港澳台）线下笔笔返现",
+    "summary": "62开头银联信用卡在境外（含港澳台）线下商户刷卡享笔笔返现优惠",
+    "activity_types": [
+      "cashback",
+      "overseas"
+    ],
+    "card_products": [
+      "江苏银行62开头银联信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "跨境",
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 2.0,
+      "discount_rate": null,
+      "cap_amount": 200.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 57
+    },
+    "channel": [
+      "official_site",
+      "app",
+      "unionpay"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.jsbchina.cn/",
+    "tags": [
+      "境外返现",
+      "银联62"
+    ],
+    "created_at": "2026-11-24T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -2313,14 +3119,15 @@
     "issuer_code": "JXBANK",
     "issuer_name": "嘉兴银行",
     "issuer_tier": "T2",
-    "title": "示例：嘉兴南湖商圈餐饮满100减20",
-    "summary": "嘉兴合作餐饮商户每周五六满100元立减20元",
+    "title": "嘉兴银行数字人民币及微信银行民生商户支付立减",
+    "summary": "嘉兴地区通过数字人民币、手机银行及微信银行在合作民生商户享消费立减",
     "activity_types": [
       "threshold_reduction",
-      "dining"
+      "online",
+      "merchant"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "嘉兴银行个人银行卡/信用卡"
     ],
     "card_brands": [
       "银联"
@@ -2333,39 +3140,41 @@
       "330400"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-24",
-    "end_date": "2027-02-17",
+    "start_date": "2026-04-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.8,
-      "cap_amount": 40.0,
+      "discount_rate": 0.85,
+      "cap_amount": 30.0,
       "cap_period": "per_month",
-      "threshold_amount": 100.0,
+      "threshold_amount": 50.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 73
+      "benefit_score": 78
     },
     "channel": [
+      "official_site",
       "app",
-      "offline"
+      "wechat"
     ],
     "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-23"
+      "level": "B",
+      "verified": false,
+      "verified_at": null
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/jxbank-2026-001",
+    "primary_source_url": "https://www.bojx.com/",
     "tags": [
       "嘉兴专属",
-      "餐饮"
+      "数字人民币"
     ],
-    "created_at": "2026-11-28T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "created_at": "2026-11-22T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -2373,59 +3182,63 @@
     "issuer_code": "NBCB",
     "issuer_name": "宁波银行",
     "issuer_tier": "T3",
-    "title": "示例：宁波银行本地新户首刷礼",
-    "summary": "宁波地区新户发卡30天内首刷满99元赠150元本地商超券",
+    "title": "宁波银行美运耀红/悦蓝/菁英白新户1元购100元微信立减金",
+    "summary": "新户核卡激活达标享“1元购100元微信立减金券包”或首刷迎新礼（全国通用）",
     "activity_types": [
       "new_card",
       "first_spend"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "美国运通耀红卡",
+      "悦蓝卡",
+      "菁英白金卡"
     ],
     "card_brands": [
-      "银联"
+      "AMEX",
+      "银联",
+      "Visa"
     ],
     "target_audience": [
       "新户"
     ],
-    "area_scope": "city",
-    "area_codes": [
-      "330200"
-    ],
+    "area_scope": "national",
+    "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-11-29",
-    "end_date": "2027-02-27",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "gift",
       "cashback_rate": null,
       "discount_rate": null,
-      "cap_amount": 150.0,
+      "cap_amount": 100.0,
       "cap_period": "per_year",
-      "threshold_amount": 99.0,
+      "threshold_amount": 1.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": 150.0,
-      "benefit_score": 50
+      "gift_value_est": 100.0,
+      "benefit_score": 53
     },
     "channel": [
-      "app",
-      "offline"
+      "official_site",
+      "app"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/nbcb-2026-001",
+    "primary_source_url": "https://www.nbcb.com.cn/",
     "tags": [
-      "宁波专属",
-      "新户礼"
+      "新户礼",
+      "全国通用",
+      "立减金"
     ],
-    "created_at": "2026-12-04T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "created_at": "2026-12-05T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -2433,72 +3246,79 @@
     "issuer_code": "NBCB",
     "issuer_name": "宁波银行",
     "issuer_tier": "T3",
-    "title": "示例：宁波银行全国通用线上支付返现",
-    "summary": "宁波银行信用卡全国通用线上快捷支付享3%返现（验证发卡行属地≠活动适用地）",
+    "title": "宁波银行悦蓝/玫瑰金/菁英白境外消费达标阶梯返现",
+    "summary": "境外消费达标享月度阶梯比例返现，另有百夫长白金卡京东/携程迎新立减金礼遇",
     "activity_types": [
       "cashback",
-      "online"
+      "overseas"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "悦蓝卡",
+      "玫瑰金卡",
+      "菁英白金卡"
     ],
     "card_brands": [
-      "银联"
+      "Visa",
+      "Mastercard",
+      "AMEX"
     ],
     "target_audience": [
+      "跨境",
       "存量"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-11-14",
-    "end_date": "2027-03-14",
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "cashback",
-      "cashback_rate": 3.0,
+      "cashback_rate": 5.0,
       "discount_rate": null,
-      "cap_amount": 80.0,
+      "cap_amount": 300.0,
       "cap_period": "per_month",
-      "threshold_amount": 100.0,
+      "threshold_amount": 1000.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 52
+      "benefit_score": 65
     },
     "channel": [
-      "app",
-      "official_site"
+      "official_site",
+      "app"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/nbcb-2026-002",
+    "primary_source_url": "https://www.nbcb.com.cn/",
     "tags": [
-      "全国通用",
-      "口径边界样本"
+      "境外返现",
+      "全国通用"
     ],
-    "created_at": "2026-11-19T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "created_at": "2026-11-28T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
-    "id": "NBTSB-2026-001",
-    "issuer_code": "NBTSB",
-    "issuer_name": "宁波通商银行",
+    "id": "NBCB-2026-003",
+    "issuer_code": "NBCB",
+    "issuer_name": "宁波银行",
     "issuer_tier": "T3",
-    "title": "示例：宁波通商本地餐饮周末满100减25",
-    "summary": "宁波市合作餐饮门店周末使用宁波通商信用卡满100减25元",
+    "title": "宁波本地特惠商圈周末满减与分期立减（仅限宁波）",
+    "summary": "仅限宁波地区合作天一商圈/阪急等餐饮商超周末满100减25及分期立减",
     "activity_types": [
       "threshold_reduction",
-      "dining"
+      "dining",
+      "merchant"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "宁波银行个人信用卡"
     ],
     "card_brands": [
       "银联"
@@ -2511,10 +3331,11 @@
       "330200"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-24",
-    "end_date": "2027-02-12",
+    "start_date": "2026-04-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -2525,25 +3346,89 @@
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 74
+      "benefit_score": 79
     },
     "channel": [
+      "official_site",
       "app",
       "offline"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/nbtsb-2026-001",
+    "primary_source_url": "https://www.nbcb.com.cn/",
     "tags": [
       "宁波专属",
-      "餐饮"
+      "餐饮商圈"
+    ],
+    "created_at": "2026-12-01T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "NBTSB-2026-001",
+    "issuer_code": "NBTSB",
+    "issuer_name": "宁波通商银行",
+    "issuer_tier": "T3",
+    "title": "宁波通商银行宁波本地商超餐饮云闪付满减（仅限宁波）",
+    "summary": "宁波市本地合作商超及餐饮门店使用云闪付支付享满100减20元优惠",
+    "activity_types": [
+      "threshold_reduction",
+      "dining",
+      "supermarket"
+    ],
+    "card_products": [
+      "宁波通商银行银联卡/信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "city",
+    "area_codes": [
+      "330200"
+    ],
+    "exclude_area_codes": [],
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.8,
+      "cap_amount": 40.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 78
+    },
+    "channel": [
+      "official_site",
+      "app",
+      "unionpay"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.ncbank.cn/",
+    "tags": [
+      "宁波专属",
+      "云闪付"
     ],
     "created_at": "2026-11-29T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -2551,14 +3436,15 @@
     "issuer_code": "NJBANK",
     "issuer_name": "南京银行",
     "issuer_tier": "T3",
-    "title": "示例：南京鑫梦享国庆商超满减（已结束）",
-    "summary": "南京市合作商超国庆满120元立减25元（历史已结束样本）",
+    "title": "南京银行鑫梦享2026秋季商圈满减（已结束）",
+    "summary": "2026秋季南京合作商圈餐饮商超满120减25元（已到期自动下线）",
     "activity_types": [
       "threshold_reduction",
+      "dining",
       "supermarket"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "南京银行鑫梦享信用卡"
     ],
     "card_brands": [
       "银联"
@@ -2571,10 +3457,11 @@
       "320100"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-09-20",
-    "end_date": "2026-10-25",
+    "start_date": "2026-09-01",
+    "end_date": "2026-11-30",
     "is_long_term": false,
     "status": "ended",
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -2585,7 +3472,7 @@
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 74
+      "benefit_score": 76
     },
     "channel": [
       "official_site",
@@ -2594,16 +3481,16 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-12-01"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/njbank-2026-001",
+    "primary_source_url": "https://www.njcb.com.cn/",
     "tags": [
-      "历史活动",
+      "历史下线",
       "南京专属"
     ],
-    "created_at": "2026-09-20T10:00:00+08:00",
-    "updated_at": "2026-10-25T15:00:00+08:00",
+    "created_at": "2026-09-01T10:00:00+08:00",
+    "updated_at": "2026-12-01T10:00:00+08:00",
     "version": 1
   },
   {
@@ -2611,39 +3498,44 @@
     "issuer_code": "PAB",
     "issuer_name": "平安银行",
     "issuer_tier": "T1",
-    "title": "示例：平安好车主加油88折返现",
-    "summary": "达标车主卡持卡人指定加油充电消费享12%返现，月封顶100元",
+    "title": "平安跨年礼·全民消费券（六大场景满减立返）",
+    "summary": "覆盖通用消费、旅行度假、数码电子、本地生活六大场景，口袋银行App领券享满减或立返",
     "activity_types": [
-      "cashback",
-      "fuel"
+      "festival",
+      "threshold_reduction",
+      "dining",
+      "travel"
     ],
     "card_products": [
-      "平安好车主白金卡"
+      "平安银行个人信用卡"
     ],
     "card_brands": [
-      "银联"
+      "银联",
+      "Visa",
+      "Mastercard"
     ],
     "target_audience": [
-      "车主"
+      "存量"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-08-26",
-    "end_date": "2027-05-23",
+    "start_date": "2026-12-15",
+    "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
+    "is_new": true,
     "benefit": {
-      "type": "cashback",
-      "cashback_rate": 12.0,
-      "discount_rate": null,
-      "cap_amount": 100.0,
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.85,
+      "cap_amount": 200.0,
       "cap_period": "per_month",
-      "threshold_amount": 200.0,
+      "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 84
+      "benefit_score": 85
     },
     "channel": [
       "official_site",
@@ -2652,16 +3544,140 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/pab-2026-001",
+    "primary_source_url": "https://creditcard.pingan.com/",
     "tags": [
-      "加油",
-      "高返现"
+      "跨年消费券",
+      "六大场景",
+      "新上线"
     ],
-    "created_at": "2026-08-31T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "created_at": "2026-12-24T08:10:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "PAB-2026-002",
+    "issuer_code": "PAB",
+    "issuer_name": "平安银行",
+    "issuer_tier": "T1",
+    "title": "平安悦享白金卡AI生活版权益与Token兑换生态",
+    "summary": "联动主流AI平台提供AI会员权益及Token额度月度达标兑换",
+    "activity_types": [
+      "other_benefit",
+      "online"
+    ],
+    "card_products": [
+      "平安悦享白金卡AI生活版"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "年轻/校园",
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-06-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": null
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.pingan.com/",
+    "tags": [
+      "AI权益",
+      "悦享白",
+      "非数值权益"
+    ],
+    "created_at": "2026-11-10T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "PAB-2026-003",
+    "issuer_code": "PAB",
+    "issuer_name": "平安银行",
+    "issuer_tier": "T1",
+    "title": "运通百夫长白金卡全新积分计划及购机票赠航延险",
+    "summary": "购机票赠航延险或享2倍积分奖励，配套焕新升级百夫长高端商旅积分体系",
+    "activity_types": [
+      "points_multiplier",
+      "insurance",
+      "travel"
+    ],
+    "card_products": [
+      "平安美国运通百夫长白金卡"
+    ],
+    "card_brands": [
+      "AMEX"
+    ],
+    "target_audience": [
+      "高端",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "points",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": 0.0,
+      "points_multiplier": 2.0,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 34
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.pingan.com/",
+    "tags": [
+      "百夫长",
+      "2倍积分",
+      "航延险"
+    ],
+    "created_at": "2026-11-01T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -2669,14 +3685,14 @@
     "issuer_code": "PSBC",
     "issuer_name": "中国邮政储蓄银行",
     "issuer_tier": "T1",
-    "title": "示例：悦享周末商超满100减20",
-    "summary": "每周六日在指定商超使用云闪付绑定邮储信用卡满100减20元",
+    "title": "云闪付绿色出行0.1元购公交地铁乘车券",
+    "summary": "云闪付绑卡享公交地铁出行低至0.1元购乘车券及1折民生出行立减",
     "activity_types": [
       "threshold_reduction",
-      "supermarket"
+      "transport"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "邮储银行62开头银联信用卡"
     ],
     "card_brands": [
       "银联"
@@ -2687,39 +3703,104 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-11-14",
-    "end_date": "2026-12-27",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.8,
-      "cap_amount": 40.0,
+      "discount_rate": 0.1,
+      "cap_amount": 30.0,
       "cap_period": "per_month",
-      "threshold_amount": 100.0,
+      "threshold_amount": 2.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 79
+      "benefit_score": 84
     },
     "channel": [
+      "official_site",
       "app",
-      "unionpay"
+      "unionpay",
+      "wechat"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/psbc-2026-001",
+    "primary_source_url": "https://www.psbc.com/cn/grfw/xyk/",
     "tags": [
-      "周末",
-      "商超"
+      "绿色出行",
+      "地铁公交",
+      "云闪付"
     ],
-    "created_at": "2026-11-19T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "created_at": "2026-12-02T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "PSBC-2026-002",
+    "issuer_code": "PSBC",
+    "issuer_name": "中国邮政储蓄银行",
+    "issuer_tier": "T1",
+    "title": "邮储快捷支付满减与积分兑换优惠",
+    "summary": "微信、支付宝、京东绑卡消费享日常满减立减、积分兑换及分期费率优惠",
+    "activity_types": [
+      "threshold_reduction",
+      "online",
+      "points_exchange"
+    ],
+    "card_products": [
+      "邮储银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-04-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.9,
+      "cap_amount": 40.0,
+      "cap_period": "per_month",
+      "threshold_amount": 50.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 85
+    },
+    "channel": [
+      "official_site",
+      "app",
+      "wechat"
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.psbc.com/cn/grfw/xyk/",
+    "tags": [
+      "快捷支付",
+      "积分兑换"
+    ],
+    "created_at": "2026-11-18T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -2727,58 +3808,63 @@
     "issuer_code": "SCB_CN",
     "issuer_name": "渣打银行（中国）",
     "issuer_tier": "T3",
-    "title": "示例：渣打臻程海淘返现8%",
-    "summary": "渣打臻程信用卡境外线上商户单月满额享8%返现，月封顶500元",
+    "title": "渣打中国新客及高端理财达标享IHG优悦会/东航/携程积分礼遇",
+    "summary": "新客及白金/钻石理财达标享洲际IHG优悦会、东航、携程积分兑换及全球电汇礼遇",
     "activity_types": [
-      "cashback",
-      "overseas"
+      "new_card",
+      "travel",
+      "points_exchange"
     ],
     "card_products": [
-      "臻程白金卡"
+      "渣打白金/钻石卡",
+      "东航/携程联名卡"
     ],
     "card_brands": [
+      "银联",
       "Visa"
     ],
     "target_audience": [
       "高端",
-      "跨境"
+      "商旅"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-10-25",
-    "end_date": "2027-03-24",
+    "start_date": "2026-02-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
-      "type": "cashback",
-      "cashback_rate": 8.0,
+      "type": "gift",
+      "cashback_rate": null,
       "discount_rate": null,
       "cap_amount": 500.0,
-      "cap_period": "per_month",
-      "threshold_amount": 2000.0,
+      "cap_period": "per_year",
+      "threshold_amount": 1000.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 78
+      "gift_value_est": 500.0,
+      "benefit_score": 87
     },
     "channel": [
       "official_site",
       "app"
     ],
     "confidence": {
-      "level": "C",
+      "level": "B",
       "verified": false,
       "verified_at": null
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/scb_cn-2026-001",
+    "primary_source_url": "https://www.sc.com/cn/",
     "tags": [
       "外资行",
-      "境外"
+      "IHG",
+      "商旅"
     ],
-    "created_at": "2026-10-30T10:00:00+08:00",
-    "updated_at": "2026-12-06T15:00:00+08:00",
+    "created_at": "2026-11-10T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -2786,14 +3872,79 @@
     "issuer_code": "SHBANK",
     "issuer_name": "上海银行",
     "issuer_tier": "T3",
-    "title": "示例：上海美好生活咖啡饮品半价",
-    "summary": "上海市合作连锁咖啡品牌周二至周四5折优惠，封顶20元",
+    "title": "上海银行岁末多级消费达标多重券包及Visa境外返现",
+    "summary": "燃情岁末多级消费达标任选多重券包，叠加Visa卡境外消费返现及海淘双重优惠",
     "activity_types": [
-      "merchant",
-      "dining"
+      "festival",
+      "cashback",
+      "overseas"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "上海银行个人信用卡",
+      "Visa信用卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa"
+    ],
+    "target_audience": [
+      "存量",
+      "跨境"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-11-01",
+    "end_date": "2027-01-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 5.0,
+      "discount_rate": null,
+      "cap_amount": 300.0,
+      "cap_period": "per_month",
+      "threshold_amount": 500.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 63
+    },
+    "channel": [
+      "official_site",
+      "app",
+      "wechat"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.bosc.cn/",
+    "tags": [
+      "岁末达标",
+      "境外返现"
+    ],
+    "created_at": "2026-12-22T11:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "SHBANK-2026-002",
+    "issuer_code": "SHBANK",
+    "issuer_name": "上海银行",
+    "issuer_tier": "T3",
+    "title": "上海旅游节乐享主题卡本地老字号与商圈茶饮立减",
+    "summary": "覆盖上海老字号商户、热门茶饮品牌及本地重点商圈消费满减立减",
+    "activity_types": [
+      "merchant",
+      "dining",
+      "travel"
+    ],
+    "card_products": [
+      "上海旅游节乐享主题信用卡"
     ],
     "card_brands": [
       "银联"
@@ -2806,39 +3957,42 @@
       "310000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-24",
-    "end_date": "2027-02-22",
+    "start_date": "2026-06-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.5,
-      "cap_amount": 40.0,
+      "discount_rate": 0.8,
+      "cap_amount": 50.0,
       "cap_period": "per_month",
-      "threshold_amount": 20.0,
+      "threshold_amount": 50.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 76
+      "benefit_score": 77
     },
     "channel": [
+      "official_site",
       "app",
       "wechat"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/shbank-2026-001",
+    "primary_source_url": "https://www.bosc.cn/",
     "tags": [
       "上海专属",
-      "餐饮"
+      "老字号",
+      "商圈"
     ],
-    "created_at": "2026-11-26T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "created_at": "2026-11-15T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -2846,39 +4000,41 @@
     "issuer_code": "SPDB",
     "issuer_name": "上海浦东发展银行",
     "issuer_tier": "T1",
-    "title": "示例：超6红包消费天天抽",
-    "summary": "每日首笔快捷支付满16元获抽奖资格，最高得66元刷卡金",
+    "title": "万事达卡境外Apple Pay首刷100%返现及笔笔2%返现",
+    "summary": "境外Apple Pay首刷享100%返现（至高20元）叠加境外交易笔笔2%返现",
     "activity_types": [
-      "lottery",
-      "online"
+      "cashback",
+      "overseas"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "浦发万事达信用卡"
     ],
     "card_brands": [
-      "银联"
+      "Mastercard"
     ],
     "target_audience": [
+      "跨境",
       "存量"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-11-24",
-    "end_date": "2027-01-28",
+    "start_date": "2026-04-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
-      "type": "gift",
-      "cashback_rate": null,
+      "type": "cashback",
+      "cashback_rate": 2.0,
       "discount_rate": null,
-      "cap_amount": 66.0,
+      "cap_amount": 200.0,
       "cap_period": "per_month",
-      "threshold_amount": 16.0,
+      "threshold_amount": 0.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": 66.0,
-      "benefit_score": 47
+      "gift_value_est": null,
+      "benefit_score": 57
     },
     "channel": [
       "official_site",
@@ -2887,16 +4043,76 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/spdb-2026-001",
+    "primary_source_url": "https://ccc.spdb.com.cn/",
     "tags": [
-      "抽奖",
-      "日常消费"
+      "境外返现",
+      "Apple Pay"
     ],
-    "created_at": "2026-11-29T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "created_at": "2026-12-10T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "SPDB-2026-002",
+    "issuer_code": "SPDB",
+    "issuer_name": "上海浦东发展银行",
+    "issuer_tier": "T1",
+    "title": "银联车主卡加油/充电85折返现（月最高70元）",
+    "summary": "当月消费达标享指定加油、新能源充电85折返现，每月最高70元刷卡金",
+    "activity_types": [
+      "cashback",
+      "fuel"
+    ],
+    "card_products": [
+      "浦发银联车主信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "车主"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 15.0,
+      "discount_rate": null,
+      "cap_amount": 70.0,
+      "cap_period": "per_month",
+      "threshold_amount": 200.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 86
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://ccc.spdb.com.cn/",
+    "tags": [
+      "车主卡",
+      "加油",
+      "充电"
+    ],
+    "created_at": "2026-12-23T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -2904,14 +4120,15 @@
     "issuer_code": "SXBANK",
     "issuer_name": "绍兴银行",
     "issuer_tier": "T2",
-    "title": "示例：兰亭卡绍兴文旅景区门票5折",
-    "summary": "持绍兴银行信用卡购绍兴合作景区门票享5折，单笔封顶40元",
+    "title": "绍兴银行联动越城“越惠暖冬”银联惠民消费满减",
+    "summary": "配合绍兴越城区“越惠暖冬”消费季，绑卡消费可叠加地方汽车与通用惠民满减补贴",
     "activity_types": [
-      "merchant",
-      "travel"
+      "festival",
+      "threshold_reduction",
+      "merchant"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "绍兴银行银联卡"
     ],
     "card_brands": [
       "银联"
@@ -2924,39 +4141,42 @@
       "330600"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-19",
-    "end_date": "2027-03-19",
+    "start_date": "2026-12-01",
+    "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
+    "is_new": true,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.5,
-      "cap_amount": 40.0,
-      "cap_period": "per_txn",
-      "threshold_amount": 40.0,
+      "discount_rate": 0.85,
+      "cap_amount": 60.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
       "benefit_score": 76
     },
     "channel": [
+      "official_site",
       "app",
-      "wechat"
+      "unionpay"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/sxbank-2026-001",
+    "primary_source_url": "https://www.sxccb.com/",
     "tags": [
       "绍兴专属",
-      "文旅"
+      "越惠暖冬",
+      "新上线"
     ],
-    "created_at": "2026-11-24T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "created_at": "2026-12-23T15:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -2964,14 +4184,14 @@
     "issuer_code": "TZBANK",
     "issuer_name": "台州银行",
     "issuer_tier": "T2",
-    "title": "示例：台州本地商户周末满100减20",
-    "summary": "台州椒江、黄岩、路桥合作商户周末消费满100元立减20元",
+    "title": "台州银行银联卡本地生活便民满减活动",
+    "summary": "台州地区通过台行移动营业厅App及云闪付参与本地商超、餐饮等便民消费满减",
     "activity_types": [
-      "threshold_reduction",
-      "merchant"
+      "merchant",
+      "supermarket"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "台州银行银联信用卡/银行卡"
     ],
     "card_brands": [
       "银联"
@@ -2984,39 +4204,41 @@
       "331000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-24",
-    "end_date": "2026-12-29",
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.8,
-      "cap_amount": 40.0,
+      "discount_rate": 0.88,
+      "cap_amount": 30.0,
       "cap_period": "per_month",
-      "threshold_amount": 100.0,
+      "threshold_amount": 50.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 73
+      "benefit_score": 78
     },
     "channel": [
+      "official_site",
       "app",
-      "offline"
+      "unionpay"
     ],
     "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-22"
+      "level": "B",
+      "verified": false,
+      "verified_at": null
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/tzbank-2026-001",
+    "primary_source_url": "https://www.tzbank.com/",
     "tags": [
       "台州专属",
-      "即将结束"
+      "便民满减"
     ],
-    "created_at": "2026-11-29T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "created_at": "2026-11-28T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -3024,14 +4246,18 @@
     "issuer_code": "WZBANK",
     "issuer_name": "温州银行",
     "issuer_tier": "T2",
-    "title": "示例：温州消费返现季最高返5%",
-    "summary": "温州地区合作百货及餐饮消费享5%返现，单月封顶100元",
+    "title": "温州银行信用卡本地文旅加油商超满减及积分兑立减金",
+    "summary": "温州本地合作文旅、加油与商超刷卡满减，支持积分兑换话费与支付立减金",
     "activity_types": [
-      "cashback",
-      "merchant"
+      "threshold_reduction",
+      "merchant",
+      "points_exchange"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "温州银行标准卡",
+      "悦卡",
+      "尊享白金卡",
+      "心想卡"
     ],
     "card_brands": [
       "银联"
@@ -3044,40 +4270,42 @@
       "330300"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-12-28",
-    "end_date": "2027-02-27",
+    "start_date": "2026-02-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
-    "status": "upcoming",
+    "status": "active",
+    "is_new": false,
     "benefit": {
-      "type": "cashback",
-      "cashback_rate": 5.0,
-      "discount_rate": null,
-      "cap_amount": 100.0,
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.85,
+      "cap_amount": 50.0,
       "cap_period": "per_month",
       "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 54
+      "benefit_score": 79
     },
     "channel": [
+      "official_site",
       "app",
-      "wechat"
+      "offline"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/wzbank-2026-001",
+    "primary_source_url": "https://www.wzcb.com.cn/",
     "tags": [
       "温州专属",
-      "返现",
-      "即将开始"
+      "加油商超",
+      "积分兑换"
     ],
-    "created_at": "2026-12-22T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "created_at": "2026-12-06T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -3085,61 +4313,65 @@
     "issuer_code": "ZJMTCB",
     "issuer_name": "浙江民泰商业银行",
     "issuer_tier": "T2",
-    "title": "示例：民泰小微车主加油满200减25",
-    "summary": "台州与杭州合作加油站刷民泰信用卡满200元立减25元",
+    "title": "民泰“泰惊喜/泰漂亮/泰炫了”信用卡商户满减与积分兑换",
+    "summary": "民泰系列信用卡享节假日特惠商户满减、云闪付支付立减及积分商城好礼兑换",
     "activity_types": [
-      "threshold_reduction",
-      "fuel"
+      "merchant",
+      "points_exchange",
+      "festival"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "泰惊喜卡",
+      "泰漂亮卡",
+      "泰炫了白金/金卡"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
-      "车主"
+      "存量"
     ],
-    "area_scope": "city",
+    "area_scope": "province",
     "area_codes": [
-      "331000",
-      "330100"
+      "330000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-29",
-    "end_date": "2027-02-27",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.875,
-      "cap_amount": 50.0,
+      "discount_rate": 0.85,
+      "cap_amount": 40.0,
       "cap_period": "per_month",
-      "threshold_amount": 200.0,
+      "threshold_amount": 80.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 76
+      "benefit_score": 81
     },
     "channel": [
+      "official_site",
       "app",
-      "offline"
+      "unionpay"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/zjmtcb-2026-001",
+    "primary_source_url": "https://www.mintaibank.com/",
     "tags": [
-      "台州",
-      "杭州",
-      "加油"
+      "浙江专属",
+      "民泰系列卡",
+      "积分兑换"
     ],
-    "created_at": "2026-12-02T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "created_at": "2026-11-30T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -3147,11 +4379,12 @@
     "issuer_code": "ZJRCU",
     "issuer_name": "浙江农商联合银行",
     "issuer_tier": "T2",
-    "title": "示例：丰收信用卡新户首刷满50送88元立减金",
-    "summary": "浙江农商体系丰收信用卡新户首刷满50元即赠88元微信立减金",
+    "title": "丰收信用卡“丰收互联”商超农贸及加油满50减10",
+    "summary": "浙江省内依托丰收互联App在合作商超、农贸市场、百货及加油站享满50减10立减",
     "activity_types": [
-      "new_card",
-      "first_spend"
+      "threshold_reduction",
+      "supermarket",
+      "fuel"
     ],
     "card_products": [
       "丰收信用卡"
@@ -3160,63 +4393,65 @@
       "银联"
     ],
     "target_audience": [
-      "新户"
+      "存量"
     ],
     "area_scope": "province",
     "area_codes": [
       "330000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-04",
-    "end_date": "2027-03-24",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
-      "type": "gift",
+      "type": "discount",
       "cashback_rate": null,
-      "discount_rate": null,
-      "cap_amount": 88.0,
-      "cap_period": "per_year",
+      "discount_rate": 0.8,
+      "cap_amount": 40.0,
+      "cap_period": "per_month",
       "threshold_amount": 50.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": 88.0,
-      "benefit_score": 46
+      "gift_value_est": null,
+      "benefit_score": 81
     },
     "channel": [
+      "official_site",
       "app",
-      "wechat",
       "offline"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/zjrcu-2026-001",
+    "primary_source_url": "https://www.zj96596.com/",
     "tags": [
-      "浙江专属",
+      "浙江农商",
       "丰收卡",
-      "新户礼"
+      "商超加油"
     ],
-    "created_at": "2026-11-14T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
-    "version": 1
+    "created_at": "2026-12-20T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
   },
   {
     "id": "ZJRCU-2026-002",
     "issuer_code": "ZJRCU",
     "issuer_name": "浙江农商联合银行",
     "issuer_tier": "T2",
-    "title": "示例：丰收驿站县域商超满60减15",
-    "summary": "浙江省辖内合作县域商超使用丰收互联扫码满60元立减15元",
+    "title": "丰收银联信用卡叠加浙江银联“红火计划”及文旅消费券",
+    "summary": "绑定云闪付享中国银联浙江分公司红火计划商户满减及跨年/年货节消费券叠加立减",
     "activity_types": [
-      "threshold_reduction",
-      "supermarket"
+      "merchant",
+      "festival",
+      "dining"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "丰收银联标准信用卡"
     ],
     "card_brands": [
       "银联"
@@ -3229,40 +4464,42 @@
       "330000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-19",
-    "end_date": "2026-12-30",
+    "start_date": "2026-12-01",
+    "end_date": "2027-02-28",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "active",
+    "is_new": true,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.75,
-      "cap_amount": 45.0,
+      "discount_rate": 0.85,
+      "cap_amount": 60.0,
       "cap_period": "per_month",
-      "threshold_amount": 60.0,
+      "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 76
+      "benefit_score": 78
     },
     "channel": [
       "app",
+      "unionpay",
       "offline"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/zjrcu-2026-002",
+    "primary_source_url": "https://www.zj96596.com/",
     "tags": [
       "浙江专属",
-      "商超",
-      "即将结束"
+      "云闪付",
+      "消费券"
     ],
-    "created_at": "2026-11-24T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "created_at": "2026-12-24T08:35:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   },
   {
@@ -3270,19 +4507,21 @@
     "issuer_code": "ZJTLCB",
     "issuer_name": "浙江泰隆商业银行",
     "issuer_tier": "T2",
-    "title": "示例：泰隆信用卡分期费率6折优惠",
-    "summary": "浙江省内泰隆信用卡客户办理账单分期享手续费6折，月费率0.36%",
+    "title": "泰隆信用卡小微商旅及云闪付节日商户满减",
+    "summary": "面向浙江省内小微与车主客群，结合手机银行及云闪付发放节日商户满减券与支付立减金",
     "activity_types": [
-      "installment",
-      "bill"
+      "threshold_reduction",
+      "merchant",
+      "fuel"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "泰隆银行个人信用卡"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
+      "车主",
       "存量"
     ],
     "area_scope": "province",
@@ -3290,39 +4529,42 @@
       "330000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-14",
-    "end_date": "2027-03-14",
+    "start_date": "2026-02-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
+    "is_new": false,
     "benefit": {
-      "type": "fee_waiver",
+      "type": "discount",
       "cashback_rate": null,
-      "discount_rate": null,
-      "cap_amount": 240.0,
-      "cap_period": "per_year",
-      "threshold_amount": 500.0,
+      "discount_rate": 0.85,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
       "points_multiplier": null,
-      "installment_fee_rate": 0.0036,
+      "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 64
+      "benefit_score": 81
     },
     "channel": [
+      "official_site",
       "app",
-      "official_site"
+      "unionpay"
     ],
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-21"
+      "verified_at": "2026-12-24"
     },
     "sources_count": 1,
-    "primary_source_url": "https://example.com/credit-card-demo/zjtlcb-2026-001",
+    "primary_source_url": "https://www.zjtlcb.com/",
     "tags": [
       "浙江专属",
-      "分期"
+      "小微车主",
+      "云闪付"
     ],
-    "created_at": "2026-11-19T10:00:00+08:00",
-    "updated_at": "2026-12-21T15:00:00+08:00",
+    "created_at": "2026-12-03T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

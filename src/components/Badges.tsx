@@ -66,6 +66,13 @@ export const ConfidenceBadge: React.FC<{ level: 'A' | 'B' | 'C' }> = ({ level })
   );
 };
 
+export const NewBadge: React.FC<{ label?: string }> = ({ label = '新上线' }) => (
+  <span className="inline-flex items-center gap-1 rounded-full bg-accent/12 text-accent px-2 py-0.5 text-[10px] font-semibold whitespace-nowrap">
+    <span className="w-1.5 h-1.5 rounded-full bg-accent shrink-0" aria-hidden="true" />
+    {label}
+  </span>
+);
+
 export const BankBadge: React.FC<{
   name: string;
   tier?: string;

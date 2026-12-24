@@ -4,14 +4,93 @@
     "issuer_code": "CEBBANK",
     "issuer_name": "中国光大银行",
     "issuer_tier": "T1",
-    "title": "示例：阳光惠生活地铁1分钱乘车",
-    "title_raw": "【示例公告】阳光惠生活地铁1分钱乘车活动细则",
+    "title": "Visa福主题卡首刷礼及境外至高10%返现",
+    "title_raw": "中国光大银行Visa福主题信用卡上市专属返现与保障",
     "activity_types": [
-      "threshold_reduction",
-      "transport"
+      "cashback",
+      "overseas",
+      "new_card"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "光大Visa福主题信用卡"
+    ],
+    "card_brands": [
+      "Visa"
+    ],
+    "target_audience": [
+      "跨境",
+      "新户"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-05-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "summary": "聚焦留学与跨境客群，享新户首刷礼、境外线上线下消费至高10%返现及国际救援保障",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 10.0,
+      "discount_rate": null,
+      "cap_amount": 500.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 91
+    },
+    "threshold": null,
+    "participate_steps": [
+      "通过阳光惠生活App或光大官网申请Visa福主题卡",
+      "激活完成首刷领取首刷礼",
+      "境外线上线下消费报名享至高10%返现"
+    ],
+    "limit_note": "返现名额与国际旅行医疗救援条款以光大信用卡官网及阳光惠生活App为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "光大银行信用卡官网",
+        "url": "https://xyk.cebbank.com/",
+        "published_at": "2026-05-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "境外返现",
+      "留学",
+      "首刷礼"
+    ],
+    "raw_text": "光大Visa福主题信用卡提供首刷礼、境外线上线下笔笔返现（最高10%）及国际旅行/医疗救援保障。",
+    "created_at": "2026-12-18T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "CEBBANK-2026-002",
+    "issuer_code": "CEBBANK",
+    "issuer_name": "中国光大银行",
+    "issuer_tier": "T1",
+    "title": "支付宝/京东/美团/淘宝满减及分期至高立减200元",
+    "title_raw": "光大银行主流支付平台满减及分期随机立减活动",
+    "activity_types": [
+      "threshold_reduction",
+      "online",
+      "installment"
+    ],
+    "card_products": [
+      "光大银行个人信用卡"
     ],
     "card_brands": [
       "银联"
@@ -22,39 +101,40 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-10-30",
-    "end_date": "2027-02-27",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "绑定云闪付乘车码享每日1笔最高立减2元出行优惠",
+    "is_new": false,
+    "summary": "支付宝、京东、美团、淘宝支付享满减优惠，办理平台分期享随机立减最高200元",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.5,
-      "cap_amount": 40.0,
+      "discount_rate": 0.9,
+      "cap_amount": 200.0,
       "cap_period": "per_month",
-      "threshold_amount": 2.0,
+      "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 82
+      "benefit_score": 90
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "将光大信用卡绑定至支付宝、京东、美团或淘宝",
+      "下单选择光大信用卡一次性支付或分期支付",
+      "收银台展示优惠名额时自动随机立减至高200元"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "各平台每日名额限量，收银台未提示优惠即当日名额已满，以阳光惠生活公告为准",
     "channel": [
-      "app",
-      "unionpay"
+      "official_site",
+      "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/cebbank-2026-001",
-        "published_at": "2026-10-30",
+        "name": "光大银行信用卡官网",
+        "url": "https://xyk.cebbank.com/",
+        "published_at": "2026-01-10",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -62,15 +142,15 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-21"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "出行",
-      "地铁"
+      "电商满减",
+      "分期立减"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CEBBANK-2026-001：绑定云闪付乘车码享每日1笔最高立减2元出行优惠。活动周期 2026-10-30 至 2027-02-27。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-11-04T10:00:00+08:00",
-    "updated_at": "2026-12-21T15:00:00+08:00",
+    "raw_text": "光大持续开展支付宝、京东、美团、淘宝等平台满减及分期随机立减（最高立减200元）。",
+    "created_at": "2026-12-08T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

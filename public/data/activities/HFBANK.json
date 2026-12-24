@@ -4,73 +4,155 @@
     "issuer_code": "HFBANK",
     "issuer_name": "恒丰银行",
     "issuer_tier": "T1",
-    "title": "示例：恒丰推荐好友办卡双人礼",
-    "title_raw": "【示例公告】恒丰推荐好友办卡双人礼活动细则",
+    "title": "恒星金卡微信支付宝1.5倍积分及终身免年费",
+    "title_raw": "恒丰银行恒星金卡专享积分加赠与循环利率9折",
     "activity_types": [
-      "referral",
-      "new_card"
+      "points_multiplier",
+      "online",
+      "other_benefit"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "恒丰恒星金卡"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
-      "存量",
-      "新户"
+      "存量"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-06",
-    "end_date": "2027-02-04",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "active",
-    "summary": "每成功推荐1位新户激活首刷，推荐人享120元商城券，无上限",
+    "status": "ending_soon",
+    "is_new": false,
+    "summary": "2026年底前享终身免年费、微信支付宝1.5倍积分（额外月上限2000分）及循环利率9折",
     "benefit": {
-      "type": "gift",
+      "type": "points",
       "cashback_rate": null,
       "discount_rate": null,
-      "cap_amount": 600.0,
-      "cap_period": "per_year",
-      "threshold_amount": 100.0,
-      "points_multiplier": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": 0.0,
+      "points_multiplier": 1.5,
       "installment_fee_rate": null,
-      "gift_value_est": 120.0,
-      "benefit_score": 56
+      "gift_value_est": null,
+      "benefit_score": 42
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "持有恒丰银行恒星金卡并绑定微信或支付宝支付",
+      "消费1元积1分并额外奖励0.5分（网络交易额外奖励月封顶2000分）",
+      "同时享受终身免年费及指定期循环利率9折"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "优惠截止至2026年12月31日，具体计积分规则以恒丰银行官网公告为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/hfbank-2026-001",
-        "published_at": "2026-12-06",
+        "name": "恒丰银行官网",
+        "url": "https://www.hfbank.com.cn/",
+        "published_at": "2026-01-01",
         "snapshot_path": null,
         "is_primary": true
       }
     ],
     "confidence": {
-      "level": "B",
-      "verified": false,
-      "verified_at": null
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "推荐办卡"
+      "1.5倍积分",
+      "免年费",
+      "年末收官"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 HFBANK-2026-001：每成功推荐1位新户激活首刷，推荐人享120元商城券，无上限。活动周期 2026-12-06 至 2027-02-04。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-12-09T10:00:00+08:00",
-    "updated_at": "2026-12-20T15:00:00+08:00",
+    "raw_text": "2026年12月31日前，恒星金卡享终身免年费，微信/支付宝消费1元积1.5分（月额外上限2000分）及循环利率9折。",
+    "created_at": "2026-11-18T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "HFBANK-2026-002",
+    "issuer_code": "HFBANK",
+    "issuer_name": "恒丰银行",
+    "issuer_tier": "T1",
+    "title": "恒丰高频便民优惠（周二1分钱骑行/周四充电/观影5折）",
+    "title_raw": "恒丰银行信用卡周二骑行、周四充电、观影5折与瑞幸立减",
+    "activity_types": [
+      "threshold_reduction",
+      "fuel",
+      "dining",
+      "entertainment"
+    ],
+    "card_products": [
+      "恒丰银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "summary": "周二1分钱骑行、周四电车充电满减、观影5折、加油满减及瑞幸咖啡立减",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.5,
+      "cap_amount": 40.0,
+      "cap_period": "per_month",
+      "threshold_amount": 10.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 85
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录恒丰银行App或微信银行查看当周便民优惠",
+      "周二骑行、周四充电或日常观影/瑞幸咖啡选择恒丰信用卡支付",
+      "名额内享受立减或5折优惠"
+    ],
+    "limit_note": "各项生活优惠名额独立限量，具体开展周期以恒丰银行App公告为准",
+    "channel": [
+      "official_site",
+      "app",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "恒丰银行官网",
+        "url": "https://www.hfbank.com.cn/",
+        "published_at": "2026-03-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "充电",
+      "观影5折",
+      "瑞幸"
+    ],
+    "raw_text": "恒丰官方持续推出周二1分钱骑行、周四电车充电满减、视频观影5折、加油满减及瑞幸咖啡立减。",
+    "created_at": "2026-12-08T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

@@ -52,13 +52,14 @@ interface KpiRowProps {
 export const KpiRow: React.FC<KpiRowProps> = ({ kpi, onOpenHealth }) => {
   const statuses = useFilters((s) => s.statuses);
   const setStatuses = useFilters((s) => s.setStatuses);
-  const setTimePreset = useFilters((s) => s.setTimePreset);
+  const onlyNew = useFilters((s) => s.onlyNew);
+  const toggleOnlyNew = useFilters((s) => s.toggleOnlyNew);
   const setViewMode = useFilters((s) => s.setViewMode);
 
   const animTotal = useAnimatedNumber(kpi.totalNonEnded);
   const animActive = useAnimatedNumber(kpi.activeCount);
   const animBanks = useAnimatedNumber(kpi.coveredBanks);
-  const animAdded = useAnimatedNumber(kpi.addedThisWeek);
+  const animNew = useAnimatedNumber(kpi.newCount);
   const animEnding = useAnimatedNumber(kpi.endingSoonCount);
 
   const freshnessStatus =
@@ -110,16 +111,16 @@ export const KpiRow: React.FC<KpiRowProps> = ({ kpi, onOpenHealth }) => {
         </span>
       ),
       active: false,
-      onClick: () => setViewMode('matrix'),
+      onClick: () => setViewMode('banks'),
       accentClass: 'text-ink dark:text-[#F5F5F7]',
     },
     {
       key: 'added',
-      label: '本周新增',
-      sub: '近 7 天首次入库',
-      value: <span className="num">{animAdded}</span>,
-      active: false,
-      onClick: () => setTimePreset('week'),
+      label: '近期新上线',
+      sub: onlyNew ? '已筛选新活动，再次点击恢复' : '点击仅看近 3 天新增活动',
+      value: <span className="num">{animNew}</span>,
+      active: onlyNew,
+      onClick: () => toggleOnlyNew(),
       accentClass: 'text-accent',
     },
     {

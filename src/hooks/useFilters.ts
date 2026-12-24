@@ -24,13 +24,15 @@ const VALID_SORTS = new Set<SortKey>([
   'start_desc',
   'updated_desc',
 ]);
-const VALID_MODES = new Set<ViewMode>(['list', 'matrix', 'charts', 'timeline']);
+const VALID_MODES = new Set<ViewMode>(['banks', 'list', 'matrix', 'charts', 'timeline']);
 const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 export interface FilterStore extends FilterCriteria {
   view: RegionView;
   sort: SortKey;
   viewMode: ViewMode;
+  selectedBankCode: string | null;
+  onlyNew: boolean;
   compareIds: string[];
   compareOpen: boolean;
   compareLimitNotice: string | null;
@@ -47,8 +49,12 @@ export interface FilterStore extends FilterCriteria {
   setDateRange: (from: string, to: string) => void;
   setMinScore: (score: number) => void;
   setSearch: (search: string) => void;
+  setOnlyNew: (onlyNew: boolean) => void;
+  toggleOnlyNew: () => void;
   setSort: (sort: SortKey) => void;
   setViewMode: (mode: ViewMode) => void;
+  openBankDetail: (code: string) => void;
+  closeBankDetail: () => void;
   drillDownFromMatrix: (bankCode: string, types: ActivityType[]) => void;
   resetFilters: () => void;
 
@@ -70,6 +76,9 @@ function readInitialFromUrl(): Partial<FilterStore> {
     .split(',')
     .map((s) => s.trim())
     .filter((s) => /^[A-Z0-9_]+$/i.test(s));
+
+  const rawSelectedBank = params.get('bank') ?? '';
+  const selectedBankCode = /^[A-Z0-9_]+$/i.test(rawSelectedBank) ? rawSelectedBank : null;
 
   const types = (params.get('types') ?? '')
     .split(',')
@@ -102,14 +111,29 @@ function readInitialFromUrl(): Partial<FilterStore> {
   const minScore = Number.isFinite(rawScore) ? Math.max(0, Math.min(100, Math.round(rawScore))) : 0;
 
   const search = (params.get('q') ?? '').slice(0, 60);
+  const onlyNew = params.get('new') === '1';
 
   const rawSort = params.get('sort') as SortKey | null;
   const sort: SortKey = rawSort && VALID_SORTS.has(rawSort) ? rawSort : 'default';
 
   const rawMode = params.get('mode') as ViewMode | null;
-  const viewMode: ViewMode = rawMode && VALID_MODES.has(rawMode) ? rawMode : 'list';
+  const viewMode: ViewMode = rawMode && VALID_MODES.has(rawMode) ? rawMode : 'banks';
 
-  return { view, banks, types, statuses, timePreset, dateFrom, dateTo, minScore, search, sort, viewMode };
+  return {
+    view,
+    banks,
+    selectedBankCode,
+    types,
+    statuses,
+    timePreset,
+    dateFrom,
+    dateTo,
+    minScore,
+    search,
+    onlyNew,
+    sort,
+    viewMode,
+  };
 }
 
 function syncToUrl(state: FilterStore): void {
@@ -118,6 +142,7 @@ function syncToUrl(state: FilterStore): void {
 
   if (state.view !== 'national') params.set('view', state.view);
   if (state.banks.length > 0) params.set('banks', state.banks.join(','));
+  if (state.selectedBankCode) params.set('bank', state.selectedBankCode);
   if (state.types.length > 0) params.set('types', state.types.join(','));
 
   const isDefaultStatus =
@@ -130,8 +155,9 @@ function syncToUrl(state: FilterStore): void {
   if (state.timePreset === 'custom' && state.dateTo) params.set('to', state.dateTo);
   if (state.minScore > 0) params.set('score', String(state.minScore));
   if (state.search.trim()) params.set('q', state.search.trim());
+  if (state.onlyNew) params.set('new', '1');
   if (state.sort !== 'default') params.set('sort', state.sort);
-  if (state.viewMode !== 'list') params.set('mode', state.viewMode);
+  if (state.viewMode !== 'banks') params.set('mode', state.viewMode);
 
   const query = params.toString();
   const hash = window.location.hash;
@@ -150,6 +176,7 @@ export const useFilters = create<FilterStore>((set, get) => {
   return {
     view: init.view ?? 'national',
     banks: init.banks ?? [],
+    selectedBankCode: init.selectedBankCode ?? null,
     types: init.types ?? [],
     statuses: init.statuses ?? DEFAULT_STATUSES,
     timePreset: init.timePreset ?? 'all',
@@ -157,8 +184,9 @@ export const useFilters = create<FilterStore>((set, get) => {
     dateTo: init.dateTo ?? '',
     minScore: init.minScore ?? 0,
     search: init.search ?? '',
+    onlyNew: init.onlyNew ?? false,
     sort: init.sort ?? 'default',
-    viewMode: init.viewMode ?? 'list',
+    viewMode: init.viewMode ?? 'banks',
     compareIds: [],
     compareOpen: false,
     compareLimitNotice: null,
@@ -198,12 +226,21 @@ export const useFilters = create<FilterStore>((set, get) => {
       update({ timePreset: dateFrom || dateTo ? 'custom' : 'all', dateFrom, dateTo }),
     setMinScore: (minScore) => update({ minScore: Math.max(0, Math.min(100, minScore)) }),
     setSearch: (search) => update({ search }),
+    setOnlyNew: (onlyNew) => update({ onlyNew }),
+    toggleOnlyNew: () => update({ onlyNew: !get().onlyNew }),
     setSort: (sort) => update({ sort }),
-    setViewMode: (viewMode) => update({ viewMode }),
+    setViewMode: (viewMode) =>
+      update({
+        viewMode,
+        ...(viewMode !== 'banks' ? { selectedBankCode: null } : {}),
+      }),
+    openBankDetail: (code) => update({ viewMode: 'banks', selectedBankCode: code }),
+    closeBankDetail: () => update({ selectedBankCode: null }),
     drillDownFromMatrix: (bankCode, types) =>
       update({
         banks: [bankCode],
         types,
+        selectedBankCode: null,
         viewMode: 'list',
       }),
     resetFilters: () =>
@@ -216,6 +253,7 @@ export const useFilters = create<FilterStore>((set, get) => {
         dateTo: '',
         minScore: 0,
         search: '',
+        onlyNew: false,
         sort: 'default',
       }),
 

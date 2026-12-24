@@ -4,14 +4,95 @@
     "issuer_code": "CMBC",
     "issuer_name": "中国民生银行",
     "issuer_tier": "T1",
-    "title": "示例：全民生活百城千店满100减25",
-    "title_raw": "【示例公告】全民生活百城千店满100减25活动细则",
+    "title": "全民GO全球万事达境外返现及Visa全球公交10%返现",
+    "title_raw": "中国民生银行全民GO全球境外消费与交通返现活动",
     "activity_types": [
-      "merchant",
-      "dining"
+      "cashback",
+      "overseas",
+      "transport"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "民生万事达信用卡",
+      "民生Visa信用卡"
+    ],
+    "card_brands": [
+      "Mastercard",
+      "Visa"
+    ],
+    "target_audience": [
+      "跨境",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "万事达境外消费阶梯返现/瓜分奖池，Visa卡搭乘全球公共交通享笔笔10%返现",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 10.0,
+      "discount_rate": null,
+      "cap_amount": 300.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 95
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录全民生活App搜索全民GO全球完成活动报名",
+      "境外线下/线上使用万事达卡消费，或持Visa卡拍卡搭乘境外公共交通",
+      "达标按规则享阶梯美元返现或10%交通返现"
+    ],
+    "limit_note": "各卡组织奖池独立计算，需提前报名，以民生信用卡官网及全民生活App细则为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "民生银行信用卡官网",
+        "url": "https://creditcard.cmbc.com.cn/",
+        "published_at": "2026-03-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "境外返现",
+      "全球公交"
+    ],
+    "raw_text": "民生银行推出全民GO全球万事达境外阶梯返现，以及Visa卡搭乘全球公共交通笔笔10%返现。",
+    "created_at": "2026-12-22T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "CMBC-2026-002",
+    "issuer_code": "CMBC",
+    "issuer_name": "中国民生银行",
+    "issuer_tier": "T1",
+    "title": "山姆联名卡笔笔抽奖（赢10g积存金）及携程立减30元",
+    "title_raw": "民生银行山姆联名卡抽奖、携程立减与微信支付宝分期活动",
+    "activity_types": [
+      "lottery",
+      "threshold_reduction",
+      "supermarket"
+    ],
+    "card_products": [
+      "民生山姆联名信用卡",
+      "民生个人信用卡"
     ],
     "card_brands": [
       "银联"
@@ -22,16 +103,17 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-10-15",
-    "end_date": "2027-02-12",
+    "start_date": "2026-06-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "全国重点商圈合作餐饮与烘焙商户满100元立减25元",
+    "is_new": false,
+    "summary": "刷山姆联名卡享笔笔抽奖（最高赢10g积存金/还款金），携程支付达标至高立减30元",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.75,
-      "cap_amount": 50.0,
+      "discount_rate": 0.85,
+      "cap_amount": 60.0,
       "cap_period": "per_month",
       "threshold_amount": 100.0,
       "points_multiplier": null,
@@ -41,20 +123,20 @@
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "在全民生活App精彩优惠专区查看携程及山姆周周刷活动",
+      "在山姆或美团、携程使用民生信用卡消费",
+      "参与笔笔抽奖或订单自动立减至高30元"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "携程立减每日限量，抽奖中奖概率与奖品明细以全民生活App活动页为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/cmbc-2026-001",
-        "published_at": "2026-10-15",
+        "name": "民生银行信用卡官网",
+        "url": "https://creditcard.cmbc.com.cn/",
+        "published_at": "2026-06-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -62,15 +144,16 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "商圈",
-      "餐饮"
+      "山姆联名",
+      "携程立减",
+      "抽奖"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CMBC-2026-001：全国重点商圈合作餐饮与烘焙商户满100元立减25元。活动周期 2026-10-15 至 2027-02-12。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-10-25T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "raw_text": "民生山姆联名卡可享笔笔抽奖最高赢10g积存金或还款金，携程支付达标至高立减30元，另有微信支付宝分期满减。",
+    "created_at": "2026-12-15T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

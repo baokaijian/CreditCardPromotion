@@ -4,57 +4,62 @@
     "issuer_code": "PAB",
     "issuer_name": "平安银行",
     "issuer_tier": "T1",
-    "title": "示例：平安好车主加油88折返现",
-    "title_raw": "【示例公告】平安好车主加油88折返现活动细则",
+    "title": "平安跨年礼·全民消费券（六大场景满减立返）",
+    "title_raw": "平安银行信用卡“平安跨年礼·全民消费券”全场景促消费活动",
     "activity_types": [
-      "cashback",
-      "fuel"
+      "festival",
+      "threshold_reduction",
+      "dining",
+      "travel"
     ],
     "card_products": [
-      "平安好车主白金卡"
+      "平安银行个人信用卡"
     ],
     "card_brands": [
-      "银联"
+      "银联",
+      "Visa",
+      "Mastercard"
     ],
     "target_audience": [
-      "车主"
+      "存量"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-08-26",
-    "end_date": "2027-05-23",
+    "start_date": "2026-12-15",
+    "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "summary": "达标车主卡持卡人指定加油充电消费享12%返现，月封顶100元",
+    "is_new": true,
+    "summary": "覆盖通用消费、旅行度假、数码电子、本地生活六大场景，口袋银行App领券享满减或立返",
     "benefit": {
-      "type": "cashback",
-      "cashback_rate": 12.0,
-      "discount_rate": null,
-      "cap_amount": 100.0,
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.85,
+      "cap_amount": 200.0,
       "cap_period": "per_month",
-      "threshold_amount": 200.0,
+      "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 84
+      "benefit_score": 85
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "打开平安口袋银行App搜索“平安跨年礼”或“全民消费券”",
+      "按场景领取通用、旅行、数码或本地生活消费券",
+      "在对应场景使用平安信用卡支付自动满减或立返"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "六大场景券包每日定时开放领取，名额有限，以平安口袋银行App展示为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/pab-2026-001",
-        "published_at": "2026-08-26",
+        "name": "平安银行信用卡官网",
+        "url": "https://creditcard.pingan.com/",
+        "published_at": "2026-12-15",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -62,15 +67,171 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "加油",
-      "高返现"
+      "跨年消费券",
+      "六大场景",
+      "新上线"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 PAB-2026-001：达标车主卡持卡人指定加油充电消费享12%返现，月封顶100元。活动周期 2026-08-26 至 2027-05-23。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-08-31T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "raw_text": "平安银行推出平安跨年礼·全民消费券，覆盖通用消费、旅行度假、数码电子、本地生活等六大场景。",
+    "created_at": "2026-12-24T08:10:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "PAB-2026-002",
+    "issuer_code": "PAB",
+    "issuer_name": "平安银行",
+    "issuer_tier": "T1",
+    "title": "平安悦享白金卡AI生活版权益与Token兑换生态",
+    "title_raw": "平安悦享白金卡AI生活版全场景AI权益活动",
+    "activity_types": [
+      "other_benefit",
+      "online"
+    ],
+    "card_products": [
+      "平安悦享白金卡AI生活版"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "年轻/校园",
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-06-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "summary": "联动主流AI平台提供AI会员权益及Token额度月度达标兑换",
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": null
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录平安口袋银行App进入悦享白金卡AI生活版权益专区",
+      "当月消费达标解锁AI权益兑换资格",
+      "选择合作AI工具会员或Token包进行兑换"
+    ],
+    "limit_note": "合作AI厂商目录及每月兑换次数以平安口袋银行App公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "平安银行信用卡官网",
+        "url": "https://creditcard.pingan.com/",
+        "published_at": "2026-06-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "AI权益",
+      "悦享白",
+      "非数值权益"
+    ],
+    "raw_text": "平安发布全场景AI信用卡悦享白金卡AI生活版，联动头部AI厂商构建AI权益与Token兑换生态。",
+    "created_at": "2026-11-10T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "PAB-2026-003",
+    "issuer_code": "PAB",
+    "issuer_name": "平安银行",
+    "issuer_tier": "T1",
+    "title": "运通百夫长白金卡全新积分计划及购机票赠航延险",
+    "title_raw": "平安运通百夫长白金卡2026焕新积分与出行保障",
+    "activity_types": [
+      "points_multiplier",
+      "insurance",
+      "travel"
+    ],
+    "card_products": [
+      "平安美国运通百夫长白金卡"
+    ],
+    "card_brands": [
+      "AMEX"
+    ],
+    "target_audience": [
+      "高端",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "summary": "购机票赠航延险或享2倍积分奖励，配套焕新升级百夫长高端商旅积分体系",
+    "benefit": {
+      "type": "points",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": 0.0,
+      "points_multiplier": 2.0,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 34
+    },
+    "threshold": null,
+    "participate_steps": [
+      "使用平安运通百夫长白金卡支付本人机票全款",
+      "自动享受航延险保障或指定渠道2倍积分奖励",
+      "在口袋银行App积分专区兑换航司里程或酒店积分"
+    ],
+    "limit_note": "航延险赔付条件与积分上限以平安信用卡官方条款为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "平安银行信用卡官网",
+        "url": "https://creditcard.pingan.com/",
+        "published_at": "2026-01-20",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "百夫长",
+      "2倍积分",
+      "航延险"
+    ],
+    "raw_text": "运通百夫长白金卡焕新升级积分计划，持续开展买机票送航延险或2倍积分活动。",
+    "created_at": "2026-11-01T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

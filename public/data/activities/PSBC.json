@@ -4,14 +4,14 @@
     "issuer_code": "PSBC",
     "issuer_name": "中国邮政储蓄银行",
     "issuer_tier": "T1",
-    "title": "示例：悦享周末商超满100减20",
-    "title_raw": "【示例公告】悦享周末商超满100减20活动细则",
+    "title": "云闪付绿色出行0.1元购公交地铁乘车券",
+    "title_raw": "邮储银行信用卡绿色出行民生优惠活动",
     "activity_types": [
       "threshold_reduction",
-      "supermarket"
+      "transport"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "邮储银行62开头银联信用卡"
     ],
     "card_brands": [
       "银联"
@@ -22,39 +22,42 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-11-14",
-    "end_date": "2026-12-27",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
-    "status": "ending_soon",
-    "summary": "每周六日在指定商超使用云闪付绑定邮储信用卡满100减20元",
+    "status": "active",
+    "is_new": false,
+    "summary": "云闪付绑卡享公交地铁出行低至0.1元购乘车券及1折民生出行立减",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.8,
-      "cap_amount": 40.0,
+      "discount_rate": 0.1,
+      "cap_amount": 30.0,
       "cap_period": "per_month",
-      "threshold_amount": 100.0,
+      "threshold_amount": 2.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 79
+      "benefit_score": 84
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "将邮储62开头银联信用卡绑定至云闪付App",
+      "在云闪付或邮储信用卡小程序领取公交地铁乘车券",
+      "扫码乘车自动抵扣立减"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "每人每日/每月限购次数与适用城市列表以邮储银行及云闪付公告为准",
     "channel": [
+      "official_site",
       "app",
-      "unionpay"
+      "unionpay",
+      "wechat"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/psbc-2026-001",
-        "published_at": "2026-11-14",
+        "name": "邮储银行信用卡栏目",
+        "url": "https://www.psbc.com/cn/grfw/xyk/",
+        "published_at": "2026-01-05",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -62,15 +65,93 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "周末",
-      "商超"
+      "绿色出行",
+      "地铁公交",
+      "云闪付"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 PSBC-2026-001：每周六日在指定商超使用云闪付绑定邮储信用卡满100减20元。活动周期 2026-11-14 至 2026-12-27。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-11-19T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "raw_text": "邮储信用卡主打云闪付绑卡乘车、公交地铁0.1元购乘车券等低至1折民生出行优惠。",
+    "created_at": "2026-12-02T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "PSBC-2026-002",
+    "issuer_code": "PSBC",
+    "issuer_name": "中国邮政储蓄银行",
+    "issuer_tier": "T1",
+    "title": "邮储快捷支付满减与积分兑换优惠",
+    "title_raw": "邮储信用卡微信支付宝京东快捷支付满减及分期优惠",
+    "activity_types": [
+      "threshold_reduction",
+      "online",
+      "points_exchange"
+    ],
+    "card_products": [
+      "邮储银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-04-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "summary": "微信、支付宝、京东绑卡消费享日常满减立减、积分兑换及分期费率优惠",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.9,
+      "cap_amount": 40.0,
+      "cap_period": "per_month",
+      "threshold_amount": 50.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 85
+    },
+    "threshold": null,
+    "participate_steps": [
+      "打开邮储银行App或邮储信用卡微信小程序查看当月快捷支付活动",
+      "绑定微信/支付宝/京东消费",
+      "满额享立减或积分好礼"
+    ],
+    "limit_note": "具体满减档位与每日名额以邮储信用卡官方小程序公告为准",
+    "channel": [
+      "official_site",
+      "app",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "邮储银行信用卡栏目",
+        "url": "https://www.psbc.com/cn/grfw/xyk/",
+        "published_at": "2026-04-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "tags": [
+      "快捷支付",
+      "积分兑换"
+    ],
+    "raw_text": "围绕微信、支付宝、京东快捷支付开展日常满减、积分兑换及分期优惠。",
+    "created_at": "2026-11-18T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

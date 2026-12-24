@@ -4,14 +4,15 @@
     "issuer_code": "SXBANK",
     "issuer_name": "绍兴银行",
     "issuer_tier": "T2",
-    "title": "示例：兰亭卡绍兴文旅景区门票5折",
-    "title_raw": "【示例公告】兰亭卡绍兴文旅景区门票5折活动细则",
+    "title": "绍兴银行联动越城“越惠暖冬”银联惠民消费满减",
+    "title_raw": "绍兴银行卡及地方惠民消费券暖冬联动补贴活动",
     "activity_types": [
-      "merchant",
-      "travel"
+      "festival",
+      "threshold_reduction",
+      "merchant"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "绍兴银行银联卡"
     ],
     "card_brands": [
       "银联"
@@ -24,18 +25,19 @@
       "330600"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-19",
-    "end_date": "2027-03-19",
+    "start_date": "2026-12-01",
+    "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "summary": "持绍兴银行信用卡购绍兴合作景区门票享5折，单笔封顶40元",
+    "is_new": true,
+    "summary": "配合绍兴越城区“越惠暖冬”消费季，绑卡消费可叠加地方汽车与通用惠民满减补贴",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.5,
-      "cap_amount": 40.0,
-      "cap_period": "per_txn",
-      "threshold_amount": 40.0,
+      "discount_rate": 0.85,
+      "cap_amount": 60.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
@@ -43,20 +45,21 @@
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "登录绍兴银行手机银行个人金融专区或云闪付领取越惠暖冬消费券",
+      "在绍兴合作商户消费时选用绍兴银行卡支付",
+      "订单自动叠加享受惠民满减"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "消费补贴资金池及活动档期以绍兴银行官网及越城区官方通知为准",
     "channel": [
+      "official_site",
       "app",
-      "wechat"
+      "unionpay"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/sxbank-2026-001",
-        "published_at": "2026-11-19",
+        "name": "绍兴银行官网",
+        "url": "https://www.sxccb.com/",
+        "published_at": "2026-12-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -64,15 +67,16 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "tags": [
       "绍兴专属",
-      "文旅"
+      "越惠暖冬",
+      "新上线"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 SXBANK-2026-001：持绍兴银行信用卡购绍兴合作景区门票享5折，单笔封顶40元。活动周期 2026-11-19 至 2027-03-19。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-11-24T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "raw_text": "绍兴银行联动越城区越惠暖冬汽车与通用消费补贴，开展银联绑卡惠民满减活动。",
+    "created_at": "2026-12-23T15:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

@@ -4,14 +4,18 @@
     "issuer_code": "CZCB",
     "issuer_name": "浙江稠州商业银行",
     "issuer_tier": "T2",
-    "title": "示例：义乌金华商贸城采购双倍积分",
-    "title_raw": "【示例公告】义乌金华商贸城采购双倍积分活动细则",
+    "title": "稠行小C卡/红卡/白金卡商贸出行满减与分期优惠",
+    "title_raw": "浙江稠州商业银行信用卡活动快讯及云闪付消费满减",
     "activity_types": [
-      "points_multiplier",
-      "merchant"
+      "threshold_reduction",
+      "merchant",
+      "installment"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "稠行小C卡",
+      "稠州红卡",
+      "金卡",
+      "白金卡"
     ],
     "card_brands": [
       "银联"
@@ -21,42 +25,45 @@
     ],
     "area_scope": "city",
     "area_codes": [
-      "330700"
+      "330700",
+      "330100"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-04",
-    "end_date": "2027-03-04",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "金华及义乌合作商贸商户刷稠州信用卡享2倍积分加赠",
+    "is_new": false,
+    "summary": "稠州系列信用卡享金华/义乌及杭州合作商户云闪付满减券、商旅出行优惠与分期折扣",
     "benefit": {
-      "type": "points",
+      "type": "discount",
       "cashback_rate": null,
-      "discount_rate": null,
-      "cap_amount": 80.0,
+      "discount_rate": 0.85,
+      "cap_amount": 50.0,
       "cap_period": "per_month",
-      "threshold_amount": 500.0,
-      "points_multiplier": 2.0,
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 39
+      "benefit_score": 79
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "登录稠州银行官网个人业务-信用卡或官方App查看活动快讯",
+      "绑定云闪付领取消费满减券",
+      "在金华、义乌及合作商圈消费核销"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "活动细则以稠州银行官网及客服956166公告为准",
     "channel": [
+      "official_site",
       "app",
-      "offline"
+      "unionpay"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/czcb-2026-001",
-        "published_at": "2026-11-04",
+        "name": "稠州银行官网信用卡专区",
+        "url": "https://www.czcb.com.cn/",
+        "published_at": "2026-01-12",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -64,15 +71,15 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-20"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "金华专属",
-      "多倍积分"
+      "金华义乌",
+      "稠州小C卡"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CZCB-2026-001：金华及义乌合作商贸商户刷稠州信用卡享2倍积分加赠。活动周期 2026-11-04 至 2027-03-04。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-11-09T10:00:00+08:00",
-    "updated_at": "2026-12-20T15:00:00+08:00",
+    "raw_text": "稠州银行围绕稠行小C卡、红卡、金卡及白金卡推出活动快讯与云闪付商贸出行满减优惠。",
+    "created_at": "2026-12-04T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

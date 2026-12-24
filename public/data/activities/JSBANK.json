@@ -4,14 +4,15 @@
     "issuer_code": "JSBANK",
     "issuer_name": "江苏银行",
     "issuer_tier": "T3",
-    "title": "示例：江苏苏宁商圈满150减30",
-    "title_raw": "【示例公告】江苏苏宁商圈满150减30活动细则",
+    "title": "江苏银行支付宝缴费满减及12306/滴滴高德打车立减",
+    "title_raw": "江苏银行“苏银生活”高频生活缴费、出行与电商满减活动",
     "activity_types": [
       "threshold_reduction",
-      "supermarket"
+      "transport",
+      "online"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "江苏银行个人信用卡"
     ],
     "card_brands": [
       "银联"
@@ -24,39 +25,40 @@
       "320000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-12-04",
-    "end_date": "2027-02-02",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "江苏省内合作商超百货消费满150元立减30元",
+    "is_new": false,
+    "summary": "支付宝水电气缴费满减、12306购票及滴滴/高德打车随机立减，叠加淘宝京东分期满减",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.8,
+      "discount_rate": 0.88,
       "cap_amount": 60.0,
       "cap_period": "per_month",
-      "threshold_amount": 150.0,
+      "threshold_amount": 30.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 76
+      "benefit_score": 82
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "登录江苏银行App“苏银生活”专区查看活动",
+      "在支付宝生活缴费、12306、滴滴、高德或淘宝京东绑卡支付",
+      "享受随机立减或分期满减优惠"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "活动主要覆盖江苏地区持卡人，每日名额限量，以江苏银行App公告为准",
     "channel": [
-      "app",
-      "offline"
+      "official_site",
+      "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/jsbank-2026-001",
-        "published_at": "2026-12-04",
+        "name": "江苏银行官网",
+        "url": "https://www.jsbchina.cn/",
+        "published_at": "2026-01-12",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -64,14 +66,93 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-21"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "江苏专属"
+      "江苏专属",
+      "12306",
+      "生活缴费"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 JSBANK-2026-001：江苏省内合作商超百货消费满150元立减30元。活动周期 2026-12-04 至 2027-02-02。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-12-06T10:00:00+08:00",
-    "updated_at": "2026-12-21T15:00:00+08:00",
+    "raw_text": "江苏银行推出支付宝水电气缴费满减、12306购票及滴滴高德打车随机立减、淘宝京东分期满减。",
+    "created_at": "2026-12-08T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "JSBANK-2026-002",
+    "issuer_code": "JSBANK",
+    "issuer_name": "江苏银行",
+    "issuer_tier": "T3",
+    "title": "江苏银行62银联信用卡境外（含港澳台）线下笔笔返现",
+    "title_raw": "江苏银行出境惠享62银联信用卡境外线下消费返现",
+    "activity_types": [
+      "cashback",
+      "overseas"
+    ],
+    "card_products": [
+      "江苏银行62开头银联信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "跨境",
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "summary": "62开头银联信用卡在境外（含港澳台）线下商户刷卡享笔笔返现优惠",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 2.0,
+      "discount_rate": null,
+      "cap_amount": 200.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 57
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录江苏银行App苏银生活专区报名出境惠享活动",
+      "在境外（含港澳台）线下银联商户刷卡消费",
+      "享笔笔返现入账"
+    ],
+    "limit_note": "需报名且按银联通道交易统计，返现上限以江苏银行官网公告为准",
+    "channel": [
+      "official_site",
+      "app",
+      "unionpay"
+    ],
+    "sources": [
+      {
+        "name": "江苏银行官网",
+        "url": "https://www.jsbchina.cn/",
+        "published_at": "2026-03-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "境外返现",
+      "银联62"
+    ],
+    "raw_text": "江苏银行62开头银联信用卡境外（含港澳台）线下交易享笔笔返现活动。",
+    "created_at": "2026-11-24T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

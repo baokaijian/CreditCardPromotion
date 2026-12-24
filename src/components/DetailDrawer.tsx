@@ -11,7 +11,7 @@ import {
   CAP_PERIOD_LABELS,
   CHANNEL_LABELS,
 } from '../types/activity';
-import { BankBadge, ConfidenceBadge, StatusBadge } from './Badges';
+import { BankBadge, ConfidenceBadge, NewBadge, StatusBadge } from './Badges';
 import { ChevronDownIcon, CloseIcon, ExternalLinkIcon, InfoIcon } from './Icons';
 
 interface DetailDrawerProps {
@@ -165,6 +165,7 @@ export const DetailDrawer: React.FC<DetailDrawerProps> = ({ banks }) => {
                 showTier
               />
               {detail && <StatusBadge status={detail.status} compact />}
+              {detail?.is_new && <NewBadge />}
               {detail && <ConfidenceBadge level={detail.confidence.level} />}
             </div>
             <h2 className="mt-2 text-lg font-semibold text-ink dark:text-[#F5F5F7] leading-snug">

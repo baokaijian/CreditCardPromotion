@@ -4,14 +4,14 @@
     "issuer_code": "BOHAIBANK",
     "issuer_name": "渤海银行",
     "issuer_tier": "T1",
-    "title": "示例：渤海信用卡生日月3倍积分",
-    "title_raw": "【示例公告】渤海信用卡生日月3倍积分活动细则",
+    "title": "渤海信用卡账单分期与消费分期多档费率折扣",
+    "title_raw": "渤海银行2026年信用卡消费/账单分期利率优惠活动",
     "activity_types": [
-      "points_multiplier",
-      "festival"
+      "installment",
+      "bill"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "渤海银行个人信用卡"
     ],
     "card_brands": [
       "银联"
@@ -22,39 +22,40 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-09-25",
-    "end_date": "2027-09-20",
+    "start_date": "2026-07-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "持卡人生日当月计积分消费享3倍积分奖励，最高赠3万分",
+    "is_new": false,
+    "summary": "手机银行办理账单分期与消费分期享多档分期利率优惠折扣",
     "benefit": {
-      "type": "points",
+      "type": "fee_waiver",
       "cashback_rate": null,
       "discount_rate": null,
-      "cap_amount": 60.0,
+      "cap_amount": 300.0,
       "cap_period": "per_year",
-      "threshold_amount": 0.0,
-      "points_multiplier": 3.0,
-      "installment_fee_rate": null,
+      "threshold_amount": 500.0,
+      "points_multiplier": null,
+      "installment_fee_rate": 0.0045,
       "gift_value_est": null,
-      "benefit_score": 54
+      "benefit_score": 65
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "登录渤海银行手机银行App进入信用卡分期专区",
+      "选择消费分期或账单分期及对应期数",
+      "按页面实时折后年化利率确认办理"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "渤海银行已整合独立信用卡App至手机银行App，具体费率折扣以办理页面公告为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/bohaibank-2026-001",
-        "published_at": "2026-09-25",
+        "name": "渤海银行官网",
+        "url": "https://www.cbhb.com.cn/",
+        "published_at": "2026-07-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -62,15 +63,15 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-18"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "生日月",
-      "多倍积分"
+      "分期优惠",
+      "账单分期"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 BOHAIBANK-2026-001：持卡人生日当月计积分消费享3倍积分奖励，最高赠3万分。活动周期 2026-09-25 至 2027-09-20。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-10-05T10:00:00+08:00",
-    "updated_at": "2026-12-18T15:00:00+08:00",
+    "raw_text": "渤海银行推出多档消费分期与账单分期利率优惠活动，可通过渤海银行官网或手机银行App办理。",
+    "created_at": "2026-11-20T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

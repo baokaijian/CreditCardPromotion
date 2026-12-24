@@ -2,7 +2,7 @@ import React from 'react';
 import clsx from 'clsx';
 import { formatAreaLabel } from '../lib/scope';
 import { ACTIVITY_TYPE_LABELS, ActivityIndexItem, Bank } from '../types/activity';
-import { BankBadge, ConfidenceBadge, StatusBadge } from './Badges';
+import { BankBadge, ConfidenceBadge, NewBadge, StatusBadge } from './Badges';
 
 interface ActivityCardProps {
   activity: ActivityIndexItem;
@@ -38,6 +38,7 @@ export const ActivityCard: React.FC<ActivityCardProps> = ({
         <div className="min-w-0 flex-1">
           <div className="flex items-center gap-2 flex-wrap">
             <BankBadge name={activity.issuer_name} tier={activity.issuer_tier} bank={bank} showTier />
+            {activity.is_new && <NewBadge />}
             <span className="text-[11px] px-2 py-0.5 rounded-full bg-panel dark:bg-white/10 text-muted dark:text-[#A1A1A6]">
               {primaryType}
             </span>

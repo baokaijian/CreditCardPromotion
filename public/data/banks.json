@@ -7,7 +7,9 @@
     "group": "国有大行",
     "region": "110000",
     "color": "#C8102E",
-    "active": true
+    "active": true,
+    "official_url": "https://www.icbc.com.cn/column/1438058341816746003.html",
+    "app_name": "工银e生活 App"
   },
   {
     "code": "ABC",
@@ -17,7 +19,9 @@
     "group": "国有大行",
     "region": "110000",
     "color": "#009966",
-    "active": true
+    "active": true,
+    "official_url": "https://www.abchina.com/cn/CreditCard/",
+    "app_name": "农行掌银 App"
   },
   {
     "code": "BOC",
@@ -27,7 +31,9 @@
     "group": "国有大行",
     "region": "110000",
     "color": "#A71930",
-    "active": true
+    "active": true,
+    "official_url": "https://www.boc.cn/bcservice/",
+    "app_name": "缤纷生活 App"
   },
   {
     "code": "CCB",
@@ -37,7 +43,9 @@
     "group": "国有大行",
     "region": "110000",
     "color": "#003B8E",
-    "active": true
+    "active": true,
+    "official_url": "https://creditcard.ccb.com/",
+    "app_name": "建行生活 App"
   },
   {
     "code": "BANKCOMM",
@@ -47,7 +55,9 @@
     "group": "国有大行",
     "region": "310000",
     "color": "#1D2088",
-    "active": true
+    "active": true,
+    "official_url": "https://creditcard.bankcomm.com/",
+    "app_name": "买单吧 App"
   },
   {
     "code": "PSBC",
@@ -57,7 +67,9 @@
     "group": "国有大行",
     "region": "110000",
     "color": "#007A33",
-    "active": true
+    "active": true,
+    "official_url": "https://www.psbc.com/cn/grfw/xyk/",
+    "app_name": "邮储银行 App"
   },
   {
     "code": "CMB",
@@ -67,7 +79,9 @@
     "group": "股份行",
     "region": "440300",
     "color": "#D9261C",
-    "active": true
+    "active": true,
+    "official_url": "https://cc.cmbchina.com/",
+    "app_name": "掌上生活 App"
   },
   {
     "code": "SPDB",
@@ -77,7 +91,9 @@
     "group": "股份行",
     "region": "310000",
     "color": "#003D79",
-    "active": true
+    "active": true,
+    "official_url": "https://ccc.spdb.com.cn/",
+    "app_name": "浦大喜奔 App"
   },
   {
     "code": "CITICB",
@@ -87,7 +103,9 @@
     "group": "股份行",
     "region": "110000",
     "color": "#C41230",
-    "active": true
+    "active": true,
+    "official_url": "https://creditcard.ecitic.com/",
+    "app_name": "动卡空间 App"
   },
   {
     "code": "CEBBANK",
@@ -97,7 +115,9 @@
     "group": "股份行",
     "region": "110000",
     "color": "#6A1B9A",
-    "active": true
+    "active": true,
+    "official_url": "https://xyk.cebbank.com/",
+    "app_name": "阳光惠生活 App"
   },
   {
     "code": "HXBBANK",
@@ -107,7 +127,9 @@
     "group": "股份行",
     "region": "110000",
     "color": "#E60012",
-    "active": true
+    "active": true,
+    "official_url": "https://creditcard.hxb.com.cn/",
+    "app_name": "华彩生活 App"
   },
   {
     "code": "CMBC",
@@ -117,7 +139,9 @@
     "group": "股份行",
     "region": "110000",
     "color": "#008B8B",
-    "active": true
+    "active": true,
+    "official_url": "https://creditcard.cmbc.com.cn/",
+    "app_name": "全民生活 App"
   },
   {
     "code": "CGB",
@@ -127,7 +151,9 @@
     "group": "股份行",
     "region": "440100",
     "color": "#C81D25",
-    "active": true
+    "active": true,
+    "official_url": "https://card.cgbchina.com.cn/",
+    "app_name": "发现精彩 App"
   },
   {
     "code": "PAB",
@@ -137,7 +163,9 @@
     "group": "股份行",
     "region": "440300",
     "color": "#EA5504",
-    "active": true
+    "active": true,
+    "official_url": "https://creditcard.pingan.com/",
+    "app_name": "平安口袋银行 App"
   },
   {
     "code": "CIB",
@@ -147,7 +175,9 @@
     "group": "股份行",
     "region": "350100",
     "color": "#004B8D",
-    "active": true
+    "active": true,
+    "official_url": "https://creditcard.cib.com.cn/",
+    "app_name": "兴业生活 App"
   },
   {
     "code": "CZBANK",
@@ -157,7 +187,9 @@
     "group": "股份行",
     "region": "330100",
     "color": "#B8860B",
-    "active": true
+    "active": true,
+    "official_url": "https://www.czbank.com/",
+    "app_name": "浙商银行 App"
   },
   {
     "code": "HFBANK",
@@ -167,7 +199,9 @@
     "group": "股份行",
     "region": "370100",
     "color": "#1E6091",
-    "active": true
+    "active": true,
+    "official_url": "https://www.hfbank.com.cn/",
+    "app_name": "恒丰银行 App"
   },
   {
     "code": "BOHAIBANK",
@@ -177,7 +211,9 @@
     "group": "股份行",
     "region": "120000",
     "color": "#005BAC",
-    "active": true
+    "active": true,
+    "official_url": "https://www.cbhb.com.cn/",
+    "app_name": "渤海银行手机银行 App"
   },
   {
     "code": "ZJRCU",
@@ -187,7 +223,9 @@
     "group": "省级农信体系",
     "region": "330000",
     "color": "#2E7D32",
-    "active": true
+    "active": true,
+    "official_url": "https://www.zj96596.com/",
+    "app_name": "丰收互联 App"
   },
   {
     "code": "HZBANK",
@@ -197,7 +235,9 @@
     "group": "城商行",
     "region": "330100",
     "color": "#0077C8",
-    "active": true
+    "active": true,
+    "official_url": "https://www.hzbank.com.cn/",
+    "app_name": "杭州银行 App"
   },
   {
     "code": "WZBANK",
@@ -207,7 +247,9 @@
     "group": "城商行",
     "region": "330300",
     "color": "#D35400",
-    "active": true
+    "active": true,
+    "official_url": "https://www.wzcb.com.cn/",
+    "app_name": "温州银行 App"
   },
   {
     "code": "TZBANK",
@@ -217,7 +259,9 @@
     "group": "城商行",
     "region": "331000",
     "color": "#00838F",
-    "active": true
+    "active": true,
+    "official_url": "https://www.tzbank.com/",
+    "app_name": "台行移动营业厅 App"
   },
   {
     "code": "ZJTLCB",
@@ -227,7 +271,9 @@
     "group": "城商行",
     "region": "331000",
     "color": "#B71C1C",
-    "active": true
+    "active": true,
+    "official_url": "https://www.zjtlcb.com/",
+    "app_name": "泰隆银行 App"
   },
   {
     "code": "ZJMTCB",
@@ -237,7 +283,9 @@
     "group": "城商行",
     "region": "331000",
     "color": "#1565C0",
-    "active": true
+    "active": true,
+    "official_url": "https://www.mintaibank.com/",
+    "app_name": "民泰银行 App"
   },
   {
     "code": "CZCB",
@@ -247,7 +295,9 @@
     "group": "城商行",
     "region": "330700",
     "color": "#AD1457",
-    "active": true
+    "active": true,
+    "official_url": "https://www.czcb.com.cn/",
+    "app_name": "稠州银行 App"
   },
   {
     "code": "SXBANK",
@@ -257,7 +307,9 @@
     "group": "城商行",
     "region": "330600",
     "color": "#0277BD",
-    "active": true
+    "active": true,
+    "official_url": "https://www.sxccb.com/",
+    "app_name": "绍兴银行 App"
   },
   {
     "code": "JHBANK",
@@ -267,7 +319,9 @@
     "group": "城商行",
     "region": "330700",
     "color": "#283593",
-    "active": true
+    "active": true,
+    "official_url": "https://www.jhccb.com.cn/",
+    "app_name": "金华银行 App"
   },
   {
     "code": "HUBANK",
@@ -277,7 +331,9 @@
     "group": "城商行",
     "region": "330500",
     "color": "#00695C",
-    "active": true
+    "active": true,
+    "official_url": "http://www.hzccb.com/",
+    "app_name": "湖州银行 App"
   },
   {
     "code": "JXBANK",
@@ -287,7 +343,9 @@
     "group": "城商行",
     "region": "330400",
     "color": "#C62828",
-    "active": true
+    "active": true,
+    "official_url": "https://www.bojx.com/",
+    "app_name": "嘉兴银行 App"
   },
   {
     "code": "HZRCB",
@@ -297,7 +355,9 @@
     "group": "农商行",
     "region": "330100",
     "color": "#388E3C",
-    "active": true
+    "active": true,
+    "official_url": "https://www.urcb.com/",
+    "app_name": "杭州联合银行 App"
   },
   {
     "code": "BJBANK",
@@ -307,7 +367,9 @@
     "group": "城商行",
     "region": "110000",
     "color": "#B22222",
-    "active": true
+    "active": true,
+    "official_url": "https://www.bankofbeijing.com.cn/",
+    "app_name": "掌上京彩 App"
   },
   {
     "code": "SHBANK",
@@ -317,7 +379,9 @@
     "group": "城商行",
     "region": "310000",
     "color": "#003399",
-    "active": true
+    "active": true,
+    "official_url": "https://www.bosc.cn/",
+    "app_name": "上海银行 App"
   },
   {
     "code": "JSBANK",
@@ -327,7 +391,9 @@
     "group": "城商行",
     "region": "320100",
     "color": "#0066B3",
-    "active": true
+    "active": true,
+    "official_url": "https://www.jsbchina.cn/",
+    "app_name": "江苏银行 App"
   },
   {
     "code": "NJBANK",
@@ -337,7 +403,9 @@
     "group": "城商行",
     "region": "320100",
     "color": "#C0392B",
-    "active": true
+    "active": true,
+    "official_url": "https://www.njcb.com.cn/",
+    "app_name": "你好银行 App"
   },
   {
     "code": "NBCB",
@@ -347,7 +415,9 @@
     "group": "宁波法人行",
     "region": "330200",
     "color": "#D97706",
-    "active": true
+    "active": true,
+    "official_url": "https://www.nbcb.com.cn/",
+    "app_name": "宁波银行 App"
   },
   {
     "code": "NBTSB",
@@ -357,7 +427,9 @@
     "group": "宁波法人行",
     "region": "330200",
     "color": "#9A3412",
-    "active": true
+    "active": true,
+    "official_url": "https://www.ncbank.cn/",
+    "app_name": "宁波通商银行 App"
   },
   {
     "code": "HSBC_CN",
@@ -367,7 +439,9 @@
     "group": "外资行",
     "region": "310000",
     "color": "#DB0011",
-    "active": true
+    "active": true,
+    "official_url": "https://www.hsbc.com.cn/credit-cards/",
+    "app_name": "汇丰中国 App"
   },
   {
     "code": "SCB_CN",
@@ -377,7 +451,9 @@
     "group": "外资行",
     "region": "310000",
     "color": "#0473EA",
-    "active": true
+    "active": true,
+    "official_url": "https://www.sc.com/cn/",
+    "app_name": "渣打移动银行 App"
   },
   {
     "code": "MYBANK",
@@ -387,6 +463,8 @@
     "group": "互联网银行",
     "region": "330100",
     "color": "#00A0E9",
-    "active": false
+    "active": false,
+    "official_url": "https://www.mybank.cn/",
+    "app_name": "网商银行 App"
   }
 ]

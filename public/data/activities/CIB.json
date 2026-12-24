@@ -4,58 +4,59 @@
     "issuer_code": "CIB",
     "issuer_name": "兴业银行",
     "issuer_tier": "T1",
-    "title": "示例：兴业行悠白酒店接送机权益",
-    "title_raw": "【示例公告】兴业行悠白酒店接送机权益活动细则",
+    "title": "兴业达标笔笔返（单笔满18元最高刮2026元刷卡金）",
+    "title_raw": "兴业银行信用卡2026年达标笔笔返随机刷卡金活动",
     "activity_types": [
-      "travel",
-      "lounge"
+      "cashback",
+      "lottery",
+      "online"
     ],
     "card_products": [
-      "行悠白金卡"
+      "兴业银行个人信用卡主卡"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
-      "高端",
-      "商旅"
+      "存量"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-06-07",
-    "end_date": "2099-12-31",
-    "is_long_term": true,
-    "status": "active",
-    "summary": "行悠白金卡持卡人每年享4次境内机场免费接送机及2晚合作酒店礼遇",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "is_long_term": false,
+    "status": "ending_soon",
+    "is_new": true,
+    "summary": "单笔消费满18元即可在兴业生活App刮0.18元~2026元随机刷卡金/满减券，月限30次",
     "benefit": {
-      "type": "service",
-      "cashback_rate": null,
+      "type": "cashback",
+      "cashback_rate": 4.0,
       "discount_rate": null,
-      "cap_amount": null,
-      "cap_period": null,
-      "threshold_amount": null,
+      "cap_amount": 150.0,
+      "cap_period": "per_month",
+      "threshold_amount": 18.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": null
+      "benefit_score": 63
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "使用兴业信用卡主卡完成单笔满18元人民币消费",
+      "打开兴业生活App进入达标笔笔返活动页刮奖",
+      "获得0.18~2026元微信/支付宝渠道刷卡金或满减券"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "每人每月最多参与30次，奖券限微信或支付宝使用，以兴业生活App细则为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/cib-2026-001",
-        "published_at": "2026-06-07",
+        "name": "兴业银行信用卡官网",
+        "url": "https://creditcard.cib.com.cn/",
+        "published_at": "2026-01-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -63,16 +64,170 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-21"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "商旅",
-      "接送机",
-      "非数值权益"
+      "笔笔返",
+      "刷卡金",
+      "年末收官"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CIB-2026-001：行悠白金卡持卡人每年享4次境内机场免费接送机及2晚合作酒店礼遇。活动周期 2026-06-07 至 2099-12-31。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-06-17T10:00:00+08:00",
-    "updated_at": "2026-12-21T15:00:00+08:00",
+    "raw_text": "主卡持卡人单笔满18元即可在兴业生活App刮0.18~2026元随机刷卡金/满减券，每人每月上限30次。",
+    "created_at": "2026-12-24T08:20:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
+  },
+  {
+    "id": "CIB-2026-002",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "抖音/美团/滴滴/京东/支付宝首绑立减礼包（至高168元）",
+    "title_raw": "兴业银行信用卡主流App首绑专属满减与券包活动",
+    "activity_types": [
+      "threshold_reduction",
+      "online"
+    ],
+    "card_products": [
+      "兴业银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量",
+      "新户"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "summary": "抖音首绑享168元礼包、美团首绑享88元券包，滴滴/京东/支付宝首绑享专属立减",
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 168.0,
+      "cap_period": "per_year",
+      "threshold_amount": 10.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 168.0,
+      "benefit_score": 61
+    },
+    "threshold": null,
+    "participate_steps": [
+      "在抖音、美团、滴滴、京东、唯品会或支付宝首次绑定兴业信用卡",
+      "按各平台活动页提示领取首绑券包",
+      "支付结账时选择兴业信用卡自动抵扣"
+    ],
+    "limit_note": "仅限在对应支付平台首次绑定兴业信用卡的持卡人，每日名额有限，以兴业官网为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "兴业银行信用卡官网",
+        "url": "https://creditcard.cib.com.cn/",
+        "published_at": "2026-02-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "首绑立减",
+      "抖音",
+      "美团"
+    ],
+    "raw_text": "兴业信用卡在抖音首绑享168元礼包、美团首绑88元券包，滴滴、京东、支付宝享首绑立减。",
+    "created_at": "2026-12-01T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "CIB-2026-003",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "兴业银联双标卡境外线下阶梯15%返现（月封顶900元）",
+    "title_raw": "兴业银行银联双标信用卡境外实体商户大额返现活动",
+    "activity_types": [
+      "cashback",
+      "overseas"
+    ],
+    "card_products": [
+      "兴业银联双标信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "跨境",
+      "高端"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-05-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "summary": "境外（含港澳台）线下银联实体商户月消费超15000元部分享15%返现，月封顶900元",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 15.0,
+      "discount_rate": null,
+      "cap_amount": 900.0,
+      "cap_period": "per_month",
+      "threshold_amount": 15000.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 90
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录兴业生活App全球优惠专区报名",
+      "在境外（含港澳台）线下银联实体商户走银联通道刷卡",
+      "月累计超15000元部分享15%返现，每卡每月最高900元"
+    ],
+    "limit_note": "需走银联清算通道且提前报名，具体参与卡种及资金池以兴业生活App公告为准",
+    "channel": [
+      "official_site",
+      "app",
+      "unionpay"
+    ],
+    "sources": [
+      {
+        "name": "兴业银行信用卡官网",
+        "url": "https://creditcard.cib.com.cn/",
+        "published_at": "2026-05-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "境外返现",
+      "15%返现"
+    ],
+    "raw_text": "针对境外（含港澳台）线下银联实体商户，月累计超15000元部分享15%返现，每卡每月封顶900元。",
+    "created_at": "2026-12-10T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

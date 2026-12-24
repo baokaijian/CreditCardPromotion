@@ -4,14 +4,15 @@
     "issuer_code": "ABC",
     "issuer_name": "中国农业银行",
     "issuer_tier": "T1",
-    "title": "示例：农行月月返现达标礼",
-    "title_raw": "【示例公告】农行月月返现达标礼活动细则",
+    "title": "农行“天天返现”快捷支付满18元随机返现",
+    "title_raw": "中国农业银行信用卡天天返现系列活动",
     "activity_types": [
       "cashback",
-      "supermarket"
+      "online",
+      "lottery"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "农行个人信用卡"
     ],
     "card_brands": [
       "银联"
@@ -22,39 +23,40 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-04",
-    "end_date": "2027-02-22",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "当月累计消费满3000元享3%返现，单月最高返150元",
+    "is_new": true,
+    "summary": "掌银报名后微信/支付宝/京东单笔满18元享随机刷卡金返现，达标抽至高666元",
     "benefit": {
       "type": "cashback",
       "cashback_rate": 3.0,
       "discount_rate": null,
-      "cap_amount": 150.0,
+      "cap_amount": 100.0,
       "cap_period": "per_month",
-      "threshold_amount": 3000.0,
+      "threshold_amount": 18.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 49
+      "benefit_score": 57
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "打开农行掌银App-信用卡-优惠-热门活动报名天天返现",
+      "使用绑定农行信用卡的微信、支付宝、京东或掌银支付单笔满18元",
+      "笔笔享随机刷卡金返现，达标再抽至高666元"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "须先在农行掌银App报名后消费方可计入，名额与单月返现笔数上限以官方公告为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/abc-2026-001",
-        "published_at": "2026-12-04",
+        "name": "农业银行信用卡专区",
+        "url": "https://www.abchina.com/cn/CreditCard/",
+        "published_at": "2026-01-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -62,30 +64,30 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "返现",
-      "商超"
+      "天天返现",
+      "快捷支付"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 ABC-2026-001：当月累计消费满3000元享3%返现，单月最高返150元。活动周期 2026-12-04 至 2027-02-22。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-12-19T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
-    "version": 1
+    "raw_text": "持卡人通过农行掌银APP报名后，线上支付单笔满18元享随机刷卡金返现，达标可抽至高666元刷卡金或获多倍积分。",
+    "created_at": "2026-12-24T08:30:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 3
   },
   {
     "id": "ABC-2026-002",
     "issuer_code": "ABC",
     "issuer_name": "中国农业银行",
     "issuer_tier": "T1",
-    "title": "示例：账单分期手续费5折",
-    "title_raw": "【示例公告】账单分期手续费5折活动细则",
+    "title": "银联手机Pay境内消费1%返现",
+    "title_raw": "农行信用卡银联手机Pay（Apple Pay等）境内1%返现",
     "activity_types": [
-      "installment",
-      "bill"
+      "cashback",
+      "online"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "农行62开头银联信用卡"
     ],
     "card_brands": [
       "银联"
@@ -96,39 +98,41 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-29",
+    "start_date": "2026-10-01",
+    "end_date": "2026-12-31",
     "is_long_term": false,
     "status": "ending_soon",
-    "summary": "办理6期及以上账单分期享分期费率5折优惠，折后月费率0.3%",
+    "is_new": false,
+    "summary": "使用绑定农行信用卡的银联手机Pay（含Apple Pay）境内NFC消费享1%返现",
     "benefit": {
-      "type": "fee_waiver",
-      "cashback_rate": null,
+      "type": "cashback",
+      "cashback_rate": 1.0,
       "discount_rate": null,
-      "cap_amount": 300.0,
-      "cap_period": "per_year",
-      "threshold_amount": 1000.0,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
       "points_multiplier": null,
-      "installment_fee_rate": 0.003,
+      "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 65
+      "benefit_score": 44
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "在农行掌银App确认活动报名",
+      "将农行62开头银联信用卡绑定至手机Pay（Apple Pay/华为Pay等）",
+      "境内线下或线上通过手机Pay支付享1%返现"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "单月返现上限及总奖池以农行官网与掌银App活动细则为准",
     "channel": [
       "official_site",
-      "app"
+      "app",
+      "unionpay"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/abc-2026-002",
-        "published_at": "2026-12-09",
+        "name": "农业银行信用卡专区",
+        "url": "https://www.abchina.com/cn/CreditCard/",
+        "published_at": "2026-10-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -136,15 +140,90 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "分期",
-      "即将结束"
+      "手机Pay",
+      "返现"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 ABC-2026-002：办理6期及以上账单分期享分期费率5折优惠，折后月费率0.3%。活动周期 2026-12-09 至 2026-12-29。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-12-10T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "raw_text": "特定周期内农行银联信用卡手机Pay境内消费享1%返现。",
+    "created_at": "2026-11-15T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "ABC-2026-003",
+    "issuer_code": "ABC",
+    "issuer_name": "中国农业银行",
+    "issuer_tier": "T1",
+    "title": "电商消费季及银联满5000返20大件满返",
+    "title_raw": "农行信用卡联动淘宝/京东/抖音/美团电商满减与大件满返",
+    "activity_types": [
+      "threshold_reduction",
+      "online"
+    ],
+    "card_products": [
+      "农行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-12-01",
+    "end_date": "2027-02-28",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "联动淘宝、京东、抖音、美团开展满减及银联渠道单笔满5000元返20元",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.96,
+      "cap_amount": 100.0,
+      "cap_period": "per_month",
+      "threshold_amount": 100.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 57
+    },
+    "threshold": null,
+    "participate_steps": [
+      "在农行掌银App领取电商支付优惠资格或报名",
+      "在淘宝、京东、抖音、美团选择农行信用卡支付",
+      "满额享受立减或刷卡金返现"
+    ],
+    "limit_note": "各电商平台名额独立限量，每日刷新，具体满减门槛以结账页提示为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "农业银行信用卡专区",
+        "url": "https://www.abchina.com/cn/CreditCard/",
+        "published_at": "2026-12-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "电商满减",
+      "年货节"
+    ],
+    "raw_text": "联动淘宝、京东、抖音、美团推出单笔满额返现或支付满减及银联渠道满5000返20。",
+    "created_at": "2026-12-24T08:40:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

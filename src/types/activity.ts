@@ -4,7 +4,7 @@ export type IssuerTier = 'T1' | 'T2' | 'T3' | 'T4';
 export type AreaScope = 'national' | 'province' | 'city' | 'branch' | 'online';
 export type ActivityStatus = 'upcoming' | 'active' | 'ending_soon' | 'ended';
 export type RegionView = 'national' | 'national_only' | 'zj_excl_nb' | 'zj_all';
-export type ViewMode = 'list' | 'matrix' | 'charts' | 'timeline';
+export type ViewMode = 'banks' | 'list' | 'matrix' | 'charts' | 'timeline';
 export type SortKey = 'default' | 'score_desc' | 'score_asc' | 'end_asc' | 'start_desc' | 'updated_desc';
 export type TimePreset = 'all' | 'today' | 'week' | 'month' | 'quarter' | 'custom';
 
@@ -91,6 +91,7 @@ export interface Activity {
   end_date: string;
   is_long_term: boolean;
   status: ActivityStatus;
+  is_new?: boolean;
   summary: string;
   benefit: Benefit;
   threshold?: Record<string, number | string> | null;
@@ -124,6 +125,7 @@ export interface ActivityIndexItem {
   end_date: string;
   is_long_term: boolean;
   status: ActivityStatus;
+  is_new?: boolean;
   benefit: Benefit;
   channel: string[];
   confidence: ActivityConfidence;
@@ -144,6 +146,18 @@ export interface Bank {
   region: string;
   color: string;
   active: boolean;
+  official_url?: string;
+  app_name?: string;
+}
+
+export interface DailySyncRecord {
+  last_run_at: string;
+  newly_added_ids: string[];
+  newly_offline_ids: string[];
+  total_offline_count: number;
+  checked_sources: number;
+  reachable_sources: number;
+  auto_discovered_count?: number;
 }
 
 export interface DataManifest {
@@ -153,6 +167,8 @@ export interface DataManifest {
   mock: boolean;
   total_activities: number;
   active_activities: number;
+  new_activities_count?: number;
+  offline_activities_count?: number;
   duplicates_merged: number;
   shards: string[];
   coverage: {
@@ -165,6 +181,7 @@ export interface DataManifest {
     errors: number;
     verified_ratio: number;
   };
+  daily_sync?: DailySyncRecord;
 }
 
 export interface FilterCriteria {
@@ -176,6 +193,7 @@ export interface FilterCriteria {
   dateTo: string;
   minScore: number;
   search: string;
+  onlyNew?: boolean;
 }
 
 export const ACTIVITY_GROUPS: Array<{
@@ -397,6 +415,7 @@ export const ActivityIndexItemSchema = z.object({
   end_date: z.string(),
   is_long_term: z.boolean(),
   status: z.enum(['upcoming', 'active', 'ending_soon', 'ended']),
+  is_new: z.boolean().optional().default(false),
   benefit: BenefitSchema,
   channel: z.array(z.string()),
   confidence: ConfidenceSchema,
@@ -426,6 +445,7 @@ export const ActivitySchema = z.object({
   end_date: z.string(),
   is_long_term: z.boolean(),
   status: z.enum(['upcoming', 'active', 'ending_soon', 'ended']),
+  is_new: z.boolean().optional().default(false),
   summary: z.string(),
   benefit: BenefitSchema,
   threshold: z.record(z.union([z.number(), z.string()])).nullable().optional(),
@@ -450,6 +470,18 @@ export const BankSchema = z.object({
   region: z.string(),
   color: z.string(),
   active: z.boolean(),
+  official_url: z.string().optional(),
+  app_name: z.string().optional(),
+});
+
+export const DailySyncRecordSchema = z.object({
+  last_run_at: z.string(),
+  newly_added_ids: z.array(z.string()),
+  newly_offline_ids: z.array(z.string()),
+  total_offline_count: z.number(),
+  checked_sources: z.number(),
+  reachable_sources: z.number(),
+  auto_discovered_count: z.number().optional(),
 });
 
 export const ManifestSchema = z.object({
@@ -459,6 +491,8 @@ export const ManifestSchema = z.object({
   mock: z.boolean(),
   total_activities: z.number(),
   active_activities: z.number(),
+  new_activities_count: z.number().optional(),
+  offline_activities_count: z.number().optional(),
   duplicates_merged: z.number(),
   shards: z.array(z.string()),
   coverage: z.object({
@@ -471,4 +505,5 @@ export const ManifestSchema = z.object({
     errors: z.number(),
     verified_ratio: z.number(),
   }),
+  daily_sync: DailySyncRecordSchema.optional(),
 });

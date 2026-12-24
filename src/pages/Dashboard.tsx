@@ -1,9 +1,11 @@
 import React, { Suspense, lazy } from 'react';
 import { ActivityTable } from '../components/ActivityTable';
+import { BankSummaryView } from '../components/BankSummaryView';
 import { CompareBar } from '../components/CompareBar';
 import { FilterBar } from '../components/FilterBar';
 import { KpiRow } from '../components/KpiRow';
 import { MatrixView } from '../components/MatrixView';
+import { NewActivityBanner } from '../components/NewActivityBanner';
 import { EmptyState } from '../components/States';
 import { TimelineView } from '../components/TimelineView';
 import { useActivities } from '../hooks/useActivities';
@@ -32,21 +34,39 @@ export const Dashboard: React.FC<DashboardProps> = ({
 }) => {
   const viewMode = useFilters((s) => s.viewMode);
   const resetFilters = useFilters((s) => s.resetFilters);
-  const { sortedActivities, excludedNingboCount, kpi } = useActivities(activities, banks, manifest);
+  const { newActivitiesInScope, sortedActivities, excludedNingboCount, kpi } = useActivities(
+    activities,
+    banks,
+    manifest
+  );
 
   return (
-    <main className="max-w-[1360px] mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+    <main className="max-w-[1360px] mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-5">
       {fromCache && (
         <div className="rounded-[12px] bg-warn/15 text-[#9E5E00] dark:text-[#FFB340] px-4 py-2.5 text-xs">
           当前处于离线缓存模式，展示最近一次成功加载的本地数据快照。
         </div>
       )}
 
+      <NewActivityBanner
+        newActivities={newActivitiesInScope}
+        banks={banks}
+        manifest={manifest}
+      />
+
       <KpiRow kpi={kpi} onOpenHealth={onOpenHealth} />
 
       <FilterBar banks={banks} totalMatched={sortedActivities.length} />
 
       <div className="pb-16">
+        {viewMode === 'banks' && (
+          <BankSummaryView
+            activities={sortedActivities}
+            banks={banks}
+            excludedNingboCount={excludedNingboCount}
+          />
+        )}
+
         {viewMode === 'list' && (
           <ActivityTable
             activities={sortedActivities}

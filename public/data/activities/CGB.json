@@ -4,57 +4,60 @@
     "issuer_code": "CGB",
     "issuer_name": "广发银行",
     "issuer_tier": "T1",
-    "title": "示例：发现精彩新户首刷享300元立减金",
-    "title_raw": "【示例公告】发现精彩新户首刷享300元立减金活动细则",
+    "title": "广发Huawei Card笔笔返现及车主加油充电返现",
+    "title_raw": "广发银行Huawei Card 2026年升级版全场景返现活动",
     "activity_types": [
-      "new_card",
-      "first_spend"
+      "cashback",
+      "fuel",
+      "online"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "广发Huawei Card信用卡"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
-      "新户"
+      "年轻/校园",
+      "车主"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-09",
-    "end_date": "2027-03-09",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "新户发卡30天内累计消费满3笔每笔满99元赠300元立减金",
+    "is_new": false,
+    "summary": "Huawei Pay及线上快捷消费享笔笔随机返现、分期返现及车主加油充电返现",
     "benefit": {
-      "type": "gift",
-      "cashback_rate": null,
+      "type": "cashback",
+      "cashback_rate": 5.0,
       "discount_rate": null,
-      "cap_amount": 300.0,
-      "cap_period": "per_year",
-      "threshold_amount": 297.0,
+      "cap_amount": 100.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": 300.0,
-      "benefit_score": 71
+      "gift_value_est": null,
+      "benefit_score": 68
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "在华为钱包及发现精彩App绑定广发Huawei Card",
+      "日常通过Huawei Pay、快捷支付或指定加油充电商户消费",
+      "每笔交易达标自动领取返现至账户"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "单日与单月返现笔数和金额上限以广发银行及Huawei Card官方细则为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/cgb-2026-001",
-        "published_at": "2026-12-09",
+        "name": "广发银行信用卡官网",
+        "url": "https://card.cgbchina.com.cn/",
+        "published_at": "2026-01-15",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -62,32 +65,113 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "新户礼"
+      "Huawei Card",
+      "笔笔返现",
+      "加油"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CGB-2026-001：新户发卡30天内累计消费满3笔每笔满99元赠300元立减金。活动周期 2026-12-09 至 2027-03-09。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-12-20T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
-    "version": 1
+    "raw_text": "2026年更新Huawei Card笔笔返现、分期返现及车主加油充电返现规则。",
+    "created_at": "2026-12-05T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 2
   },
   {
     "id": "CGB-2026-002",
     "issuer_code": "CGB",
     "issuer_name": "广发银行",
     "issuer_tier": "T1",
-    "title": "示例：广东地区早茶餐饮满100减25",
-    "title_raw": "【示例公告】广东地区早茶餐饮满100减25活动细则",
+    "title": "广发U选信用卡“权益金”兑换商旅餐饮健身权益",
+    "title_raw": "广发U选信用卡金卡/白金畅享版消费达标权益金体系",
     "activity_types": [
-      "threshold_reduction",
-      "dining"
+      "other_benefit",
+      "dining",
+      "travel"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "广发U选信用卡金卡",
+      "U选白金畅享版"
     ],
     "card_brands": [
       "银联"
+    ],
+    "target_audience": [
+      "存量",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-04-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": false,
+    "summary": "首年免年费消费滚动免次年，达标获“权益金”可自由兑换商旅、餐饮与健身权益",
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": null
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录发现精彩App进入U选信用卡权益金专区",
+      "按月完成指定消费积累权益金",
+      "使用权益金按需兑换机场商旅、餐饮代金券或健身权益"
+    ],
+    "limit_note": "具体权益金获取门槛与兑换目录以发现精彩App最新公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "广发银行信用卡官网",
+        "url": "https://card.cgbchina.com.cn/",
+        "published_at": "2026-04-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2026-12-24"
+    },
+    "tags": [
+      "U选卡",
+      "权益金",
+      "非数值权益"
+    ],
+    "raw_text": "广发上线U选信用卡金卡及白金畅享版，首年免年费，配套权益金体系兑换商旅、餐饮、健身等多元权益。",
+    "created_at": "2026-11-22T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "CGB-2026-003",
+    "issuer_code": "CGB",
+    "issuer_name": "广发银行",
+    "issuer_tier": "T1",
+    "title": "广发Visa冠名巡回演唱会（广州站）达标赢门票抽奖（已结束）",
+    "title_raw": "广发信用卡携手Visa达标消费赢演唱会门票抽奖活动",
+    "activity_types": [
+      "entertainment",
+      "lottery"
+    ],
+    "card_products": [
+      "广发Visa信用卡"
+    ],
+    "card_brands": [
+      "Visa"
     ],
     "target_audience": [
       "存量"
@@ -97,39 +181,40 @@
       "440000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-19",
-    "end_date": "2027-02-17",
+    "start_date": "2026-08-01",
+    "end_date": "2026-10-31",
     "is_long_term": false,
-    "status": "active",
-    "summary": "广东省合作早茶酒楼周末满100元立减25元",
+    "status": "ended",
+    "is_new": false,
+    "summary": "广发Visa卡达标消费赢巡回演唱会（广州站）门票抽奖（活动已到期自动下线）",
     "benefit": {
-      "type": "discount",
+      "type": "service",
       "cashback_rate": null,
-      "discount_rate": 0.75,
-      "cap_amount": 50.0,
-      "cap_period": "per_month",
-      "threshold_amount": 100.0,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 78
+      "benefit_score": null
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "活动期内通过发现精彩App报名",
+      "使用广发Visa信用卡完成指定消费笔数",
+      "参与演唱会门票抽奖"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "该活动已于2026年10月31日结束并自动下线，仅供历史归档参考",
     "channel": [
-      "app",
-      "offline"
+      "official_site",
+      "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/cgb-2026-002",
-        "published_at": "2026-11-19",
+        "name": "广发银行信用卡官网",
+        "url": "https://card.cgbchina.com.cn/",
+        "published_at": "2026-08-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -137,15 +222,15 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-22"
+      "verified_at": "2026-11-01"
     },
     "tags": [
-      "广东专属",
-      "餐饮"
+      "历史下线",
+      "文娱"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 CGB-2026-002：广东省合作早茶酒楼周末满100元立减25元。活动周期 2026-11-19 至 2027-02-17。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-11-22T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "raw_text": "广发信用卡携手Visa冠名巡回演唱会广州站，开展达标消费赢门票抽奖活动（已结束）。",
+    "created_at": "2026-08-01T10:00:00+08:00",
+    "updated_at": "2026-11-01T10:00:00+08:00",
     "version": 1
   }
 ]

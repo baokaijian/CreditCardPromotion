@@ -72,6 +72,8 @@ export function filterActivities(
 
     if (statusSet && !statusSet.has(item.status)) return false;
 
+    if (filters.onlyNew && !item.is_new) return false;
+
     // 时间区间匹配规则：活动周期 [start_date, end_date] 与筛选区间 [from, to] 有交集
     if (from && item.end_date < from) return false;
     if (to && item.start_date > to) return false;

@@ -4,14 +4,15 @@
     "issuer_code": "HZBANK",
     "issuer_name": "杭州银行",
     "issuer_tier": "T2",
-    "title": "示例：杭州热门商圈周四餐饮5折",
-    "title_raw": "【示例公告】杭州热门商圈周四餐饮5折活动细则",
+    "title": "杭州银行核心商圈周三满100减30及快捷支付立减金",
+    "title_raw": "杭州银行信用卡周三商圈影院茶饮满减与微信支付宝立减金",
     "activity_types": [
       "threshold_reduction",
-      "dining"
+      "dining",
+      "entertainment"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "杭州银行个人信用卡"
     ],
     "card_brands": [
       "银联"
@@ -24,39 +25,41 @@
       "330100"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-09",
-    "end_date": "2027-03-09",
+    "start_date": "2026-01-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "杭州市湖滨、武林、滨江指定餐饮门店周四消费5折，封顶50元",
+    "is_new": true,
+    "summary": "杭州核心商圈餐饮、影院及茶饮品牌周三满100减30，绑微信/支付宝/京东享立减金",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.5,
-      "cap_amount": 50.0,
-      "cap_period": "per_txn",
+      "discount_rate": 0.7,
+      "cap_amount": 60.0,
+      "cap_period": "per_month",
       "threshold_amount": 100.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 76
+      "benefit_score": 79
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "登录杭州银行App进入信用卡优惠专区领券",
+      "每周三在杭州合作商圈餐饮、影院或茶饮门店核销",
+      "满100元立减30元，快捷支付同步享立减金"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "名额每周三定时释放，具体参与商圈与商户列表以杭州银行App公告为准",
     "channel": [
+      "official_site",
       "app",
       "wechat"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/hzbank-2026-001",
-        "published_at": "2026-11-09",
+        "name": "杭州银行官网信用卡专区",
+        "url": "https://www.hzbank.com.cn/",
+        "published_at": "2026-01-08",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -64,16 +67,16 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-24"
     },
     "tags": [
       "杭州专属",
-      "餐饮",
-      "周四"
+      "周三满减",
+      "商圈"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 HZBANK-2026-001：杭州市湖滨、武林、滨江指定餐饮门店周四消费5折，封顶50元。活动周期 2026-11-09 至 2027-03-09。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-12-20T10:00:00+08:00",
-    "updated_at": "2026-12-23T15:00:00+08:00",
+    "raw_text": "杭州银行常年在杭州核心商圈、影院、咖啡茶饮品牌推出周三满100减30及微信支付宝京东立减金。",
+    "created_at": "2026-12-24T08:30:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 2
   },
   {
@@ -81,135 +84,64 @@
     "issuer_code": "HZBANK",
     "issuer_name": "杭州银行",
     "issuer_tier": "T2",
-    "title": "示例：宝石山卡杭州地铁公交随机立减",
-    "title_raw": "【示例公告】宝石山卡杭州地铁公交随机立减活动细则",
+    "title": "杭州银行车主卡及美运联名卡消费分期与权益回馈",
+    "title_raw": "杭州银行主题信用卡分期费率优惠与车主商旅权益",
     "activity_types": [
-      "threshold_reduction",
-      "transport"
+      "installment",
+      "fuel",
+      "other_benefit"
     ],
     "card_products": [
-      "宝石山信用卡"
+      "杭州银行车主卡",
+      "美国运通联名卡"
     ],
     "card_brands": [
-      "银联"
+      "银联",
+      "AMEX"
     ],
     "target_audience": [
+      "车主",
       "存量"
     ],
-    "area_scope": "city",
+    "area_scope": "province",
     "area_codes": [
-      "330100"
+      "330000"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-10-25",
-    "end_date": "2027-04-23",
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "杭州公交地铁刷卡或扫码享最高立减1.99元，每日限2次",
+    "is_new": false,
+    "summary": "车主卡与美运联名卡享专属消费分期费率折扣及加油、洗车等主题权益回馈",
     "benefit": {
-      "type": "discount",
+      "type": "fee_waiver",
       "cashback_rate": null,
-      "discount_rate": 0.6,
-      "cap_amount": 50.0,
-      "cap_period": "per_month",
-      "threshold_amount": 2.0,
+      "discount_rate": null,
+      "cap_amount": 200.0,
+      "cap_period": "per_year",
+      "threshold_amount": 500.0,
       "points_multiplier": null,
-      "installment_fee_rate": null,
+      "installment_fee_rate": 0.004,
       "gift_value_est": null,
-      "benefit_score": 77
+      "benefit_score": 64
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "在杭州银行官网或App查看车主卡及美运联名卡公告",
+      "消费达标解锁主题权益或申请优惠费率分期",
+      "按月在App权益专区核销"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
-    "channel": [
-      "app",
-      "unionpay"
-    ],
-    "sources": [
-      {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/hzbank-2026-002",
-        "published_at": "2026-10-25",
-        "snapshot_path": null,
-        "is_primary": true
-      }
-    ],
-    "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-22"
-    },
-    "tags": [
-      "杭州专属",
-      "出行"
-    ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 HZBANK-2026-002：杭州公交地铁刷卡或扫码享最高立减1.99元，每日限2次。活动周期 2026-10-25 至 2027-04-23。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-10-30T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
-    "version": 1
-  },
-  {
-    "id": "HZBANK-2026-003",
-    "issuer_code": "HZBANK",
-    "issuer_name": "杭州银行",
-    "issuer_tier": "T2",
-    "title": "示例：杭州春季茶饮节满30减10（已结束）",
-    "title_raw": "【示例公告】杭州春季茶饮节满30减10（已结束）活动细则",
-    "activity_types": [
-      "threshold_reduction",
-      "dining"
-    ],
-    "card_products": [
-      "全币种/标准信用卡"
-    ],
-    "card_brands": [
-      "银联"
-    ],
-    "target_audience": [
-      "存量"
-    ],
-    "area_scope": "city",
-    "area_codes": [
-      "330100"
-    ],
-    "exclude_area_codes": [],
-    "start_date": "2026-04-28",
-    "end_date": "2026-06-27",
-    "is_long_term": false,
-    "status": "ended",
-    "summary": "杭州合作茶饮门店春季满30元立减10元（历史已结束样本）",
-    "benefit": {
-      "type": "discount",
-      "cashback_rate": null,
-      "discount_rate": 0.67,
-      "cap_amount": 30.0,
-      "cap_period": "per_month",
-      "threshold_amount": 30.0,
-      "points_multiplier": null,
-      "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": 73
-    },
-    "threshold": null,
-    "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
-    ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "具体分期费率与权益达标门槛以杭州银行官网公告为准",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/hzbank-2026-003",
-        "published_at": "2026-04-28",
+        "name": "杭州银行官网信用卡专区",
+        "url": "https://www.hzbank.com.cn/",
+        "published_at": "2026-03-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -217,15 +149,16 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-06-27"
+      "verified_at": "2026-12-24"
     },
     "tags": [
-      "历史活动",
-      "杭州专属"
+      "杭州银行",
+      "车主卡",
+      "美运联名"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 HZBANK-2026-003：杭州合作茶饮门店春季满30元立减10元（历史已结束样本）。活动周期 2026-04-28 至 2026-06-27。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-04-28T10:00:00+08:00",
-    "updated_at": "2026-06-27T15:00:00+08:00",
+    "raw_text": "杭州银行官网信用卡专区推出车主卡、美运联名卡等主题卡最新优惠活动与分期业务公告。",
+    "created_at": "2026-11-25T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

@@ -4,75 +4,77 @@
     "issuer_code": "HUBANK",
     "issuer_name": "湖州银行",
     "issuer_tier": "T2",
-    "title": "示例：湖州绿色出行新能源充电8折",
-    "title_raw": "【示例公告】湖州绿色出行新能源充电8折活动细则",
+    "title": "湖州银行本土便民支付及特惠商户消费满减",
+    "title_raw": "湖州银行官网优惠活动专区本地银联消费回馈",
     "activity_types": [
-      "threshold_reduction",
-      "fuel"
+      "merchant",
+      "supermarket"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "湖州银行个人银行卡/信用卡"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
-      "车主"
+      "存量"
     ],
     "area_scope": "city",
     "area_codes": [
       "330500"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-11-26",
-    "end_date": "2027-02-24",
+    "start_date": "2026-03-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "summary": "湖州市指定新能源充电桩使用湖州银行信用卡支付享8折，月封顶30元",
+    "is_new": false,
+    "summary": "湖州本地居民商超、便民缴费及合作商户刷卡/扫码消费满减优惠",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
-      "discount_rate": 0.8,
+      "discount_rate": 0.88,
       "cap_amount": 30.0,
       "cap_period": "per_month",
-      "threshold_amount": 20.0,
+      "threshold_amount": 50.0,
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 75
+      "benefit_score": 78
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "关注湖州银行官网优惠活动板块或官方手机银行App",
+      "绑定云闪付或微信支付宝支付",
+      "在湖州本地合作商户消费达标享立减"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "名额有限先到先得，以湖州银行官网本行公告为准",
     "channel": [
+      "official_site",
       "app",
-      "wechat"
+      "offline"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/hubank-2026-001",
-        "published_at": "2026-11-26",
+        "name": "湖州银行官网优惠活动",
+        "url": "http://www.hzccb.com/",
+        "published_at": "2026-03-01",
         "snapshot_path": null,
         "is_primary": true
       }
     ],
     "confidence": {
-      "level": "A",
-      "verified": true,
-      "verified_at": "2026-12-22"
+      "level": "B",
+      "verified": false,
+      "verified_at": null
     },
     "tags": [
       "湖州专属",
-      "充电"
+      "本地便民"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 HUBANK-2026-001：湖州市指定新能源充电桩使用湖州银行信用卡支付享8折，月封顶30元。活动周期 2026-11-26 至 2027-02-24。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-11-29T10:00:00+08:00",
-    "updated_at": "2026-12-22T15:00:00+08:00",
+    "raw_text": "湖州银行持续深耕本地零售客群，通过官网优惠活动与手机银行开展便民支付及商户满减。",
+    "created_at": "2026-11-20T10:00:00+08:00",
+    "updated_at": "2026-12-24T09:00:00+08:00",
     "version": 1
   }
 ]

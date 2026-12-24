@@ -7,16 +7,19 @@ import {
   ActivitySchema,
   Bank,
   BankSchema,
+  DailySyncRecord,
+  DailySyncRecordSchema,
   DataManifest,
   ManifestSchema,
 } from '../types/activity';
 
-const CACHE_KEY = 'cc_dashboard_data_cache_v1';
+const CACHE_KEY = 'cc_dashboard_data_cache_v2';
 
 interface CachedPayload {
   manifest: DataManifest;
   index: ActivityIndexItem[];
   banks: Bank[];
+  syncLog: DailySyncRecord[];
 }
 
 const shardCache = new Map<string, Activity[]>();
@@ -44,15 +47,11 @@ export async function loadActivityDetail(issuerCode: string, activityId: string)
   return shard.find((item) => item.id === activityId) ?? null;
 }
 
-export async function loadAllShards(shardCodes: string[]): Promise<Activity[]> {
-  const results = await Promise.all(shardCodes.map((code) => loadBankShard(code)));
-  return results.flat();
-}
-
 export interface UseDataResult {
   manifest: DataManifest | null;
   activities: ActivityIndexItem[];
   banks: Bank[];
+  syncLog: DailySyncRecord[];
   loading: boolean;
   error: string | null;
   fromCache: boolean;
@@ -63,6 +62,7 @@ export function useData(): UseDataResult {
   const [manifest, setManifest] = useState<DataManifest | null>(null);
   const [activities, setActivities] = useState<ActivityIndexItem[]>([]);
   const [banks, setBanks] = useState<Bank[]>([]);
+  const [syncLog, setSyncLog] = useState<DailySyncRecord[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [fromCache, setFromCache] = useState(false);
@@ -82,27 +82,31 @@ export function useData(): UseDataResult {
       setFromCache(false);
 
       try {
-        const [rawManifest, rawIndex, rawBanks] = await Promise.all([
+        const [rawManifest, rawIndex, rawBanks, rawSyncLog] = await Promise.all([
           fetchJson<unknown>('./data/manifest.json'),
           fetchJson<unknown>('./data/index.json'),
           fetchJson<unknown>('./data/banks.json'),
+          fetchJson<unknown>('./data/sync_log.json').catch(() => []),
         ]);
 
         const parsedManifest = ManifestSchema.parse(rawManifest);
         const parsedIndex = z.array(ActivityIndexItemSchema).parse(rawIndex);
         const parsedBanks = z.array(BankSchema).parse(rawBanks);
+        const parsedSyncLog = z.array(DailySyncRecordSchema).catch([]).parse(rawSyncLog);
 
         if (cancelled) return;
 
         setManifest(parsedManifest);
         setActivities(parsedIndex);
         setBanks(parsedBanks);
+        setSyncLog(parsedSyncLog);
 
         try {
           const payload: CachedPayload = {
             manifest: parsedManifest,
             index: parsedIndex,
             banks: parsedBanks,
+            syncLog: parsedSyncLog,
           };
           window.localStorage.setItem(CACHE_KEY, JSON.stringify(payload));
         } catch {
@@ -111,7 +115,6 @@ export function useData(): UseDataResult {
       } catch (err) {
         if (cancelled) return;
 
-        // Offline fallback to last valid cache
         try {
           const rawCached = window.localStorage.getItem(CACHE_KEY);
           if (rawCached) {
@@ -119,6 +122,7 @@ export function useData(): UseDataResult {
             setManifest(ManifestSchema.parse(cached.manifest));
             setActivities(z.array(ActivityIndexItemSchema).parse(cached.index));
             setBanks(z.array(BankSchema).parse(cached.banks));
+            setSyncLog(z.array(DailySyncRecordSchema).catch([]).parse(cached.syncLog ?? []));
             setFromCache(true);
             setLoading(false);
             return;
@@ -142,5 +146,5 @@ export function useData(): UseDataResult {
     };
   }, [nonce]);
 
-  return { manifest, activities, banks, loading, error, fromCache, reload };
+  return { manifest, activities, banks, syncLog, loading, error, fromCache, reload };
 }

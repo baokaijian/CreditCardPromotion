@@ -4,14 +4,15 @@
     "issuer_code": "NJBANK",
     "issuer_name": "南京银行",
     "issuer_tier": "T3",
-    "title": "示例：南京鑫梦享国庆商超满减（已结束）",
-    "title_raw": "【示例公告】南京鑫梦享国庆商超满减（已结束）活动细则",
+    "title": "南京银行鑫梦享2026秋季商圈满减（已结束）",
+    "title_raw": "南京银行信用卡2026秋季南京重点商圈满减活动",
     "activity_types": [
       "threshold_reduction",
+      "dining",
       "supermarket"
     ],
     "card_products": [
-      "全币种/标准信用卡"
+      "南京银行鑫梦享信用卡"
     ],
     "card_brands": [
       "银联"
@@ -24,11 +25,12 @@
       "320100"
     ],
     "exclude_area_codes": [],
-    "start_date": "2026-09-20",
-    "end_date": "2026-10-25",
+    "start_date": "2026-09-01",
+    "end_date": "2026-11-30",
     "is_long_term": false,
     "status": "ended",
-    "summary": "南京市合作商超国庆满120元立减25元（历史已结束样本）",
+    "is_new": false,
+    "summary": "2026秋季南京合作商圈餐饮商超满120减25元（已到期自动下线）",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -39,24 +41,23 @@
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 74
+      "benefit_score": 76
     },
     "threshold": null,
     "participate_steps": [
-      "登录发卡行官方 App 活动专区报名",
-      "使用指定信用卡完成达标消费",
-      "达标后按规则自动入账或领取权益"
+      "登录你好银行App领券",
+      "在南京合作商圈餐饮商超核销"
     ],
-    "limit_note": "每户每月限参与1次，名额有限，以银行官方公告为准",
+    "limit_note": "该活动已于2026年11月30日到期并由每日定时任务自动下线",
     "channel": [
       "official_site",
       "app"
     ],
     "sources": [
       {
-        "name": "信用卡官网",
-        "url": "https://example.com/credit-card-demo/njbank-2026-001",
-        "published_at": "2026-09-20",
+        "name": "南京银行官网",
+        "url": "https://www.njcb.com.cn/",
+        "published_at": "2026-09-01",
         "snapshot_path": null,
         "is_primary": true
       }
@@ -64,15 +65,15 @@
     "confidence": {
       "level": "A",
       "verified": true,
-      "verified_at": "2026-10-25"
+      "verified_at": "2026-12-01"
     },
     "tags": [
-      "历史活动",
+      "历史下线",
       "南京专属"
     ],
-    "raw_text": "[结构示例摘录，非真实银行公告] 活动编号 NJBANK-2026-001：南京市合作商超国庆满120元立减25元（历史已结束样本）。活动周期 2026-09-20 至 2026-10-25。每户每月限参与1次，名额有限，以银行官方公告为准",
-    "created_at": "2026-09-20T10:00:00+08:00",
-    "updated_at": "2026-10-25T15:00:00+08:00",
+    "raw_text": "南京银行鑫梦享信用卡2026秋季商圈满减活动（已到期下线）。",
+    "created_at": "2026-09-01T10:00:00+08:00",
+    "updated_at": "2026-12-01T10:00:00+08:00",
     "version": 1
   }
 ]

@@ -11,8 +11,8 @@ import {
   CAP_PERIOD_LABELS,
   CHANNEL_LABELS,
 } from '../types/activity';
-import { BankBadge, ConfidenceBadge, NewBadge, StatusBadge } from './Badges';
-import { ChevronDownIcon, CloseIcon, ExternalLinkIcon, InfoIcon } from './Icons';
+import { BankBadge, CardBrandBadge, ConfidenceBadge, NewBadge, StatusBadge } from './Badges';
+import { ChevronDownIcon, CloseIcon, CreditCardIcon, ExternalLinkIcon, InfoIcon } from './Icons';
 
 interface DetailDrawerProps {
   banks: Bank[];
@@ -222,6 +222,67 @@ export const DetailDrawer: React.FC<DetailDrawerProps> = ({ banks }) => {
                 </div>
               </div>
 
+              {/* Card Products & Card Networks Compatibility Highlight Card */}
+              <section
+                aria-label="适配银行卡种类与卡组织"
+                className="rounded-[16px] bg-bg dark:bg-[#242426] border border-accent/25 dark:border-accent/35 p-4 space-y-3.5 shadow-sm"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <div className="flex items-center gap-2">
+                    <span className="w-7 h-7 rounded-[9px] bg-accent/12 text-accent flex items-center justify-center shrink-0">
+                      <CreditCardIcon className="w-4 h-4" />
+                    </span>
+                    <div>
+                      <h3 className="text-xs font-semibold text-ink dark:text-[#F5F5F7]">
+                        适配银行卡种类与卡组织
+                      </h3>
+                      <p className="text-[11px] text-faint">参与前请核对卡面标识与卡片类型</p>
+                    </div>
+                  </div>
+                  <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-panel dark:bg-white/10 text-muted shrink-0">
+                    {detail.card_products.length > 0 &&
+                    !detail.card_products.every((c) => c.includes('个人信用卡') || c.includes('全币种/标准'))
+                      ? '指定卡种 / 主题卡适配'
+                      : '通用信用卡适配'}
+                  </span>
+                </div>
+
+                {/* Card Organizations */}
+                <div>
+                  <div className="text-[11px] font-medium text-muted mb-1.5">适配卡组织</div>
+                  <div className="flex flex-wrap gap-1.5">
+                    {detail.card_brands.length > 0 ? (
+                      detail.card_brands.map((brand) => (
+                        <CardBrandBadge key={brand} brand={brand} />
+                      ))
+                    ) : (
+                      <span className="text-xs text-muted px-2.5 py-1 rounded-full bg-panel dark:bg-white/10">
+                        不限卡组织（详见官方公告）
+                      </span>
+                    )}
+                  </div>
+                </div>
+
+                {/* Card Products */}
+                <div>
+                  <div className="text-[11px] font-medium text-muted mb-1.5">适配银行卡种类 / 产品</div>
+                  <div className="flex flex-wrap gap-1.5">
+                    {detail.card_products.length > 0 ? (
+                      detail.card_products.map((product) => (
+                        <span
+                          key={product}
+                          className="inline-flex items-center rounded-[8px] bg-panel dark:bg-white/[0.08] border border-black/[0.06] dark:border-white/10 px-2.5 py-1 text-xs font-medium text-ink dark:text-[#F5F5F7]"
+                        >
+                          {product}
+                        </span>
+                      ))
+                    ) : (
+                      <span className="text-xs text-muted">不限卡种（本行个人信用卡通用）</span>
+                    )}
+                  </div>
+                </div>
+              </section>
+
               {/* Benefit Card */}
               <section className="rounded-[16px] bg-panel dark:bg-black/40 p-4 space-y-3 border border-black/[0.05] dark:border-white/10">
                 <div className="flex items-center justify-between">
@@ -303,20 +364,8 @@ export const DetailDrawer: React.FC<DetailDrawerProps> = ({ banks }) => {
                 </section>
               )}
 
-              {/* Eligibility & Channels */}
+              {/* Audience & Channels */}
               <section className="grid grid-cols-2 gap-4 text-xs">
-                <div>
-                  <h3 className="font-semibold text-muted mb-1.5">适用卡种</h3>
-                  <p className="text-ink dark:text-[#F5F5F7]">
-                    {detail.card_products.length > 0 ? detail.card_products.join('、') : '不限卡种'}
-                  </p>
-                </div>
-                <div>
-                  <h3 className="font-semibold text-muted mb-1.5">卡组织</h3>
-                  <p className="text-ink dark:text-[#F5F5F7]">
-                    {detail.card_brands.length > 0 ? detail.card_brands.join('、') : '不限'}
-                  </p>
-                </div>
                 <div>
                   <h3 className="font-semibold text-muted mb-1.5">目标客群</h3>
                   <p className="text-ink dark:text-[#F5F5F7]">

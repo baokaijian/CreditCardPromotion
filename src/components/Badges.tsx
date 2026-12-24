@@ -73,6 +73,63 @@ export const NewBadge: React.FC<{ label?: string }> = ({ label = '新上线' }) 
   </span>
 );
 
+const CARD_BRAND_STYLE: Record<string, { label: string; cls: string; dot: string }> = {
+  银联: {
+    label: '银联 UnionPay',
+    cls: 'bg-[#007D8A]/10 text-[#00616B] dark:bg-[#00A8B5]/20 dark:text-[#6EE2EC] border-[#007D8A]/20',
+    dot: 'bg-[#D92B2B]',
+  },
+  Visa: {
+    label: 'Visa',
+    cls: 'bg-[#1A1F71]/10 text-[#1A1F71] dark:bg-[#4F6BFF]/20 dark:text-[#A5B8FF] border-[#1A1F71]/20',
+    dot: 'bg-[#1A1F71] dark:bg-[#6D85FF]',
+  },
+  Mastercard: {
+    label: 'Mastercard 万事达',
+    cls: 'bg-[#EB001B]/10 text-[#B83200] dark:bg-[#FF7A33]/20 dark:text-[#FFB085] border-[#EB001B]/20',
+    dot: 'bg-[#F79E1B]',
+  },
+  AMEX: {
+    label: '美国运通 AMEX',
+    cls: 'bg-[#016FD0]/10 text-[#0055A4] dark:bg-[#2E9BFF]/20 dark:text-[#8DC8FF] border-[#016FD0]/20',
+    dot: 'bg-[#016FD0]',
+  },
+  JCB: {
+    label: 'JCB',
+    cls: 'bg-[#0E8A4E]/10 text-[#0B6B3C] dark:bg-[#23B86E]/20 dark:text-[#7CE8B2] border-[#0E8A4E]/20',
+    dot: 'bg-[#0E8A4E]',
+  },
+  大来: {
+    label: '大来 Diners',
+    cls: 'bg-[#5856D6]/10 text-[#4644B5] dark:bg-[#7A78F0]/20 dark:text-[#BDBBFF] border-[#5856D6]/20',
+    dot: 'bg-[#5856D6]',
+  },
+};
+
+export const CardBrandBadge: React.FC<{ brand: string; compact?: boolean }> = ({
+  brand,
+  compact = false,
+}) => {
+  const meta = CARD_BRAND_STYLE[brand] ?? {
+    label: brand,
+    cls: 'bg-panel text-muted dark:bg-white/10 dark:text-[#A1A1A6] border-black/[0.08] dark:border-white/10',
+    dot: 'bg-faint',
+  };
+
+  return (
+    <span
+      className={clsx(
+        'inline-flex items-center gap-1.5 rounded-full border font-medium whitespace-nowrap',
+        compact ? 'px-2 py-0.5 text-[10px]' : 'px-2.5 py-1 text-xs',
+        meta.cls
+      )}
+    >
+      <span className={clsx('w-1.5 h-1.5 rounded-full shrink-0', meta.dot)} aria-hidden="true" />
+      <span>{compact ? brand : meta.label}</span>
+    </span>
+  );
+};
+
 export const BankBadge: React.FC<{
   name: string;
   tier?: string;

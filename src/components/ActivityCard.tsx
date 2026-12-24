@@ -2,7 +2,7 @@ import React from 'react';
 import clsx from 'clsx';
 import { formatAreaLabel } from '../lib/scope';
 import { ACTIVITY_TYPE_LABELS, ActivityIndexItem, Bank } from '../types/activity';
-import { BankBadge, ConfidenceBadge, NewBadge, StatusBadge } from './Badges';
+import { BankBadge, CardBrandBadge, ConfidenceBadge, NewBadge, StatusBadge } from './Badges';
 
 interface ActivityCardProps {
   activity: ActivityIndexItem;
@@ -47,6 +47,18 @@ export const ActivityCard: React.FC<ActivityCardProps> = ({
             {activity.title}
           </h3>
           <p className="mt-1 text-xs text-muted dark:text-[#A1A1A6] line-clamp-2">{activity.summary}</p>
+          {(activity.card_brands.length > 0 || activity.card_products.length > 0) && (
+            <div className="mt-2 flex items-center gap-1.5 flex-wrap">
+              {activity.card_brands.map((brand) => (
+                <CardBrandBadge key={brand} brand={brand} compact />
+              ))}
+              {activity.card_products[0] && (
+                <span className="text-[11px] text-faint truncate max-w-[180px]">
+                  {activity.card_products[0]}
+                </span>
+              )}
+            </div>
+          )}
         </div>
 
         <div className="text-right shrink-0">

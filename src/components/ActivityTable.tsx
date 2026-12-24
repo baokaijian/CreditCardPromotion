@@ -19,7 +19,7 @@ import {
   SortKey,
 } from '../types/activity';
 import { ActivityCard } from './ActivityCard';
-import { BankBadge, ConfidenceBadge, NewBadge, StatusBadge } from './Badges';
+import { BankBadge, CardBrandBadge, ConfidenceBadge, NewBadge, StatusBadge } from './Badges';
 import { ColumnsIcon, DownloadIcon, InfoIcon } from './Icons';
 import { EmptyState } from './States';
 
@@ -39,6 +39,7 @@ const SORT_OPTIONS: Array<{ value: SortKey; label: string }> = [
 ];
 
 const COLUMN_NAMES: Record<string, string> = {
+  cards: '适配卡种 / 卡组织',
   area: '适用地区',
   period: '活动周期',
   status: '状态',
@@ -118,6 +119,32 @@ export const ActivityTable: React.FC<ActivityTableProps> = ({
             showTier
           />
         ),
+      },
+      {
+        id: 'cards',
+        header: '适配卡种 / 卡组织',
+        cell: ({ row }) => {
+          const { card_products, card_brands } = row.original;
+          const primaryCard = card_products[0] ?? '不限卡种';
+          return (
+            <div className="min-w-0 max-w-[200px] space-y-1">
+              <div className="text-xs text-ink dark:text-[#F5F5F7] truncate" title={card_products.join('、')}>
+                {primaryCard}
+                {card_products.length > 1 && (
+                  <span className="text-faint ml-1">等{card_products.length}类</span>
+                )}
+              </div>
+              <div className="flex flex-wrap gap-1">
+                {card_brands.slice(0, 3).map((b) => (
+                  <CardBrandBadge key={b} brand={b} compact />
+                ))}
+                {card_brands.length > 3 && (
+                  <span className="text-[10px] text-faint">+{card_brands.length - 3}</span>
+                )}
+              </div>
+            </div>
+          );
+        },
       },
       {
         id: 'area',

@@ -8,7 +8,7 @@ import {
   Bank,
   CAP_PERIOD_LABELS,
 } from '../types/activity';
-import { BankBadge } from './Badges';
+import { BankBadge, CardBrandBadge } from './Badges';
 import { CloseIcon } from './Icons';
 
 interface CompareBarProps {
@@ -279,12 +279,17 @@ export const CompareBar: React.FC<CompareBarProps> = ({ allActivities, banks }) 
                     ))}
                   </tr>
 
-                  {/* 6. 适用卡种 */}
+                  {/* 6. 适用卡种与卡组织 */}
                   <tr>
-                    <td className="py-3 pr-4 text-xs text-muted font-medium">适用卡种</td>
+                    <td className="py-3 pr-4 text-xs text-muted font-medium">适用卡种 / 卡组织</td>
                     {selectedItems.map((item) => (
-                      <td key={item.id} className="py-3 px-3 text-xs">
-                        {item.card_products.join('、') || '不限'}
+                      <td key={item.id} className="py-3 px-3 text-xs space-y-1.5">
+                        <div>{item.card_products.join('、') || '不限'}</div>
+                        <div className="flex flex-wrap gap-1">
+                          {item.card_brands.map((b) => (
+                            <CardBrandBadge key={b} brand={b} compact />
+                          ))}
+                        </div>
                       </td>
                     ))}
                   </tr>

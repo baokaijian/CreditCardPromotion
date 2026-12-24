@@ -37,6 +37,8 @@ describe('public/data 真实数据契约与每日同步校验', () => {
 
     expect(index.some((a) => a.title.includes('示例：'))).toBe(false);
     expect(index.some((a) => a.primary_source_url.includes('example.com'))).toBe(false);
+    // 每条真实活动均需标注适配卡种与卡组织
+    expect(index.every((a) => a.card_products.length > 0 && a.card_brands.length > 0)).toBe(true);
 
     const newOnly = filterActivities(
       index,

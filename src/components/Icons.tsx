@@ -103,3 +103,10 @@ export const ArrowRightIcon: React.FC<IconProps> = ({ className = 'w-3.5 h-3.5' 
     <path d="M6 3.5L10.5 8 6 12.5" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
+
+export const CreditCardIcon: React.FC<IconProps> = ({ className = 'w-4 h-4' }) => (
+  <svg className={className} viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+    <rect x="2.5" y="4.5" width="15" height="11" rx="2.2" />
+    <path d="M2.5 8.2h15M5.5 12.2h3.5" strokeLinecap="round" />
+  </svg>
+);

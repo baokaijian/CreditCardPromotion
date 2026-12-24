@@ -18,7 +18,8 @@
     "card_brands": [
       "银联",
       "Visa",
-      "Mastercard"
+      "Mastercard",
+      "AMEX"
     ],
     "target_audience": [
       "存量"

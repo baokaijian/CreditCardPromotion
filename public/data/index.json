@@ -1493,7 +1493,8 @@
     "card_brands": [
       "银联",
       "Visa",
-      "Mastercard"
+      "Mastercard",
+      "AMEX"
     ],
     "target_audience": [
       "存量"
@@ -1621,7 +1622,8 @@
     "card_brands": [
       "银联",
       "Visa",
-      "Mastercard"
+      "Mastercard",
+      "AMEX"
     ],
     "target_audience": [
       "存量"
@@ -1680,6 +1682,7 @@
     ],
     "card_products": [
       "百夫长黑金卡",
+      "百夫长白金卡",
       "经典白金卡",
       "钻石信用卡",
       "无限卡"
@@ -3512,7 +3515,8 @@
     "card_brands": [
       "银联",
       "Visa",
-      "Mastercard"
+      "Mastercard",
+      "AMEX"
     ],
     "target_audience": [
       "存量"

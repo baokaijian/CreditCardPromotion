@@ -32,6 +32,16 @@ function persistCards(cards: UserCard[]): void {
   }
 }
 
+function cardSignature(c: {
+  bankCode: string;
+  cardLevel: UserCardLevel;
+  cardBrands: string[];
+  cardName?: string;
+}): string {
+  const brands = [...c.cardBrands].sort().join(',');
+  return `${c.bankCode}|${c.cardLevel}|${(c.cardName ?? '').trim().toLowerCase()}|${brands}`;
+}
+
 export interface MyCardsStore {
   cards: UserCard[];
   walletOpen: boolean;
@@ -44,7 +54,7 @@ export interface MyCardsStore {
     cardLevel: UserCardLevel;
     cardBrands: string[];
     cardName?: string;
-  }) => UserCard;
+  }) => { added: boolean; card: UserCard };
   removeCard: (id: string) => void;
   clearCards: () => void;
 }
@@ -58,18 +68,32 @@ export const useMyCards = create<MyCardsStore>((set, get) => ({
   setActiveCardFilterId: (activeCardFilterId) => set({ activeCardFilterId }),
 
   addCard: ({ bankCode, cardLevel, cardBrands, cardName }) => {
+    const normalizedBrands = cardBrands.length > 0 ? cardBrands : ['银联'];
+    const trimmedName = cardName?.trim() || undefined;
+    const sig = cardSignature({
+      bankCode,
+      cardLevel,
+      cardBrands: normalizedBrands,
+      cardName: trimmedName,
+    });
+
+    const existing = get().cards.find((c) => cardSignature(c) === sig);
+    if (existing) {
+      return { added: false, card: existing };
+    }
+
     const card: UserCard = {
       id: `card-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
       bankCode,
       cardLevel,
-      cardBrands: cardBrands.length > 0 ? cardBrands : ['银联'],
-      cardName: cardName?.trim() || undefined,
+      cardBrands: normalizedBrands,
+      cardName: trimmedName,
       createdAt: new Date().toISOString(),
     };
     const next = [card, ...get().cards];
     persistCards(next);
     set({ cards: next });
-    return card;
+    return { added: true, card };
   },
 
   removeCard: (id) => {

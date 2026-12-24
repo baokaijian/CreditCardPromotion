@@ -17,7 +17,8 @@
     "card_brands": [
       "银联",
       "Visa",
-      "Mastercard"
+      "Mastercard",
+      "AMEX"
     ],
     "target_audience": [
       "存量"
@@ -177,7 +178,8 @@
     "card_brands": [
       "银联",
       "Visa",
-      "Mastercard"
+      "Mastercard",
+      "AMEX"
     ],
     "target_audience": [
       "存量"
@@ -244,7 +246,7 @@
     "issuer_name": "招商银行",
     "issuer_tier": "T1",
     "title": "2026-2027年度高端信用卡酒店与乐园礼遇",
-    "title_raw": "招商银行百夫长黑金/经典白/钻石卡年度经典礼遇延续公告",
+    "title_raw": "招商银行百夫长黑金/白金/经典白/钻石卡年度经典礼遇延续公告",
     "activity_types": [
       "travel",
       "lounge",
@@ -252,6 +254,7 @@
     ],
     "card_products": [
       "百夫长黑金卡",
+      "百夫长白金卡",
       "经典白金卡",
       "钻石信用卡",
       "无限卡"

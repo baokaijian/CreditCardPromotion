@@ -148,6 +148,9 @@ export interface Bank {
   active: boolean;
   official_url?: string;
   app_name?: string;
+  app_scheme?: string;
+  fallback_scheme?: string;
+  app_store_url?: string;
 }
 
 export interface DailySyncRecord {
@@ -472,6 +475,9 @@ export const BankSchema = z.object({
   active: z.boolean(),
   official_url: z.string().optional(),
   app_name: z.string().optional(),
+  app_scheme: z.string().optional(),
+  fallback_scheme: z.string().optional(),
+  app_store_url: z.string().optional(),
 });
 
 export const DailySyncRecordSchema = z.object({

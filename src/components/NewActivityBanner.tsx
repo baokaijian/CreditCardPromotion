@@ -71,7 +71,7 @@ export const NewActivityBanner: React.FC<NewActivityBannerProps> = ({
       </div>
 
       {newActivities.length > 0 && (
-        <div className="flex items-center gap-2 overflow-x-auto pb-0.5">
+        <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5">
           {newActivities.slice(0, 6).map((act) => (
             <button
               key={act.id}

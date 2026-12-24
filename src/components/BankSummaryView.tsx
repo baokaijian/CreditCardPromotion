@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import clsx from 'clsx';
 import { useFilters } from '../hooks/useFilters';
+import { launchBankApp } from '../lib/appLauncher';
 import {
   ACTIVITY_TYPE_LABELS,
   ActivityIndexItem,
@@ -9,7 +10,7 @@ import {
 } from '../types/activity';
 import { ActivityTable } from './ActivityTable';
 import { BankBadge, NewBadge } from './Badges';
-import { ArrowLeftIcon, ArrowRightIcon, ExternalLinkIcon, InfoIcon } from './Icons';
+import { ArrowLeftIcon, ArrowRightIcon, ExternalLinkIcon, InfoIcon, SmartphoneIcon } from './Icons';
 import { EmptyState } from './States';
 
 interface BankSummaryViewProps {
@@ -144,17 +145,35 @@ export const BankSummaryView: React.FC<BankSummaryViewProps> = ({
               <span>返回银行汇总</span>
             </button>
 
-            {bank?.official_url && (
-              <a
-                href={bank.official_url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 h-8 px-3 rounded-[10px] bg-accent/10 text-accent text-xs font-medium hover:bg-accent/15 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-              >
-                <span>访问银行官网信用卡频道</span>
-                <ExternalLinkIcon className="w-3.5 h-3.5" />
-              </a>
-            )}
+            <div className="flex flex-wrap items-center gap-2">
+              {bank?.app_scheme && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    void launchBankApp(bank.app_scheme!, bank.short_name, (res) => {
+                      if (res.status === 'fallback' && bank.official_url) {
+                        window.open(bank.official_url, '_blank', 'noopener,noreferrer');
+                      }
+                    });
+                  }}
+                  className="inline-flex items-center gap-1.5 min-h-[38px] sm:min-h-[34px] px-3 rounded-[10px] bg-accent text-white text-xs font-medium hover:opacity-90 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                >
+                  <SmartphoneIcon className="w-3.5 h-3.5" />
+                  <span>唤起 {bank.app_name ?? '官方 App'}</span>
+                </button>
+              )}
+              {bank?.official_url && (
+                <a
+                  href={bank.official_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 min-h-[38px] sm:min-h-[34px] px-3 rounded-[10px] bg-accent/10 text-accent text-xs font-medium hover:bg-accent/15 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                >
+                  <span>银行官网</span>
+                  <ExternalLinkIcon className="w-3.5 h-3.5" />
+                </a>
+              )}
+            </div>
           </div>
 
           <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
@@ -322,7 +341,7 @@ export const BankSummaryView: React.FC<BankSummaryViewProps> = ({
               <span className="text-xs text-faint num">{tierCards.length} 家银行</span>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5 duo-grid">
               {tierCards.map((item) => (
                 <button
                   key={item.bank.code}

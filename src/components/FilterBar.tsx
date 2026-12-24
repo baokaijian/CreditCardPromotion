@@ -388,7 +388,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({ banks, totalMatched }) => 
   return (
     <div
       ref={barRef}
-      className="sticky top-[60px] z-20 bg-bg/95 dark:bg-black/95 border-y border-black/[0.06] dark:border-white/10 py-3"
+      className="md:sticky md:top-[60px] z-20 bg-bg/95 dark:bg-black/95 border-y border-black/[0.06] dark:border-white/10 py-3"
     >
       <div className="flex flex-wrap items-center justify-between gap-2.5">
         {/* Desktop Filter Dropdowns */}
@@ -501,37 +501,42 @@ export const FilterBar: React.FC<FilterBarProps> = ({ banks, totalMatched }) => 
           )}
         </div>
 
-        {/* Mobile Filter Trigger */}
-        <button
-          type="button"
-          onClick={() => setMobileSheetOpen(true)}
-          className="md:hidden h-9 px-3 rounded-[10px] bg-panel dark:bg-[#1C1C1E] text-xs font-medium text-ink dark:text-[#F5F5F7] inline-flex items-center gap-1.5 border border-black/[0.06] dark:border-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-        >
-          <FilterIcon className="w-3.5 h-3.5" />
-          <span>筛选</span>
-          {/* Only New Toggle */}
+        {/* Mobile Filter Trigger + Quick New Toggle */}
+        <div className="md:hidden flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setMobileSheetOpen(true)}
+            className="h-10 px-3.5 rounded-[10px] bg-panel dark:bg-[#1C1C1E] text-xs font-medium text-ink dark:text-[#F5F5F7] inline-flex items-center gap-1.5 border border-black/[0.06] dark:border-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+          >
+            <FilterIcon className="w-4 h-4" />
+            <span>筛选</span>
+            {activeFilterCount > 0 && (
+              <span className="num px-1.5 py-0.5 rounded-full bg-accent text-white text-[10px]">
+                {activeFilterCount}
+              </span>
+            )}
+          </button>
           <button
             type="button"
             onClick={toggleOnlyNew}
-            className={btnClass(onlyNew)}
+            className={clsx(
+              'h-10 px-3 rounded-[10px] text-xs font-medium border transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
+              onlyNew
+                ? 'bg-accent text-white border-accent'
+                : 'bg-panel dark:bg-[#1C1C1E] text-ink dark:text-[#F5F5F7] border-black/[0.06] dark:border-white/10'
+            )}
           >
-            <span>仅看新活动</span>
+            仅看新活动
           </button>
+        </div>
 
-          {activeFilterCount > 0 && (
-            <span className="num px-1.5 py-0.5 rounded-full bg-accent text-white text-[10px]">
-              {activeFilterCount}
-            </span>
-          )}
-        </button>
-
-        {/* Right: Result Count + View Mode Switcher */}
-        <div className="flex items-center gap-3 ml-auto">
-          <span className="hidden sm:inline text-xs text-faint num">共 {totalMatched} 条</span>
+        {/* Right: Result Count + Swipeable View Mode Switcher */}
+        <div className="flex items-center gap-3 w-full md:w-auto md:ml-auto overflow-x-auto no-scrollbar">
+          <span className="hidden sm:inline text-xs text-faint num shrink-0">共 {totalMatched} 条</span>
           <div
             role="tablist"
             aria-label="视图切换"
-            className="inline-flex items-center bg-panel dark:bg-[#1C1C1E] p-1 rounded-[10px] border border-black/[0.05] dark:border-white/10"
+            className="inline-flex items-center bg-panel dark:bg-[#1C1C1E] p-1 rounded-[10px] border border-black/[0.05] dark:border-white/10 w-full md:w-auto justify-between md:justify-start"
           >
             {VIEW_MODES.map((m) => (
               <button
@@ -541,7 +546,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({ banks, totalMatched }) => 
                 aria-selected={viewMode === m.value}
                 onClick={() => setViewMode(m.value)}
                 className={clsx(
-                  'px-2.5 sm:px-3 py-1 rounded-[7px] text-xs font-medium transition duration-200 ease-apple whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
+                  'flex-1 md:flex-none min-h-[36px] md:min-h-[28px] px-2.5 sm:px-3 py-1 rounded-[7px] text-xs font-medium transition duration-200 ease-apple whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
                   viewMode === m.value
                     ? 'bg-bg dark:bg-[#2C2C2E] text-ink dark:text-[#F5F5F7] shadow-sm'
                     : 'text-muted dark:text-[#A1A1A6] hover:text-ink dark:hover:text-[#F5F5F7]'
@@ -680,7 +685,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({ banks, totalMatched }) => 
             role="dialog"
             aria-modal="true"
             aria-label="筛选条件"
-            className="relative z-10 max-h-[85vh] overflow-y-auto rounded-t-[22px] bg-bg dark:bg-[#1C1C1E] p-5 space-y-6"
+            className="relative z-10 max-h-[88dvh] overflow-y-auto overscroll-contain rounded-t-[22px] bg-bg dark:bg-[#1C1C1E] p-5 pb-0 space-y-6"
           >
             <div className="flex items-center justify-between">
               <h2 className="text-base font-semibold text-ink dark:text-[#F5F5F7]">筛选条件</h2>
@@ -713,18 +718,18 @@ export const FilterBar: React.FC<FilterBarProps> = ({ banks, totalMatched }) => 
               <h3 className="text-xs font-semibold text-muted mb-2">权益力度</h3>
               {renderScorePanel()}
             </div>
-            <div className="sticky bottom-0 pt-3 bg-bg dark:bg-[#1C1C1E] border-t border-black/[0.06] dark:border-white/10 flex gap-2.5">
+            <div className="sticky bottom-0 pt-3 safe-pb bg-bg dark:bg-[#1C1C1E] border-t border-black/[0.06] dark:border-white/10 flex gap-2.5">
               <button
                 type="button"
                 onClick={resetFilters}
-                className="flex-1 h-10 rounded-[10px] bg-panel dark:bg-white/10 text-sm font-medium text-ink dark:text-[#F5F5F7]"
+                className="flex-1 h-11 rounded-[12px] bg-panel dark:bg-white/10 text-sm font-medium text-ink dark:text-[#F5F5F7]"
               >
                 重置
               </button>
               <button
                 type="button"
                 onClick={() => setMobileSheetOpen(false)}
-                className="flex-1 h-10 rounded-[10px] bg-accent text-white text-sm font-medium"
+                className="flex-1 h-11 rounded-[12px] bg-accent text-white text-sm font-medium"
               >
                 查看 {totalMatched} 条活动
               </button>

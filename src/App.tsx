@@ -71,8 +71,8 @@ export const App: React.FC = () => {
 
       <DetailDrawer banks={banks} />
 
-      <footer className="border-t border-black/[0.06] dark:border-white/10 py-5">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-faint">
+      <footer className="border-t border-black/[0.06] dark:border-white/10 pt-5 safe-pb">
+        <div className="max-w-[1360px] mx-auto safe-px sm:px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-faint">
           <span className="num">
             {manifest
               ? `已收录银行公开活动 ${manifest.total_activities} 条（进行中 ${manifest.active_activities} 条 · 已自动下线 ${manifest.offline_activities_count ?? 0} 条），最近同步 ${manifest.daily_sync?.last_run_at.slice(0, 16).replace('T', ' ') ?? manifest.last_updated}`

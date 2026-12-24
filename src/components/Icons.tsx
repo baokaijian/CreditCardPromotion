@@ -110,3 +110,17 @@ export const CreditCardIcon: React.FC<IconProps> = ({ className = 'w-4 h-4' }) =
     <path d="M2.5 8.2h15M5.5 12.2h3.5" strokeLinecap="round" />
   </svg>
 );
+
+export const SmartphoneIcon: React.FC<IconProps> = ({ className = 'w-4 h-4' }) => (
+  <svg className={className} viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+    <rect x="5.5" y="2.5" width="9" height="15" rx="2" />
+    <path d="M9 14.8h2" strokeLinecap="round" />
+  </svg>
+);
+
+export const CopyIcon: React.FC<IconProps> = ({ className = 'w-3.5 h-3.5' }) => (
+  <svg className={className} viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+    <rect x="5.5" y="5.5" width="8" height="8" rx="1.5" />
+    <path d="M10.5 5.5V3.8A1.3 1.3 0 009.2 2.5H3.8A1.3 1.3 0 002.5 3.8v5.4a1.3 1.3 0 001.3 1.3h1.7" />
+  </svg>
+);

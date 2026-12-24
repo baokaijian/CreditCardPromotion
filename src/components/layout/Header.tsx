@@ -27,12 +27,10 @@ export const Header: React.FC<HeaderProps> = ({ route, onNavigate, theme, onTogg
   const [inputVal, setInputVal] = useState(search);
   const [copied, setCopied] = useState(false);
 
-  // Keep input synced when filters are reset externally
   useEffect(() => {
     setInputVal(search);
   }, [search]);
 
-  // 200ms debounce for search
   useEffect(() => {
     const timer = window.setTimeout(() => {
       if (inputVal !== search) {
@@ -48,7 +46,6 @@ export const Header: React.FC<HeaderProps> = ({ route, onNavigate, theme, onTogg
       setCopied(true);
       window.setTimeout(() => setCopied(false), 2000);
     } catch {
-      // Fallback for non-secure contexts
       const input = document.createElement('input');
       input.value = window.location.href;
       document.body.appendChild(input);
@@ -61,15 +58,15 @@ export const Header: React.FC<HeaderProps> = ({ route, onNavigate, theme, onTogg
   };
 
   return (
-    <header className="sticky top-0 z-30 bg-bg/95 dark:bg-black/95 border-b border-black/[0.06] dark:border-white/10">
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6">
-        <div className="min-h-[60px] py-2.5 flex flex-wrap items-center justify-between gap-3">
+    <header className="sticky top-0 z-30 safe-pt bg-bg/95 dark:bg-black/95 border-b border-black/[0.06] dark:border-white/10">
+      <div className="max-w-[1360px] mx-auto safe-px sm:px-6">
+        <div className="min-h-[56px] py-2 sm:py-2.5 flex flex-wrap items-center justify-between gap-2 sm:gap-3">
           {/* Brand + Active Scope Pill */}
-          <div className="flex items-center gap-3 min-w-0">
+          <div className="flex items-center gap-2.5 min-w-0">
             <button
               type="button"
               onClick={() => onNavigate('dashboard')}
-              className="flex items-center gap-2.5 text-left rounded-[10px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              className="flex items-center gap-2 text-left rounded-[10px] min-h-[40px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
               <span className="w-2.5 h-2.5 rounded-[3px] bg-accent shrink-0" aria-hidden="true" />
               <span className="text-[15px] font-semibold tracking-tight text-ink dark:text-[#F5F5F7] whitespace-nowrap">
@@ -98,7 +95,7 @@ export const Header: React.FC<HeaderProps> = ({ route, onNavigate, theme, onTogg
                     aria-checked={active}
                     onClick={() => setView(opt.value)}
                     className={clsx(
-                      'flex-1 sm:flex-none px-3 py-1.5 rounded-[8px] text-xs font-medium transition duration-200 ease-apple whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
+                      'flex-1 sm:flex-none min-h-[36px] sm:min-h-[32px] px-2.5 sm:px-3 py-1 rounded-[8px] text-xs font-medium transition duration-200 ease-apple whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
                       active
                         ? 'bg-bg dark:bg-[#2C2C2E] text-ink dark:text-[#F5F5F7] shadow-sm'
                         : 'text-muted dark:text-[#A1A1A6] hover:text-ink dark:hover:text-[#F5F5F7]'
@@ -112,13 +109,13 @@ export const Header: React.FC<HeaderProps> = ({ route, onNavigate, theme, onTogg
             </div>
           )}
 
-          {/* Right Controls: Search + Share + DataHealth + Theme */}
-          <div className="flex items-center gap-2 order-2 lg:order-3">
+          {/* Right Action Icons (compact on iPhone) */}
+          <div className="flex items-center gap-1.5 sm:gap-2 order-2 lg:order-3">
             {route === 'dashboard' && (
-              <div className="relative w-[170px] sm:w-[220px]">
+              <div className="relative hidden sm:block sm:w-[210px] lg:w-[220px]">
                 <SearchIcon className="w-4 h-4 text-faint absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
                 <input
-                  type="text"
+                  type="search"
                   value={inputVal}
                   onChange={(e) => setInputVal(e.target.value)}
                   placeholder="搜活动、银行、卡种"
@@ -133,7 +130,7 @@ export const Header: React.FC<HeaderProps> = ({ route, onNavigate, theme, onTogg
                       setSearch('');
                     }}
                     aria-label="清空搜索"
-                    className="absolute right-2 top-1/2 -translate-y-1/2 p-0.5 text-faint hover:text-ink dark:hover:text-white rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                    className="absolute right-2 top-1/2 -translate-y-1/2 p-0.5 text-faint hover:text-ink dark:hover:text-white rounded"
                   >
                     <CloseIcon className="w-3.5 h-3.5" />
                   </button>
@@ -146,7 +143,7 @@ export const Header: React.FC<HeaderProps> = ({ route, onNavigate, theme, onTogg
               onClick={handleCopyLink}
               title="复制带筛选参数的分享链接"
               aria-label="复制分享链接"
-              className="h-9 px-2.5 sm:px-3 inline-flex items-center gap-1.5 rounded-[10px] bg-panel dark:bg-[#1C1C1E] text-xs font-medium text-ink dark:text-[#F5F5F7] hover:bg-black/[0.06] dark:hover:bg-white/10 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              className="h-10 sm:h-9 px-2.5 sm:px-3 inline-flex items-center gap-1.5 rounded-[10px] bg-panel dark:bg-[#1C1C1E] text-xs font-medium text-ink dark:text-[#F5F5F7] hover:bg-black/[0.06] dark:hover:bg-white/10 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
               {copied ? (
                 <>
@@ -155,7 +152,7 @@ export const Header: React.FC<HeaderProps> = ({ route, onNavigate, theme, onTogg
                 </>
               ) : (
                 <>
-                  <ShareIcon className="w-3.5 h-3.5 text-muted" />
+                  <ShareIcon className="w-4 h-4 sm:w-3.5 sm:h-3.5 text-muted" />
                   <span className="hidden sm:inline">分享链接</span>
                 </>
               )}
@@ -166,13 +163,13 @@ export const Header: React.FC<HeaderProps> = ({ route, onNavigate, theme, onTogg
               onClick={() => onNavigate(route === 'health' ? 'dashboard' : 'health')}
               aria-label={route === 'health' ? '返回活动看板' : '查看数据健康页'}
               className={clsx(
-                'h-9 px-2.5 sm:px-3 inline-flex items-center gap-1.5 rounded-[10px] text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
+                'h-10 sm:h-9 px-2.5 sm:px-3 inline-flex items-center gap-1.5 rounded-[10px] text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
                 route === 'health'
                   ? 'bg-accent text-white'
                   : 'bg-panel dark:bg-[#1C1C1E] text-ink dark:text-[#F5F5F7] hover:bg-black/[0.06] dark:hover:bg-white/10'
               )}
             >
-              <HealthIcon className="w-3.5 h-3.5" />
+              <HealthIcon className="w-4 h-4 sm:w-3.5 sm:h-3.5" />
               <span className="hidden md:inline">{route === 'health' ? '返回看板' : '数据健康'}</span>
             </button>
 
@@ -181,11 +178,39 @@ export const Header: React.FC<HeaderProps> = ({ route, onNavigate, theme, onTogg
               onClick={onToggleTheme}
               aria-label={theme === 'dark' ? '切换浅色模式' : '切换深色模式'}
               title={theme === 'dark' ? '切换浅色模式' : '切换深色模式'}
-              className="h-9 w-9 inline-flex items-center justify-center rounded-[10px] bg-panel dark:bg-[#1C1C1E] text-muted hover:text-ink dark:hover:text-[#F5F5F7] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              className="h-10 w-10 sm:h-9 sm:w-9 inline-flex items-center justify-center rounded-[10px] bg-panel dark:bg-[#1C1C1E] text-muted hover:text-ink dark:hover:text-[#F5F5F7] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
               {theme === 'dark' ? <SunIcon className="w-4 h-4" /> : <MoonIcon className="w-4 h-4" />}
             </button>
           </div>
+
+          {/* Dedicated Full-Width Search Input on Compact iPhone (< 640px) — 16px prevents iOS Safari zoom */}
+          {route === 'dashboard' && (
+            <div className="relative sm:hidden w-full order-4">
+              <SearchIcon className="w-4 h-4 text-faint absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+              <input
+                type="search"
+                value={inputVal}
+                onChange={(e) => setInputVal(e.target.value)}
+                placeholder="搜活动、银行、卡种（支持拼音首字母）"
+                aria-label="搜索活动、银行或卡种"
+                className="w-full h-10 pl-9 pr-8 rounded-[10px] bg-panel dark:bg-[#1C1C1E] text-ink dark:text-[#F5F5F7] placeholder:text-faint border border-transparent focus:border-accent/40 focus:bg-bg dark:focus:bg-[#242426] focus:outline-none focus-visible:ring-2 focus-visible:ring-accent transition"
+              />
+              {inputVal && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setInputVal('');
+                    setSearch('');
+                  }}
+                  aria-label="清空搜索"
+                  className="absolute right-2 top-1/2 -translate-y-1/2 p-1 text-faint hover:text-ink dark:hover:text-white rounded"
+                >
+                  <CloseIcon className="w-4 h-4" />
+                </button>
+              )}
+            </div>
+          )}
         </div>
       </div>
     </header>

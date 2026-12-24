@@ -82,9 +82,9 @@ export const CompareBar: React.FC<CompareBarProps> = ({ allActivities, banks }) 
         </div>
       )}
 
-      {/* Floating Bottom Compare Bar */}
+      {/* Floating Bottom Compare Bar (iOS Home Indicator Safe Area) */}
       {selectedItems.length > 0 && (
-        <div className="fixed bottom-0 sm:bottom-5 left-0 sm:left-1/2 sm:-translate-x-1/2 w-full sm:w-auto sm:max-w-[760px] z-40 px-3 sm:px-0 pb-3 sm:pb-0">
+        <div className="fixed bottom-0 sm:bottom-5 left-0 sm:left-1/2 sm:-translate-x-1/2 w-full sm:w-auto sm:max-w-[760px] z-40 px-3 sm:px-0 safe-pb sm:pb-0">
           <div className="rounded-[16px] bg-ink text-white dark:bg-[#242426] border border-white/10 shadow-2xl px-4 py-3 flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-2 flex-wrap min-w-0">
               <span className="text-xs text-white/70 whitespace-nowrap num">
@@ -141,7 +141,7 @@ export const CompareBar: React.FC<CompareBarProps> = ({ allActivities, banks }) 
             role="dialog"
             aria-modal="true"
             aria-label="活动横向对比"
-            className="relative z-10 w-full max-w-4xl max-h-[88vh] overflow-y-auto rounded-[20px] bg-bg dark:bg-[#1C1C1E] border border-black/[0.08] dark:border-white/12 shadow-2xl p-6"
+            className="relative z-10 w-full max-w-4xl max-h-[88dvh] overflow-y-auto overscroll-contain rounded-[20px] bg-bg dark:bg-[#1C1C1E] border border-black/[0.08] dark:border-white/12 shadow-2xl p-5 sm:p-6 safe-pb"
           >
             <div className="flex items-center justify-between gap-4 pb-4 border-b border-black/[0.06] dark:border-white/10">
               <div>

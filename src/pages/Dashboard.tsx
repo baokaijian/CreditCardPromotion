@@ -41,7 +41,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
   );
 
   return (
-    <main className="max-w-[1360px] mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-5">
+    <main className="max-w-[1360px] mx-auto safe-px sm:px-6 py-4 sm:py-8 space-y-4 sm:space-y-5">
       {fromCache && (
         <div className="rounded-[12px] bg-warn/15 text-[#9E5E00] dark:text-[#FFB340] px-4 py-2.5 text-xs">
           当前处于离线缓存模式，展示最近一次成功加载的本地数据快照。

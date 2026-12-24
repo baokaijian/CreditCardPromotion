@@ -1,8 +1,10 @@
 import React from 'react';
 import clsx from 'clsx';
+import { buildAppLaunchInfo, launchBankApp } from '../lib/appLauncher';
 import { formatAreaLabel } from '../lib/scope';
 import { ACTIVITY_TYPE_LABELS, ActivityIndexItem, Bank } from '../types/activity';
 import { BankBadge, CardBrandBadge, ConfidenceBadge, NewBadge, StatusBadge } from './Badges';
+import { SmartphoneIcon } from './Icons';
 
 interface ActivityCardProps {
   activity: ActivityIndexItem;
@@ -23,6 +25,20 @@ export const ActivityCard: React.FC<ActivityCardProps> = ({
   const period = activity.is_long_term
     ? `${activity.start_date.slice(5)} ~ 长期`
     : `${activity.start_date.slice(5)} ~ ${activity.end_date.slice(5)}`;
+  const launchInfo = buildAppLaunchInfo(activity, bank);
+
+  const handleQuickLaunch = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    if (launchInfo.primaryScheme) {
+      void launchBankApp(launchInfo.primaryScheme, launchInfo.registerKeyword, (res) => {
+        if (res.status === 'fallback' && launchInfo.webUrl) {
+          onOpenDetail(activity.id, activity.issuer_code);
+        }
+      });
+    } else {
+      onOpenDetail(activity.id, activity.issuer_code);
+    }
+  };
 
   return (
     <article
@@ -76,8 +92,16 @@ export const ActivityCard: React.FC<ActivityCardProps> = ({
           <span className="text-faint">{formatAreaLabel(activity)}</span>
         </div>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2.5">
           <span className="num text-[11px] text-faint">{period}</span>
+          <button
+            type="button"
+            onClick={handleQuickLaunch}
+            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-[8px] bg-accent/10 text-accent text-[11px] font-semibold active:opacity-80"
+          >
+            <SmartphoneIcon className="w-3 h-3" />
+            <span>唤起 App</span>
+          </button>
           <label
             onClick={(e) => e.stopPropagation()}
             className="inline-flex items-center gap-1 text-[11px] text-muted cursor-pointer"

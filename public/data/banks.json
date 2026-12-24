@@ -9,7 +9,10 @@
     "color": "#C8102E",
     "active": true,
     "official_url": "https://www.icbc.com.cn/column/1438058341816746003.html",
-    "app_name": "工银e生活 App"
+    "app_name": "工银e生活 App",
+    "app_scheme": "wb541290623://",
+    "fallback_scheme": "com.icbc.iphoneclient://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E5%B7%A5%E9%93%B6e%E7%94%9F%E6%B4%BB"
   },
   {
     "code": "ABC",
@@ -21,7 +24,9 @@
     "color": "#009966",
     "active": true,
     "official_url": "https://www.abchina.com/cn/CreditCard/",
-    "app_name": "农行掌银 App"
+    "app_name": "农行掌银 App",
+    "app_scheme": "bankabc://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E4%B8%AD%E5%9B%BD%E5%86%9C%E4%B8%9A%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "BOC",
@@ -33,7 +38,9 @@
     "color": "#A71930",
     "active": true,
     "official_url": "https://www.boc.cn/bcservice/",
-    "app_name": "缤纷生活 App"
+    "app_name": "缤纷生活 App",
+    "app_scheme": "bocmbci://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E7%BC%A4%E7%BA%B7%E7%94%9F%E6%B4%BB"
   },
   {
     "code": "CCB",
@@ -45,7 +52,10 @@
     "color": "#003B8E",
     "active": true,
     "official_url": "https://creditcard.ccb.com/",
-    "app_name": "建行生活 App"
+    "app_name": "建行生活 App",
+    "app_scheme": "cloudapp://",
+    "fallback_scheme": "ccbmobilebank://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E5%BB%BA%E8%A1%8C%E7%94%9F%E6%B4%BB"
   },
   {
     "code": "BANKCOMM",
@@ -57,7 +67,9 @@
     "color": "#1D2088",
     "active": true,
     "official_url": "https://creditcard.bankcomm.com/",
-    "app_name": "买单吧 App"
+    "app_name": "买单吧 App",
+    "app_scheme": "mdb://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E4%B9%B0%E5%8D%95%E5%90%A7"
   },
   {
     "code": "PSBC",
@@ -69,7 +81,10 @@
     "color": "#007A33",
     "active": true,
     "official_url": "https://www.psbc.com/cn/grfw/xyk/",
-    "app_name": "邮储银行 App"
+    "app_name": "邮储银行 App",
+    "app_scheme": "psbcmobilebank://",
+    "fallback_scheme": "upwallet://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E9%82%AE%E5%82%A8%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "CMB",
@@ -81,7 +96,9 @@
     "color": "#D9261C",
     "active": true,
     "official_url": "https://cc.cmbchina.com/",
-    "app_name": "掌上生活 App"
+    "app_name": "掌上生活 App",
+    "app_scheme": "cmblife://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E6%8E%8C%E4%B8%8A%E7%94%9F%E6%B4%BB"
   },
   {
     "code": "SPDB",
@@ -93,7 +110,9 @@
     "color": "#003D79",
     "active": true,
     "official_url": "https://ccc.spdb.com.cn/",
-    "app_name": "浦大喜奔 App"
+    "app_name": "浦大喜奔 App",
+    "app_scheme": "spdbccc://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E6%B5%A6%E5%A4%A7%E5%96%9C%E5%A5%94"
   },
   {
     "code": "CITICB",
@@ -105,7 +124,9 @@
     "color": "#C41230",
     "active": true,
     "official_url": "https://creditcard.ecitic.com/",
-    "app_name": "动卡空间 App"
+    "app_name": "动卡空间 App",
+    "app_scheme": "citicbankdkkj://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E5%8A%A8%E5%8D%A1%E7%A9%BA%E9%97%B4"
   },
   {
     "code": "CEBBANK",
@@ -117,7 +138,9 @@
     "color": "#6A1B9A",
     "active": true,
     "official_url": "https://xyk.cebbank.com/",
-    "app_name": "阳光惠生活 App"
+    "app_name": "阳光惠生活 App",
+    "app_scheme": "yghsh://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E9%98%B3%E5%85%89%E6%83%A0%E7%94%9F%E6%B4%BB"
   },
   {
     "code": "HXBBANK",
@@ -129,7 +152,9 @@
     "color": "#E60012",
     "active": true,
     "official_url": "https://creditcard.hxb.com.cn/",
-    "app_name": "华彩生活 App"
+    "app_name": "华彩生活 App",
+    "app_scheme": "hxbmobilebank://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E5%8D%8E%E5%BD%A9%E7%94%9F%E6%B4%BB"
   },
   {
     "code": "CMBC",
@@ -141,7 +166,9 @@
     "color": "#008B8B",
     "active": true,
     "official_url": "https://creditcard.cmbc.com.cn/",
-    "app_name": "全民生活 App"
+    "app_name": "全民生活 App",
+    "app_scheme": "cmbcapp://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E5%85%A8%E6%B0%91%E7%94%9F%E6%B4%BB"
   },
   {
     "code": "CGB",
@@ -153,7 +180,9 @@
     "color": "#C81D25",
     "active": true,
     "official_url": "https://card.cgbchina.com.cn/",
-    "app_name": "发现精彩 App"
+    "app_name": "发现精彩 App",
+    "app_scheme": "credit://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E5%8F%91%E7%8E%B0%E7%B2%BE%E5%BD%A9"
   },
   {
     "code": "PAB",
@@ -165,7 +194,9 @@
     "color": "#EA5504",
     "active": true,
     "official_url": "https://creditcard.pingan.com/",
-    "app_name": "平安口袋银行 App"
+    "app_name": "平安口袋银行 App",
+    "app_scheme": "paesuperbank://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E5%B9%B3%E5%AE%89%E5%8F%A3%E8%A2%8B%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "CIB",
@@ -177,7 +208,9 @@
     "color": "#004B8D",
     "active": true,
     "official_url": "https://creditcard.cib.com.cn/",
-    "app_name": "兴业生活 App"
+    "app_name": "兴业生活 App",
+    "app_scheme": "cibmb://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E5%85%B4%E4%B8%9A%E7%94%9F%E6%B4%BB"
   },
   {
     "code": "CZBANK",
@@ -189,7 +222,9 @@
     "color": "#B8860B",
     "active": true,
     "official_url": "https://www.czbank.com/",
-    "app_name": "浙商银行 App"
+    "app_name": "浙商银行 App",
+    "app_scheme": "wx105bde8d0d9f2372://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E6%B5%99%E5%95%86%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "HFBANK",
@@ -201,7 +236,9 @@
     "color": "#1E6091",
     "active": true,
     "official_url": "https://www.hfbank.com.cn/",
-    "app_name": "恒丰银行 App"
+    "app_name": "恒丰银行 App",
+    "app_scheme": "hfbank://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E6%81%92%E4%B8%B0%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "BOHAIBANK",
@@ -213,7 +250,9 @@
     "color": "#005BAC",
     "active": true,
     "official_url": "https://www.cbhb.com.cn/",
-    "app_name": "渤海银行手机银行 App"
+    "app_name": "渤海银行手机银行 App",
+    "app_scheme": "cbhbmobilebank://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E6%B8%A4%E6%B5%B7%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "ZJRCU",
@@ -225,7 +264,10 @@
     "color": "#2E7D32",
     "active": true,
     "official_url": "https://www.zj96596.com/",
-    "app_name": "丰收互联 App"
+    "app_name": "丰收互联 App",
+    "app_scheme": "zjrcu-mfs://",
+    "fallback_scheme": "upwallet://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E4%B8%B0%E6%94%B6%E4%BA%92%E8%81%94"
   },
   {
     "code": "HZBANK",
@@ -237,7 +279,9 @@
     "color": "#0077C8",
     "active": true,
     "official_url": "https://www.hzbank.com.cn/",
-    "app_name": "杭州银行 App"
+    "app_name": "杭州银行 App",
+    "app_scheme": "com.hzbank.hzbank.per://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E6%9D%AD%E5%B7%9E%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "WZBANK",
@@ -249,7 +293,10 @@
     "color": "#D35400",
     "active": true,
     "official_url": "https://www.wzcb.com.cn/",
-    "app_name": "温州银行 App"
+    "app_name": "温州银行 App",
+    "app_scheme": "wzbank://",
+    "fallback_scheme": "upwallet://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E6%B8%A9%E5%B7%9E%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "TZBANK",
@@ -261,7 +308,10 @@
     "color": "#00838F",
     "active": true,
     "official_url": "https://www.tzbank.com/",
-    "app_name": "台行移动营业厅 App"
+    "app_name": "台行移动营业厅 App",
+    "app_scheme": "tzbank://",
+    "fallback_scheme": "upwallet://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E5%8F%B0%E5%B7%9E%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "ZJTLCB",
@@ -273,7 +323,10 @@
     "color": "#B71C1C",
     "active": true,
     "official_url": "https://www.zjtlcb.com/",
-    "app_name": "泰隆银行 App"
+    "app_name": "泰隆银行 App",
+    "app_scheme": "zjtlcb://",
+    "fallback_scheme": "upwallet://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E6%B3%B0%E9%9A%86%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "ZJMTCB",
@@ -285,7 +338,10 @@
     "color": "#1565C0",
     "active": true,
     "official_url": "https://www.mintaibank.com/",
-    "app_name": "民泰银行 App"
+    "app_name": "民泰银行 App",
+    "app_scheme": "mintaibank://",
+    "fallback_scheme": "upwallet://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E6%B0%91%E6%B3%B0%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "CZCB",
@@ -297,7 +353,10 @@
     "color": "#AD1457",
     "active": true,
     "official_url": "https://www.czcb.com.cn/",
-    "app_name": "稠州银行 App"
+    "app_name": "稠州银行 App",
+    "app_scheme": "czcbmobile://",
+    "fallback_scheme": "upwallet://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E7%A8%A0%E5%B7%9E%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "SXBANK",
@@ -309,7 +368,10 @@
     "color": "#0277BD",
     "active": true,
     "official_url": "https://www.sxccb.com/",
-    "app_name": "绍兴银行 App"
+    "app_name": "绍兴银行 App",
+    "app_scheme": "sxbank://",
+    "fallback_scheme": "upwallet://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E7%BB%8D%E5%85%B4%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "JHBANK",
@@ -321,7 +383,10 @@
     "color": "#283593",
     "active": true,
     "official_url": "https://www.jhccb.com.cn/",
-    "app_name": "金华银行 App"
+    "app_name": "金华银行 App",
+    "app_scheme": "jhccb://",
+    "fallback_scheme": "upwallet://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E9%87%91%E5%8D%8E%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "HUBANK",
@@ -333,7 +398,10 @@
     "color": "#00695C",
     "active": true,
     "official_url": "http://www.hzccb.com/",
-    "app_name": "湖州银行 App"
+    "app_name": "湖州银行 App",
+    "app_scheme": "hzccb://",
+    "fallback_scheme": "upwallet://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E6%B9%96%E5%B7%9E%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "JXBANK",
@@ -345,7 +413,10 @@
     "color": "#C62828",
     "active": true,
     "official_url": "https://www.bojx.com/",
-    "app_name": "嘉兴银行 App"
+    "app_name": "嘉兴银行 App",
+    "app_scheme": "bojx://",
+    "fallback_scheme": "upwallet://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E5%98%89%E5%85%B4%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "HZRCB",
@@ -357,7 +428,10 @@
     "color": "#388E3C",
     "active": true,
     "official_url": "https://www.urcb.com/",
-    "app_name": "杭州联合银行 App"
+    "app_name": "杭州联合银行 App",
+    "app_scheme": "urcb://",
+    "fallback_scheme": "upwallet://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E6%9D%AD%E5%B7%9E%E8%81%94%E5%90%88%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "BJBANK",
@@ -369,7 +443,9 @@
     "color": "#B22222",
     "active": true,
     "official_url": "https://www.bankofbeijing.com.cn/",
-    "app_name": "掌上京彩 App"
+    "app_name": "掌上京彩 App",
+    "app_scheme": "bobcredit://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E6%8E%8C%E4%B8%8A%E4%BA%AC%E5%BD%A9"
   },
   {
     "code": "SHBANK",
@@ -381,7 +457,9 @@
     "color": "#003399",
     "active": true,
     "official_url": "https://www.bosc.cn/",
-    "app_name": "上海银行 App"
+    "app_name": "上海银行 App",
+    "app_scheme": "bosc://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E4%B8%8A%E6%B5%B7%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "JSBANK",
@@ -393,7 +471,9 @@
     "color": "#0066B3",
     "active": true,
     "official_url": "https://www.jsbchina.cn/",
-    "app_name": "江苏银行 App"
+    "app_name": "江苏银行 App",
+    "app_scheme": "jsbmobile://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E6%B1%9F%E8%8B%8F%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "NJBANK",
@@ -405,7 +485,9 @@
     "color": "#C0392B",
     "active": true,
     "official_url": "https://www.njcb.com.cn/",
-    "app_name": "你好银行 App"
+    "app_name": "你好银行 App",
+    "app_scheme": "njcb://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E5%8D%97%E4%BA%AC%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "NBCB",
@@ -417,7 +499,9 @@
     "color": "#D97706",
     "active": true,
     "official_url": "https://www.nbcb.com.cn/",
-    "app_name": "宁波银行 App"
+    "app_name": "宁波银行 App",
+    "app_scheme": "nbcb-mbank://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E5%AE%81%E6%B3%A2%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "NBTSB",
@@ -429,7 +513,10 @@
     "color": "#9A3412",
     "active": true,
     "official_url": "https://www.ncbank.cn/",
-    "app_name": "宁波通商银行 App"
+    "app_name": "宁波通商银行 App",
+    "app_scheme": "ncbank://",
+    "fallback_scheme": "upwallet://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E5%AE%81%E6%B3%A2%E9%80%9A%E5%95%86%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "HSBC_CN",
@@ -441,7 +528,9 @@
     "color": "#DB0011",
     "active": true,
     "official_url": "https://www.hsbc.com.cn/credit-cards/",
-    "app_name": "汇丰中国 App"
+    "app_name": "汇丰中国 App",
+    "app_scheme": "hsbccn://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E6%B1%87%E4%B8%B0%E4%B8%AD%E5%9B%BD"
   },
   {
     "code": "SCB_CN",
@@ -453,7 +542,9 @@
     "color": "#0473EA",
     "active": true,
     "official_url": "https://www.sc.com/cn/",
-    "app_name": "渣打移动银行 App"
+    "app_name": "渣打移动银行 App",
+    "app_scheme": "scmobilecn://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E6%B8%A3%E6%89%93%E7%A7%BB%E5%8A%A8%E9%93%B6%E8%A1%8C"
   },
   {
     "code": "MYBANK",
@@ -465,6 +556,8 @@
     "color": "#00A0E9",
     "active": false,
     "official_url": "https://www.mybank.cn/",
-    "app_name": "网商银行 App"
+    "app_name": "网商银行 App",
+    "app_scheme": "mybank://",
+    "app_store_url": "https://apps.apple.com/cn/search?term=%E7%BD%91%E5%95%86%E9%93%B6%E8%A1%8C"
   }
 ]

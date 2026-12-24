@@ -8,14 +8,66 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     scroll-behavior: smooth;
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
   }
 
   body {
     @apply bg-bg text-ink dark:bg-black dark:text-[#F5F5F7];
+    overflow-x: clip;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
   }
 
   .num {
     font-variant-numeric: tabular-nums;
+  }
+}
+
+/* iPhone & iPhone Duo Safe Area & Dynamic Viewport Utilities */
+.safe-pt {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.safe-pb {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom, 0px));
+}
+
+.safe-px {
+  padding-left: max(1rem, env(safe-area-inset-left, 0px));
+  padding-right: max(1rem, env(safe-area-inset-right, 0px));
+}
+
+.h-dvh-full {
+  height: 100vh;
+  height: 100dvh;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Prevent iOS Safari auto-zoom on focused form inputs */
+@media (max-width: 767px) {
+  input[type="text"],
+  input[type="search"],
+  input[type="date"],
+  select {
+    font-size: 16px;
+  }
+}
+
+/* Foldable / Dual-screen (iPhone Duo unfolded horizontal segments) hinge-safe grid */
+@media (horizontal-viewport-segments: 2) {
+  .duo-grid {
+    display: grid;
+    grid-template-columns: env(viewport-segment-width 0 0) env(viewport-segment-width 1 0);
+    column-gap: calc(env(viewport-segment-left 1 0) - env(viewport-segment-right 0 0));
   }
 }
 

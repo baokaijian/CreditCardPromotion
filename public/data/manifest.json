@@ -1,11 +1,11 @@
 {
   "version": "2026.W52",
-  "generated_at": "2026-12-24T20:43:40+08:00",
-  "last_updated": "2026-12-24",
+  "generated_at": "2026-12-25T12:17:13+08:00",
+  "last_updated": "2026-12-25",
   "mock": false,
-  "total_activities": 73,
-  "active_activities": 70,
-  "new_activities_count": 17,
+  "total_activities": 75,
+  "active_activities": 72,
+  "new_activities_count": 19,
   "offline_activities_count": 3,
   "duplicates_merged": 0,
   "shards": [
@@ -65,33 +65,18 @@
   "validation": {
     "passed": true,
     "errors": 0,
-    "verified_ratio": 0.9315
+    "verified_ratio": 0.9067
   },
   "daily_sync": {
-    "last_run_at": "2026-12-24T16:26:22+08:00",
+    "last_run_at": "2026-12-25T12:16:04+08:00",
     "newly_added_ids": [
-      "ABC-2026-001",
-      "ABC-2026-003",
-      "CCB-2026-001",
-      "CIB-2026-001",
-      "CITICB-2026-001",
-      "CMB-2026-001",
-      "CMB-2026-002",
-      "CMBC-2026-001",
-      "CZBANK-2026-001",
-      "HZBANK-2026-001",
-      "HZRCB-2026-001",
-      "ICBC-2026-003",
-      "PAB-2026-001",
-      "SHBANK-2026-001",
-      "SPDB-2026-002",
-      "SXBANK-2026-001",
-      "ZJRCU-2026-002"
+      "CIB-AUTO-20261225-27964F",
+      "CIB-AUTO-20261225-E8E796"
     ],
     "newly_offline_ids": [],
     "total_offline_count": 3,
-    "checked_sources": 0,
-    "reachable_sources": 0,
-    "auto_discovered_count": 0
+    "checked_sources": 16,
+    "reachable_sources": 11,
+    "auto_discovered_count": 2
   }
 }

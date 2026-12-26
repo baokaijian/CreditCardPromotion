@@ -1,11 +1,11 @@
 {
   "version": "2026.W52",
-  "generated_at": "2026-12-25T12:17:13+08:00",
-  "last_updated": "2026-12-25",
+  "generated_at": "2026-12-26T12:15:09+08:00",
+  "last_updated": "2026-12-26",
   "mock": false,
-  "total_activities": 75,
-  "active_activities": 72,
-  "new_activities_count": 19,
+  "total_activities": 77,
+  "active_activities": 74,
+  "new_activities_count": 18,
   "offline_activities_count": 3,
   "duplicates_merged": 0,
   "shards": [
@@ -65,13 +65,13 @@
   "validation": {
     "passed": true,
     "errors": 0,
-    "verified_ratio": 0.9067
+    "verified_ratio": 0.8831
   },
   "daily_sync": {
-    "last_run_at": "2026-12-25T12:16:04+08:00",
+    "last_run_at": "2026-12-26T12:13:58+08:00",
     "newly_added_ids": [
-      "CIB-AUTO-20261225-27964F",
-      "CIB-AUTO-20261225-E8E796"
+      "CIB-AUTO-20261226-0316B8",
+      "CIB-AUTO-20261226-59F0CD"
     ],
     "newly_offline_ids": [],
     "total_offline_count": 3,

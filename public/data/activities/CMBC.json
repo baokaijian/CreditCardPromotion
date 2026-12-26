@@ -30,7 +30,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "万事达境外消费阶梯返现/瓜分奖池，Visa卡搭乘全球公共交通享笔笔10%返现",
     "benefit": {
       "type": "cashback",

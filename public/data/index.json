@@ -1468,6 +1468,123 @@
     "version": 1
   },
   {
+    "id": "CIB-AUTO-20261226-0316B8",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "2026年兴业银行信用卡多多支付-满49.9元随机立减1-10元活动",
+    "summary": "官网公开频道新发现活动：2026年兴业银行信用卡多多支付-满49.9元随机立减1-10元活动（具体细则与名额请以官方页面为准）",
+    "activity_types": [
+      "threshold_reduction"
+    ],
+    "card_products": [
+      "指定信用卡（详见官方公告）"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-25",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 30
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.cib.com.cn/promotion/national/20260819_2.html",
+    "tags": [
+      "每日自动发现",
+      "待人工复核"
+    ],
+    "created_at": "2026-12-26T12:13:58+08:00",
+    "updated_at": "2026-12-26T12:13:58+08:00",
+    "version": 1
+  },
+  {
+    "id": "CIB-AUTO-20261226-59F0CD",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "6积分月刷月有礼【新户活动】",
+    "summary": "官网公开频道新发现活动：6积分月刷月有礼【新户活动】（具体细则与名额请以官方页面为准）",
+    "activity_types": [
+      "new_card",
+      "first_spend"
+    ],
+    "card_products": [
+      "指定信用卡（详见官方公告）"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-25",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": null
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.cib.com.cn/promotion/national/20260928.html",
+    "tags": [
+      "每日自动发现",
+      "待人工复核"
+    ],
+    "created_at": "2026-12-26T12:13:58+08:00",
+    "updated_at": "2026-12-26T12:13:58+08:00",
+    "version": 1
+  },
+  {
     "id": "CITICB-2026-001",
     "issuer_code": "CITICB",
     "issuer_name": "中信银行",
@@ -1688,7 +1805,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 1.0,
@@ -1883,7 +2000,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 10.0,
@@ -4018,7 +4135,7 @@
     "end_date": "2027-01-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 5.0,

@@ -185,7 +185,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "工银e生活App爱车充电满15元减5元，常态化参与天天抽刷卡金及满减刮刮乐",
     "benefit": {
       "type": "discount",

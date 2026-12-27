@@ -29,7 +29,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "联动杭州岁末文旅与本地核心商圈，持卡通过手机银行及微信银行享餐饮文旅满减立减",
     "benefit": {
       "type": "discount",

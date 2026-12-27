@@ -31,7 +31,7 @@
     "end_date": "2026-12-31",
     "is_long_term": false,
     "status": "ending_soon",
-    "is_new": true,
+    "is_new": false,
     "summary": "建行手机银行报名后境外线下超额消费享至高8%返现，指定银联卡叠加1%~2%返现",
     "benefit": {
       "type": "cashback",

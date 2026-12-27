@@ -704,7 +704,7 @@
     "end_date": "2026-12-31",
     "is_long_term": false,
     "status": "ending_soon",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 8.0,
@@ -1582,6 +1582,122 @@
     ],
     "created_at": "2026-12-26T12:13:58+08:00",
     "updated_at": "2026-12-26T12:13:58+08:00",
+    "version": 1
+  },
+  {
+    "id": "CIB-AUTO-20261227-D1844F",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "兴业银行信用卡首绑滴滴支付随机立减活动（8-12月）",
+    "summary": "官网公开频道新发现活动：兴业银行信用卡首绑滴滴支付随机立减活动（8-12月）（具体细则与名额请以官方页面为准）",
+    "activity_types": [
+      "threshold_reduction"
+    ],
+    "card_products": [
+      "指定信用卡（详见官方公告）"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-12-27",
+    "end_date": "2027-01-26",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 30
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.cib.com.cn/promotion/national/20260819.html",
+    "tags": [
+      "每日自动发现",
+      "待人工复核"
+    ],
+    "created_at": "2026-12-27T11:54:15+08:00",
+    "updated_at": "2026-12-27T11:54:15+08:00",
+    "version": 1
+  },
+  {
+    "id": "CIB-AUTO-20261227-F9FC77",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "2026年兴业银行信用卡多多支付首绑立减6.8元活动",
+    "summary": "官网公开频道新发现活动：2026年兴业银行信用卡多多支付首绑立减6.8元活动（具体细则与名额请以官方页面为准）",
+    "activity_types": [
+      "threshold_reduction"
+    ],
+    "card_products": [
+      "指定信用卡（详见官方公告）"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-12-27",
+    "end_date": "2027-01-26",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 30
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.cib.com.cn/promotion/national/20260819_1.html",
+    "tags": [
+      "每日自动发现",
+      "待人工复核"
+    ],
+    "created_at": "2026-12-27T11:54:15+08:00",
+    "updated_at": "2026-12-27T11:54:15+08:00",
     "version": 1
   },
   {
@@ -2884,7 +3000,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -3072,7 +3188,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -4319,7 +4435,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 15.0,
@@ -4382,7 +4498,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,

@@ -102,7 +102,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "当月消费达标享指定加油、新能源充电85折返现，每月最高70元刷卡金",
     "benefit": {
       "type": "cashback",

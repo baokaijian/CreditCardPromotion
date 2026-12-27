@@ -1,5 +1,17 @@
 [
   {
+    "last_run_at": "2026-12-27T11:54:15+08:00",
+    "newly_added_ids": [
+      "CIB-AUTO-20261227-D1844F",
+      "CIB-AUTO-20261227-F9FC77"
+    ],
+    "newly_offline_ids": [],
+    "total_offline_count": 3,
+    "checked_sources": 16,
+    "reachable_sources": 10,
+    "auto_discovered_count": 2
+  },
+  {
     "last_run_at": "2026-12-26T12:13:58+08:00",
     "newly_added_ids": [
       "CIB-AUTO-20261226-0316B8",

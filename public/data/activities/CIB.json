@@ -522,5 +522,151 @@
     "created_at": "2026-12-26T12:13:58+08:00",
     "updated_at": "2026-12-26T12:13:58+08:00",
     "version": 1
+  },
+  {
+    "id": "CIB-AUTO-20261227-D1844F",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "兴业银行信用卡首绑滴滴支付随机立减活动（8-12月）",
+    "title_raw": "兴业银行信用卡首绑滴滴支付随机立减活动（8-12月）",
+    "activity_types": [
+      "threshold_reduction"
+    ],
+    "card_products": [
+      "指定信用卡（详见官方公告）"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-12-27",
+    "end_date": "2027-01-26",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "官网公开频道新发现活动：兴业银行信用卡首绑滴滴支付随机立减活动（8-12月）（具体细则与名额请以官方页面为准）",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 30
+    },
+    "threshold": null,
+    "participate_steps": [
+      "点击下方官方来源链接查阅完整规则",
+      "按银行要求在官方 App 报名参与"
+    ],
+    "limit_note": "自动巡检发现，详细名额及规则以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "兴业银行信用卡活动页",
+        "url": "https://creditcard.cib.com.cn/promotion/national/20260819.html",
+        "published_at": "2026-12-27",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "tags": [
+      "每日自动发现",
+      "待人工复核"
+    ],
+    "raw_text": "[每日自动巡检抓取] 来源页面：兴业银行信用卡活动页，标题：兴业银行信用卡首绑滴滴支付随机立减活动（8-12月），链接：https://creditcard.cib.com.cn/promotion/national/20260819.html",
+    "created_at": "2026-12-27T11:54:15+08:00",
+    "updated_at": "2026-12-27T11:54:15+08:00",
+    "version": 1
+  },
+  {
+    "id": "CIB-AUTO-20261227-F9FC77",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "2026年兴业银行信用卡多多支付首绑立减6.8元活动",
+    "title_raw": "2026年兴业银行信用卡多多支付首绑立减6.8元活动",
+    "activity_types": [
+      "threshold_reduction"
+    ],
+    "card_products": [
+      "指定信用卡（详见官方公告）"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2026-12-27",
+    "end_date": "2027-01-26",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "官网公开频道新发现活动：2026年兴业银行信用卡多多支付首绑立减6.8元活动（具体细则与名额请以官方页面为准）",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 30
+    },
+    "threshold": null,
+    "participate_steps": [
+      "点击下方官方来源链接查阅完整规则",
+      "按银行要求在官方 App 报名参与"
+    ],
+    "limit_note": "自动巡检发现，详细名额及规则以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "兴业银行信用卡活动页",
+        "url": "https://creditcard.cib.com.cn/promotion/national/20260819_1.html",
+        "published_at": "2026-12-27",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "tags": [
+      "每日自动发现",
+      "待人工复核"
+    ],
+    "raw_text": "[每日自动巡检抓取] 来源页面：兴业银行信用卡活动页，标题：2026年兴业银行信用卡多多支付首绑立减6.8元活动，链接：https://creditcard.cib.com.cn/promotion/national/20260819_1.html",
+    "created_at": "2026-12-27T11:54:15+08:00",
+    "updated_at": "2026-12-27T11:54:15+08:00",
+    "version": 1
   }
 ]

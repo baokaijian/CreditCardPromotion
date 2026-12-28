@@ -27,7 +27,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "掌银报名后微信/支付宝/京东单笔满18元享随机刷卡金返现，达标抽至高666元",
     "benefit": {
       "type": "cashback",
@@ -178,7 +178,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "联动淘宝、京东、抖音、美团开展满减及银联渠道单笔满5000元返20元",
     "benefit": {
       "type": "discount",

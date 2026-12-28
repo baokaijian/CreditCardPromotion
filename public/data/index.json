@@ -27,7 +27,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 3.0,
@@ -146,7 +146,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -1196,7 +1196,7 @@
     "end_date": "2026-12-31",
     "is_long_term": false,
     "status": "ending_soon",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 4.0,
@@ -1729,7 +1729,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 10.0,
@@ -1855,7 +1855,7 @@
     "end_date": "2027-01-27",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "gift",
       "cashback_rate": null,
@@ -2238,7 +2238,7 @@
     "end_date": "2027-06-30",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 1.0,
@@ -2870,7 +2870,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -3877,7 +3877,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -4821,7 +4821,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,

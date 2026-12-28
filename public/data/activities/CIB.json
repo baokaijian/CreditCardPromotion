@@ -27,7 +27,7 @@
     "end_date": "2026-12-31",
     "is_long_term": false,
     "status": "ending_soon",
-    "is_new": true,
+    "is_new": false,
     "summary": "单笔消费满18元即可在兴业生活App刮0.18元~2026元随机刷卡金/满减券，月限30次",
     "benefit": {
       "type": "cashback",

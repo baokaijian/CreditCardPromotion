@@ -256,7 +256,7 @@
     "end_date": "2027-01-24",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "官网公开频道新发现活动：2026年兴业银行信用卡抖音支付多笔立减活动（10-12月）（具体细则与名额请以官方页面为准）",
     "benefit": {
       "type": "discount",
@@ -329,7 +329,7 @@
     "end_date": "2027-01-24",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "官网公开频道新发现活动：6积分月刷月有礼【常规活动】（具体细则与名额请以官方页面为准）",
     "benefit": {
       "type": "points",

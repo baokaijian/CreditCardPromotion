@@ -1377,7 +1377,7 @@
     "end_date": "2027-01-24",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -1435,7 +1435,7 @@
     "end_date": "2027-01-24",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "points",
       "cashback_rate": null,

@@ -1,11 +1,11 @@
 {
   "version": "2026.W53",
-  "generated_at": "2026-12-28T12:21:32+08:00",
+  "generated_at": "2026-12-29T13:39:45+08:00",
   "last_updated": "2026-12-27",
   "mock": false,
   "total_activities": 79,
   "active_activities": 76,
-  "new_activities_count": 6,
+  "new_activities_count": 4,
   "offline_activities_count": 3,
   "duplicates_merged": 0,
   "shards": [
@@ -68,10 +68,8 @@
     "verified_ratio": 0.8608
   },
   "daily_sync": {
-    "last_run_at": "2026-12-28T12:20:34+08:00",
+    "last_run_at": "2026-12-29T13:38:38+08:00",
     "newly_added_ids": [
-      "CIB-AUTO-20261225-27964F",
-      "CIB-AUTO-20261225-E8E796",
       "CIB-AUTO-20261226-0316B8",
       "CIB-AUTO-20261226-59F0CD",
       "CIB-AUTO-20261227-D1844F",
@@ -80,7 +78,7 @@
     "newly_offline_ids": [],
     "total_offline_count": 3,
     "checked_sources": 16,
-    "reachable_sources": 12,
+    "reachable_sources": 11,
     "auto_discovered_count": 0
   }
 }

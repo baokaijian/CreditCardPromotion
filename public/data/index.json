@@ -1493,7 +1493,7 @@
     "end_date": "2027-01-25",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -1552,7 +1552,7 @@
     "end_date": "2027-01-25",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "gift",
       "cashback_rate": null,

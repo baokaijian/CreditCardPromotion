@@ -85,7 +85,7 @@
     "start_date": "2026-10-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "benefit": {
       "type": "cashback",
@@ -703,7 +703,7 @@
     "start_date": "2026-07-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "benefit": {
       "type": "cashback",
@@ -1195,7 +1195,7 @@
     "start_date": "2026-01-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "benefit": {
       "type": "cashback",
@@ -1610,7 +1610,7 @@
     "end_date": "2027-01-26",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -1668,7 +1668,7 @@
     "end_date": "2027-01-26",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -1698,6 +1698,122 @@
     ],
     "created_at": "2026-12-27T11:54:15+08:00",
     "updated_at": "2026-12-27T11:54:15+08:00",
+    "version": 1
+  },
+  {
+    "id": "CIB-AUTO-20270101-CB21F4",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "6积分消费返现（月刷月有礼）",
+    "summary": "官网公开频道新发现活动：6积分消费返现（月刷月有礼）（具体细则与名额请以官方页面为准）",
+    "activity_types": [
+      "cashback"
+    ],
+    "card_products": [
+      "指定信用卡（详见官方公告）"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 30
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.cib.com.cn/promotion/national/20250916.html",
+    "tags": [
+      "每日自动发现",
+      "待人工复核"
+    ],
+    "created_at": "2027-01-01T12:58:50+08:00",
+    "updated_at": "2027-01-01T12:58:50+08:00",
+    "version": 1
+  },
+  {
+    "id": "CIB-AUTO-20270101-EE3FDE",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "6积分消费返现（周周有\"金\"喜）",
+    "summary": "官网公开频道新发现活动：6积分消费返现（周周有\"金\"喜）（具体细则与名额请以官方页面为准）",
+    "activity_types": [
+      "cashback"
+    ],
+    "card_products": [
+      "指定信用卡（详见官方公告）"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 30
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.cib.com.cn/promotion/national/20250916_1.html",
+    "tags": [
+      "每日自动发现",
+      "待人工复核"
+    ],
+    "created_at": "2027-01-01T12:58:50+08:00",
+    "updated_at": "2027-01-01T12:58:50+08:00",
     "version": 1
   },
   {
@@ -2429,7 +2545,7 @@
     "start_date": "2026-01-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "benefit": {
       "type": "points",
@@ -2743,7 +2859,7 @@
     "start_date": "2026-01-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "benefit": {
       "type": "gift",
@@ -2806,7 +2922,7 @@
     "start_date": "2026-01-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "benefit": {
       "type": "service",
@@ -3064,7 +3180,7 @@
     "start_date": "2026-02-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "benefit": {
       "type": "gift",

@@ -27,7 +27,7 @@
     "start_date": "2026-01-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "summary": "全年持续开展月刷越有礼、首次绑卡有礼及新户消费达标领好礼促活活动",
     "benefit": {
@@ -106,7 +106,7 @@
     "start_date": "2026-01-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "summary": "Safari卡年费优惠延长至2026年底，支持积分抵扣年费并配商旅接送机及医疗保障",
     "benefit": {

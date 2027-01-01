@@ -101,7 +101,7 @@
     "start_date": "2026-10-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "summary": "使用绑定农行信用卡的银联手机Pay（含Apple Pay）境内NFC消费享1%返现",
     "benefit": {

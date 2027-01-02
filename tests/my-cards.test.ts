@@ -290,4 +290,231 @@ describe('myCards.ts 我的银行卡清单智能匹配与按卡目录', () => {
     expect(matchActivityToCards(unionpayAll, [czbHongli]).matched).toBe(true);
     expect(matchActivityToCards(unionpayVip, [czbHongli]).matched).toBe(false);
   });
+
+  it('全卡组织（银联 / 万事达 / Visa / JCB）细分层级与产品要求精准匹配', () => {
+    // 中国银联：通用 / 车主 / 无界 / 白金+ / 钻石专属
+    const upAll = makeAct({
+      id: 'UP-GEN',
+      issuer_code: 'UNIONPAY',
+      issuer_tier: 'NETWORK',
+      title: '云闪付有礼乐开花',
+      card_products: ['62开头银联个人信用卡'],
+      card_brands: ['银联'],
+    });
+    const upCar = makeAct({
+      id: 'UP-CAR',
+      issuer_code: 'UNIONPAY',
+      issuer_tier: 'NETWORK',
+      title: '银联车主生活加油洗车立减',
+      card_products: ['银联车主卡', '银联汽车信用卡'],
+      card_brands: ['银联'],
+    });
+    const upWujie = makeAct({
+      id: 'UP-WUJIE',
+      issuer_code: 'UNIONPAY',
+      issuer_tier: 'NETWORK',
+      title: '银联无界卡数字生活礼遇',
+      card_products: ['银联无界卡', '银联数字信用卡'],
+      card_brands: ['银联'],
+    });
+    const upPlatPlus = makeAct({
+      id: 'UP-PLAT',
+      issuer_code: 'UNIONPAY',
+      issuer_tier: 'NETWORK',
+      title: '银联白金/钻石自助餐两人同行一人免单',
+      card_products: ['银联钻石卡', '银联白金卡'],
+      card_brands: ['银联'],
+    });
+    const upDiamondOnly = makeAct({
+      id: 'UP-DIAMOND',
+      issuer_code: 'UNIONPAY',
+      issuer_tier: 'NETWORK',
+      title: '银联钻石卡专属接送机与健康服务',
+      card_products: ['银联钻石卡'],
+      card_brands: ['银联'],
+    });
+
+    // Visa：通用 / 留学全币种 / 白金御玺+ / 无限卡专属
+    const visaAll = makeAct({
+      id: 'VISA-GEN',
+      issuer_code: 'VISA',
+      issuer_tier: 'NETWORK',
+      title: 'Visa 境外精选商户立减',
+      card_products: ['Visa个人信用卡'],
+      card_brands: ['Visa'],
+    });
+    const visaStudy = makeAct({
+      id: 'VISA-STUDY',
+      issuer_code: 'VISA',
+      issuer_tier: 'NETWORK',
+      title: 'Visa 留学/全币种学费返现',
+      card_products: ['Visa留学信用卡', 'Visa全币种信用卡', 'Visa卓隽卡'],
+      card_brands: ['Visa'],
+    });
+    const visaPlatPlus = makeAct({
+      id: 'VISA-PLAT',
+      issuer_code: 'VISA',
+      issuer_tier: 'NETWORK',
+      title: 'Visa 御玺/无限/白金豪华酒店连住',
+      card_products: ['Visa无限卡', 'Visa御玺卡', 'Visa白金卡'],
+      card_brands: ['Visa'],
+    });
+    const visaInfiniteOnly = makeAct({
+      id: 'VISA-INF',
+      issuer_code: 'VISA',
+      issuer_tier: 'NETWORK',
+      title: 'Visa 无限卡专属礼宾与米其林餐飨',
+      card_products: ['Visa无限卡'],
+      card_brands: ['Visa'],
+    });
+
+    // 万事达：通用(环球赏/万事网联) / 世界白金+ / 世界之极专属
+    const mcAll = makeAct({
+      id: 'MC-GEN',
+      issuer_code: 'MASTERCARD',
+      issuer_tier: 'NETWORK',
+      title: '万事达环球赏 / 万事网联境内立减',
+      card_products: ['万事达个人信用卡', '万事达双应用芯片卡'],
+      card_brands: ['Mastercard'],
+    });
+    const mcWorldPlus = makeAct({
+      id: 'MC-WORLD',
+      issuer_code: 'MASTERCARD',
+      issuer_tier: 'NETWORK',
+      title: '万事达世界/世界之极/白金酒店住3付2',
+      card_products: ['万事达世界之极卡', '万事达世界卡', '万事达白金卡'],
+      card_brands: ['Mastercard'],
+    });
+    const mcEliteOnly = makeAct({
+      id: 'MC-ELITE',
+      issuer_code: 'MASTERCARD',
+      issuer_tier: 'NETWORK',
+      title: '万事达世界之极卡顶级会籍匹配',
+      card_products: ['万事达世界之极卡'],
+      card_brands: ['Mastercard'],
+    });
+
+    // 1. 银联白金卡 vs 银联钻石卡 vs 银联车主卡 vs 银联无界卡
+    const cmbClassicDual: UserCard = {
+      id: 'dual-classic',
+      bankCode: 'CMB',
+      cardLevel: 'platinum',
+      cardBrands: ['银联', 'Visa'],
+      cardName: '招商银行经典白金卡',
+      createdAt: '2027-01-02T00:00:00Z',
+    };
+    // 双标白金卡同时匹配银联(通用+白金)与Visa(通用+留学+白金)，不误匹配银联钻石专属、Visa无限专属、车主、无界或万事达
+    expect(matchActivityToCards(upAll, [cmbClassicDual]).matched).toBe(true);
+    expect(matchActivityToCards(upPlatPlus, [cmbClassicDual]).matched).toBe(true);
+    expect(matchActivityToCards(upDiamondOnly, [cmbClassicDual]).matched).toBe(false);
+    expect(matchActivityToCards(upCar, [cmbClassicDual]).matched).toBe(false);
+    expect(matchActivityToCards(upWujie, [cmbClassicDual]).matched).toBe(false);
+    expect(matchActivityToCards(visaAll, [cmbClassicDual]).matched).toBe(true);
+    expect(matchActivityToCards(visaPlatPlus, [cmbClassicDual]).matched).toBe(true);
+    expect(matchActivityToCards(visaStudy, [cmbClassicDual]).matched).toBe(true);
+    expect(matchActivityToCards(visaInfiniteOnly, [cmbClassicDual]).matched).toBe(false);
+    expect(matchActivityToCards(mcAll, [cmbClassicDual]).matched).toBe(false);
+
+    // 银联钻石卡匹配钻石专属 + 白金+ + 通用
+    const cmbDiamondUp: UserCard = {
+      id: 'cmb-diamond',
+      bankCode: 'CMB',
+      cardLevel: 'diamond',
+      cardBrands: ['银联'],
+      cardName: '招商银行钻石信用卡',
+      createdAt: '2027-01-02T00:00:00Z',
+    };
+    expect(matchActivityToCards(upDiamondOnly, [cmbDiamondUp]).matched).toBe(true);
+    expect(matchActivityToCards(upPlatPlus, [cmbDiamondUp]).matched).toBe(true);
+
+    // 银联车主卡匹配车主专属 + 通用，不匹配无界/白金
+    expect(matchActivityToCards(upCar, [spdbCarOwner]).matched).toBe(true);
+    expect(matchActivityToCards(upAll, [spdbCarOwner]).matched).toBe(true);
+    expect(matchActivityToCards(upWujie, [spdbCarOwner]).matched).toBe(false);
+
+    // 银联无界卡匹配无界专属 + 通用
+    const icbcWujie: UserCard = {
+      id: 'icbc-wujie',
+      bankCode: 'ICBC',
+      cardLevel: 'cobrand',
+      cardBrands: ['银联'],
+      cardName: '工银银联无界数字信用卡',
+      createdAt: '2027-01-02T00:00:00Z',
+    };
+    expect(matchActivityToCards(upWujie, [icbcWujie]).matched).toBe(true);
+    expect(matchActivityToCards(upAll, [icbcWujie]).matched).toBe(true);
+
+    // 2. Visa 无限卡 vs Visa 留学卡 vs Visa 普卡
+    const cmbVisaInf: UserCard = {
+      id: 'cmb-visa-inf',
+      bankCode: 'CMB',
+      cardLevel: 'diamond',
+      cardBrands: ['Visa'],
+      cardName: '招商银行Visa无限卡',
+      createdAt: '2027-01-02T00:00:00Z',
+    };
+    expect(matchActivityToCards(visaInfiniteOnly, [cmbVisaInf]).matched).toBe(true);
+    expect(matchActivityToCards(visaPlatPlus, [cmbVisaInf]).matched).toBe(true);
+
+    const bocStudyVisa: UserCard = {
+      id: 'boc-study',
+      bankCode: 'BOC',
+      cardLevel: 'overseas',
+      cardBrands: ['Visa'],
+      cardName: '中银长城卓隽留学卡',
+      createdAt: '2027-01-02T00:00:00Z',
+    };
+    expect(matchActivityToCards(visaStudy, [bocStudyVisa]).matched).toBe(true);
+    expect(matchActivityToCards(visaAll, [bocStudyVisa]).matched).toBe(true);
+    expect(matchActivityToCards(visaInfiniteOnly, [bocStudyVisa]).matched).toBe(false);
+
+    const visaStandard: UserCard = {
+      id: 'visa-std',
+      bankCode: 'ICBC',
+      cardLevel: 'standard',
+      cardBrands: ['Visa'],
+      cardName: '工行Visa标准金卡',
+      createdAt: '2027-01-02T00:00:00Z',
+    };
+    expect(matchActivityToCards(visaAll, [visaStandard]).matched).toBe(true);
+    expect(matchActivityToCards(visaStudy, [visaStandard]).matched).toBe(false);
+    expect(matchActivityToCards(visaPlatPlus, [visaStandard]).matched).toBe(false);
+
+    // 3. 万事达世界之极 vs 万事达世界/双应用白金 vs 万事达普卡
+    const bocWorldElite: UserCard = {
+      id: 'boc-we',
+      bankCode: 'BOC',
+      cardLevel: 'diamond',
+      cardBrands: ['Mastercard'],
+      cardName: '中银长城万事达世界之极卡',
+      createdAt: '2027-01-02T00:00:00Z',
+    };
+    expect(matchActivityToCards(mcEliteOnly, [bocWorldElite]).matched).toBe(true);
+    expect(matchActivityToCards(mcWorldPlus, [bocWorldElite]).matched).toBe(true);
+    expect(matchActivityToCards(mcAll, [bocWorldElite]).matched).toBe(true);
+
+    const icbcMcChipPlat: UserCard = {
+      id: 'icbc-mc-plat',
+      bankCode: 'ICBC',
+      cardLevel: 'platinum',
+      cardBrands: ['Mastercard'],
+      cardName: '工银万事达双应用芯片白金卡',
+      createdAt: '2027-01-02T00:00:00Z',
+    };
+    expect(matchActivityToCards(mcAll, [icbcMcChipPlat]).matched).toBe(true);
+    expect(matchActivityToCards(mcWorldPlus, [icbcMcChipPlat]).matched).toBe(true);
+    expect(matchActivityToCards(mcEliteOnly, [icbcMcChipPlat]).matched).toBe(false);
+
+    const mcStandard: UserCard = {
+      id: 'mc-std',
+      bankCode: 'CMB',
+      cardLevel: 'standard',
+      cardBrands: ['Mastercard'],
+      cardName: '招行万事达标准金卡',
+      createdAt: '2027-01-02T00:00:00Z',
+    };
+    expect(matchActivityToCards(mcAll, [mcStandard]).matched).toBe(true);
+    expect(matchActivityToCards(mcWorldPlus, [mcStandard]).matched).toBe(false);
+    expect(matchActivityToCards(mcEliteOnly, [mcStandard]).matched).toBe(false);
+  });
 });

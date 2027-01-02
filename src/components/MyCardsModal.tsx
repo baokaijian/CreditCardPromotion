@@ -118,7 +118,7 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
       ? customCardName.trim()
       : selectedCatalogItem?.name ?? '';
 
-  const previewMatchCount = useMemo(() => {
+  const previewStats = useMemo(() => {
     const draftCard: UserCard = {
       id: 'preview',
       bankCode,
@@ -128,7 +128,9 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
       createdAt: '',
     };
     const activeActs = activities.filter((a) => a.status !== 'ended');
-    return filterActivitiesByMyCards(activeActs, [draftCard]).length;
+    const hits = filterActivitiesByMyCards(activeActs, [draftCard]);
+    const network = hits.filter((h) => h.match.isNetworkMatch).length;
+    return { total: hits.length, issuer: hits.length - network, network };
   }, [activities, bankCode, cardLevel, cardBrands, effectiveCardName]);
 
   if (!walletOpen) return null;
@@ -423,9 +425,14 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
             </div>
 
             {/* Live Match Preview + Explicit Submit Button */}
-            <div className="rounded-[10px] bg-bg dark:bg-[#1C1C1E] border border-black/[0.06] dark:border-white/10 px-3 py-2 text-xs flex items-center justify-between gap-2">
-              <span className="text-muted">当前配置预计匹配进行中活动</span>
-              <span className="num font-semibold text-accent">{previewMatchCount} 条</span>
+            <div className="rounded-[10px] bg-bg dark:bg-[#1C1C1E] border border-black/[0.06] dark:border-white/10 px-3 py-2 text-xs flex flex-wrap items-center justify-between gap-2">
+              <span className="text-muted">预计匹配进行中活动（含卡组织权益）</span>
+              <span className="num font-semibold text-accent">
+                {previewStats.total} 条
+                <span className="text-[11px] font-normal text-muted ml-1">
+                  （发卡行 {previewStats.issuer} + 卡组织 {previewStats.network}）
+                </span>
+              </span>
             </div>
 
             <button

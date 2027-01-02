@@ -4629,6 +4629,129 @@
     "version": 1
   },
   {
+    "id": "MASTERCARD-2027-003",
+    "issuer_code": "MASTERCARD",
+    "issuer_name": "万事达卡（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "万事达世界之极卡顶级酒店/航司会籍匹配与无限次机场礼遇",
+    "summary": "持有国内各行发行的万事达世界之极卡（World Elite），专享 GHA/温德姆/携程等高端酒店及商旅会籍匹配、全球精选奢华酒店住3付2、无限次合作机场贵宾室及高端餐饮礼遇。",
+    "activity_types": [
+      "travel",
+      "lounge",
+      "other_benefit"
+    ],
+    "card_products": [
+      "万事达世界之极卡"
+    ],
+    "card_brands": [
+      "Mastercard"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 1500.0,
+      "benefit_score": null
+    },
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://specials.priceless.com/zh-cn/",
+    "tags": [
+      "卡组织权益",
+      "世界之极专属",
+      "会籍匹配"
+    ],
+    "created_at": "2027-01-02T21:25:00+08:00",
+    "updated_at": "2027-01-02T21:25:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "MASTERCARD-2027-004",
+    "issuer_code": "MASTERCARD",
+    "issuer_name": "万事达卡（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "中国万事网联新万事达卡境内微信/支付宝绑卡消费立减与境外笔笔返现",
+    "summary": "持有国内各行发行的万事达双应用芯片卡（万事网联人民币/外币卡）及万事达个人信用卡，境内绑定微信/支付宝/美团消费享首绑及笔笔立减，境外消费叠加万事达返现池。",
+    "activity_types": [
+      "online",
+      "cashback",
+      "overseas"
+    ],
+    "card_products": [
+      "万事达个人信用卡",
+      "万事达双应用芯片卡"
+    ],
+    "card_brands": [
+      "Mastercard"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 3.0,
+      "discount_rate": null,
+      "cap_amount": 200.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 59
+    },
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://specials.priceless.com/zh-cn/",
+    "tags": [
+      "卡组织权益",
+      "万事网联",
+      "境内外通用"
+    ],
+    "created_at": "2027-01-02T21:25:00+08:00",
+    "updated_at": "2027-01-02T21:25:00+08:00",
+    "version": 1
+  },
+  {
     "id": "NBCB-2026-001",
     "issuer_code": "NBCB",
     "issuer_name": "宁波银行",
@@ -5877,6 +6000,190 @@
     "version": 1
   },
   {
+    "id": "UNIONPAY-2027-004",
+    "issuer_code": "UNIONPAY",
+    "issuer_name": "中国银联（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "银联钻石卡专属高端机场接送机、星级酒店礼遇与健康医疗服务",
+    "summary": "持有国内各行发行的 62 开头银联钻石信用卡，在云闪付“权益U赏”专享境内/境外机场专车接送、高端酒店礼遇、机场/高铁贵宾室及重疾绿通等钻石级专属权益。",
+    "activity_types": [
+      "travel",
+      "lounge",
+      "health"
+    ],
+    "card_products": [
+      "银联钻石卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 1200.0,
+      "benefit_score": null
+    },
+    "channel": [
+      "app",
+      "unionpay"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://benefit.95516.com/",
+    "tags": [
+      "卡组织权益",
+      "银联钻石专属",
+      "接送机"
+    ],
+    "created_at": "2027-01-02T21:25:00+08:00",
+    "updated_at": "2027-01-02T21:25:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "UNIONPAY-2027-005",
+    "issuer_code": "UNIONPAY",
+    "issuer_name": "中国银联（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "中国银联白金/钻石卡星级酒店自助餐与下午茶「两人同行一人免单」",
+    "summary": "国内各行 62 开头银联白金卡及钻石卡持卡人，通过云闪付“权益U赏”提前预约全国数十城五星级酒店自助餐或下午茶，享两人同行一人免单（相当于 5 折）优惠。",
+    "activity_types": [
+      "dining",
+      "threshold_reduction"
+    ],
+    "card_products": [
+      "银联钻石卡",
+      "银联白金卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.5,
+      "cap_amount": 350.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 86
+    },
+    "channel": [
+      "app",
+      "unionpay"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://benefit.95516.com/",
+    "tags": [
+      "卡组织权益",
+      "银联白金",
+      "自助餐买一赠一"
+    ],
+    "created_at": "2027-01-02T21:25:00+08:00",
+    "updated_at": "2027-01-02T21:25:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "UNIONPAY-2027-006",
+    "issuer_code": "UNIONPAY",
+    "issuer_name": "中国银联（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "银联车主卡「车主生活」加油/充电/洗车满减与停车立减活动",
+    "summary": "持有国内各行发行的 62 开头银联车主/汽车主题信用卡，在云闪付“车主生活”专区享加油/新能源充电满额立减、1 元洗车、代驾及高速/机场停车立减优惠。",
+    "activity_types": [
+      "fuel",
+      "transport",
+      "threshold_reduction"
+    ],
+    "card_products": [
+      "银联车主卡",
+      "银联汽车信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "车主客群"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.85,
+      "cap_amount": 120.0,
+      "cap_period": "per_month",
+      "threshold_amount": 200.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 85
+    },
+    "channel": [
+      "app",
+      "unionpay"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://benefit.95516.com/",
+    "tags": [
+      "卡组织权益",
+      "银联车主卡",
+      "加油洗车"
+    ],
+    "created_at": "2027-01-02T21:25:00+08:00",
+    "updated_at": "2027-01-02T21:25:00+08:00",
+    "version": 1
+  },
+  {
     "id": "VISA-2027-001",
     "issuer_code": "VISA",
     "issuer_name": "Visa（卡组织）",
@@ -5998,6 +6305,130 @@
     ],
     "created_at": "2027-01-02T21:15:00+08:00",
     "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "VISA-2027-003",
+    "issuer_code": "VISA",
+    "issuer_name": "Visa（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "Visa 无限卡专属高端礼宾、全球奢华酒店连住与米其林餐飨礼遇",
+    "summary": "持有国内各行发行的 Visa 无限卡（Infinite），专享 24 小时 Visa 无限礼宾秘书、全球奢华酒店免费房型升级与消费额度、米其林餐厅优先订座及高端餐饮 5 折起礼遇。",
+    "activity_types": [
+      "travel",
+      "dining",
+      "other_benefit"
+    ],
+    "card_products": [
+      "Visa无限卡"
+    ],
+    "card_brands": [
+      "Visa"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 1500.0,
+      "benefit_score": null
+    },
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.visa.com.cn/zh_cn/visa-offers-and-perks/",
+    "tags": [
+      "卡组织权益",
+      "Visa无限卡专属",
+      "奢华酒店"
+    ],
+    "created_at": "2027-01-02T21:25:00+08:00",
+    "updated_at": "2027-01-02T21:25:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "VISA-2027-004",
+    "issuer_code": "VISA",
+    "issuer_name": "Visa（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "Visa 留学/全币种信用卡海外学费缴纳与跨境线上消费返现",
+    "summary": "持有国内各行 Visa 留学卡、卓隽卡或全币种国际信用卡，通过 Flywire/易思汇等渠道缴纳海外学费、考试费及跨境线上消费，享免外币转换费叠加阶梯返现（至高返 150 美元）。",
+    "activity_types": [
+      "overseas",
+      "cashback",
+      "online"
+    ],
+    "card_products": [
+      "Visa留学信用卡",
+      "Visa全币种信用卡",
+      "Visa卓隽卡"
+    ],
+    "card_brands": [
+      "Visa"
+    ],
+    "target_audience": [
+      "跨境/留学持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 5.0,
+      "discount_rate": null,
+      "cap_amount": 1000.0,
+      "cap_period": "per_year",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 78
+    },
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.visa.com.cn/zh_cn/visa-offers-and-perks/",
+    "tags": [
+      "卡组织权益",
+      "Visa留学卡",
+      "跨境返现"
+    ],
+    "created_at": "2027-01-02T21:25:00+08:00",
+    "updated_at": "2027-01-02T21:25:00+08:00",
     "version": 1
   },
   {

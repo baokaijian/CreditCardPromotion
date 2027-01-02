@@ -11,7 +11,7 @@ export type { BankCardCatalogItem };
 
 /**
  * 卡组织发行方代码 -> 标准卡组织标识映射
- * 当活动由美国运通/银联/Visa/万事达/JCB等卡组织直接提供时，跨发卡行按持卡的卡组织与等级匹配。
+ * 当活动由美国运通/中国银联/Visa/万事达/JCB等卡组织直接提供时，跨发卡行按持卡的卡组织与等级/产品要求匹配。
  */
 export const CARD_NETWORK_ISSUER_TO_BRAND: Record<string, string> = {
   AMEX: 'AMEX',
@@ -35,10 +35,12 @@ const VIP_HIGH_KEYWORDS = [
   '黑金',
   '百夫长',
   '私行',
+  '私人银行',
   '卓越理财',
   '超白金',
   '大山白',
   '世界之极',
+  'World Elite',
   '御尊',
   '巅峰',
 ];
@@ -56,12 +58,13 @@ const PLATINUM_KEYWORDS = [
   'AE白',
   '鼎致',
   '御玺',
+  'Signature',
   '世界卡',
   '高端',
 ];
-const CAR_KEYWORDS = ['车主', '乐驾', '汽车卡', '好车主', '爱车', '车车', '奕驾', '爱驾'];
+const CAR_KEYWORDS = ['车主', '乐驾', '汽车卡', '汽车信用卡', '好车主', '爱车', '车车', '奕驾', '爱驾'];
 const TRAVEL_KEYWORDS = ['国航', '东航', '南航', '海航', '厦航', '航司', '酒店', '万豪', 'IHG', '香格里拉', '携程', '商旅', '文旅'];
-const OVERSEAS_KEYWORDS = ['全币种', '多币种', '留学', '环球', '跨境', '卓隽', 'MUSE', '海淘'];
+const OVERSEAS_KEYWORDS = ['全币种', '多币种', '留学', '环球', '跨境', '卓隽', 'MUSE', '海淘', '全球支付'];
 const YOUTH_KEYWORDS = ['青春', '年轻', '校园', 'YOUNG', '女性', '女人花', '真情', '妈妈', '蜜卡', '颜卡', '星座'];
 const OFFICIAL_KEYWORDS = ['公务卡'];
 const WUJIE_KEYWORDS = ['无界', '数字信用卡'];
@@ -87,7 +90,7 @@ const GENERIC_PRODUCT_KEYWORDS = [
   '个人信用卡',
   '指定信用卡',
   '标准',
-  '全币种',
+  '全币种/标准',
   '龙卡信用卡',
   '丰收信用卡',
   '银联信用卡',
@@ -124,17 +127,20 @@ export function isCardNetworkActivity(
 }
 
 /**
- * 综合用户勾选的卡组织与卡片名称自动推断卡组织（避免仅填「百夫长白金卡」未手动勾选 AMEX 时漏匹配卡组织权益）
+ * 综合用户勾选的卡组织与卡片名称自动推断卡组织
+ * 避免用户在卡包中仅填具体卡名（如「百夫长白金」「Visa无限」「世界之极」「无界卡」「JCB白金」）而漏勾卡组织时漏匹配
  */
 export function getEffectiveCardBrands(card: UserCard): string[] {
   const set = new Set<string>(card.cardBrands);
   const name = (card.cardName ?? '').trim();
   if (name) {
     if (/百夫长|运通|AMEX|AE白|Safari|耀红|蓝盒子/i.test(name)) set.add('AMEX');
-    if (/\bVisa\b|御玺|无限/i.test(name)) set.add('Visa');
-    if (/万事达|Mastercard|世界之极|世界卡/i.test(name)) set.add('Mastercard');
+    if (/\bVisa\b|御玺|无限|Signature|Infinite/i.test(name)) set.add('Visa');
+    if (/万事达|Mastercard|世界之极|世界卡|World\s*Elite|万事网联|双应用芯片/i.test(name)) {
+      set.add('Mastercard');
+    }
     if (/\bJCB\b|御尊/i.test(name)) set.add('JCB');
-    if (/银联|无界|62开头/i.test(name)) set.add('银联');
+    if (/银联|无界|62开头|丰收|龙卡/i.test(name)) set.add('银联');
   }
   return Array.from(set);
 }
@@ -164,12 +170,6 @@ const DEFAULT_FALLBACK_CARDS_BY_LEVEL: Record<UserCardLevel, { suffix: string; b
   new_user: { suffix: '新户首卡 / 拟申办信用卡', brands: ['银联'] },
 };
 
-/**
- * 获取某家银行的完整可选卡种列表：
- * 1. 包含该行所有精选旗舰卡（CURATED_BANK_CARDS）
- * 2. 动态合并该行真实活动中出现的具体卡种
- * 3. 自动补齐全部 10 类标准卡型（确保每家银行下拉菜单都覆盖全部卡类型）
- */
 export function getBankCardCatalog(
   bankCode: string,
   activities: ActivityIndexItem[],
@@ -262,12 +262,25 @@ function isSingleCardEligible(
   const productsJoined = activity.card_products.join(' ');
   const userCardName = (card.cardName ?? '').trim().toLowerCase();
   const userIsCenturion = userCardName.includes('百夫长');
-  const userIsHighTier =
+
+  // 顶级卡（钻石 / 无限 / 世界之极 / 黑金 / 私行 / 超白金 / 大山白 / 御尊）
+  const userIsTopTier =
     card.cardLevel === 'diamond' ||
+    VIP_HIGH_KEYWORDS.some((kw) => userCardName.includes(kw.toLowerCase()));
+
+  // 白金及以上（含顶级卡、白金卡、御玺卡、世界卡、百夫长、双应用白金等）
+  const userIsHighTier =
+    userIsTopTier ||
     card.cardLevel === 'platinum' ||
-    userIsCenturion ||
-    VIP_HIGH_KEYWORDS.some((kw) => userCardName.includes(kw.toLowerCase())) ||
     PLATINUM_KEYWORDS.some((kw) => userCardName.includes(kw.toLowerCase()));
+
+  const userIsCarOwner =
+    card.cardLevel === 'car_owner' ||
+    CAR_KEYWORDS.some((kw) => userCardName.includes(kw.toLowerCase()));
+
+  const userIsOverseas =
+    card.cardLevel === 'overseas' ||
+    OVERSEAS_KEYWORDS.some((kw) => userCardName.includes(kw.toLowerCase()));
 
   const hasGenericProduct =
     activity.card_products.length === 0 ||
@@ -281,13 +294,13 @@ function isSingleCardEligible(
   }
 
   // =========================================================================
-  // 分支 A：卡组织直接提供的跨行活动（美国运通 / 中国银联 / Visa / 万事达 / JCB）
+  // 分支 A：卡组织直接提供的跨行活动（中国银联 / Visa / 万事达 / 美国运通 / JCB）
   // =========================================================================
   if (isCardNetworkActivity(activity)) {
     const requiredBrand = CARD_NETWORK_ISSUER_TO_BRAND[activity.issuer_code];
     const networkName = CARD_NETWORK_LABELS[activity.issuer_code] ?? activity.issuer_code;
 
-    // 持卡必须包含该卡组织标识
+    // 1) 持卡必须包含对应卡组织标识
     const hasBrand = requiredBrand
       ? effectiveBrands.includes(requiredBrand)
       : activity.card_brands.some((b) => effectiveBrands.includes(b));
@@ -295,7 +308,7 @@ function isSingleCardEligible(
       return { eligible: false };
     }
 
-    // 1) 百夫长专属卡组织礼遇（如美国运通 FHR / 百夫长贵宾厅）
+    // 2) 美国运通百夫长专属礼遇（如 FHR / 百夫长贵宾厅）
     const centurionExclusive =
       activity.card_products.length > 0 &&
       activity.card_products.every((p) => p.includes('百夫长'));
@@ -310,7 +323,7 @@ function isSingleCardEligible(
       return { eligible: false };
     }
 
-    // 2) 银联无界/数字卡专属活动
+    // 3) 银联无界 / 数字卡专属活动
     const wujieExclusive =
       activity.card_products.length > 0 &&
       activity.card_products.every((p) => WUJIE_KEYWORDS.some((kw) => p.includes(kw)));
@@ -325,25 +338,76 @@ function isSingleCardEligible(
       return { eligible: false };
     }
 
-    // 3) 卡组织全系通用个人卡活动（如 Amex Offers、云闪付有礼乐开花、万事达环球赏、Visa/JCB 商户优惠）
+    // 4) 卡组织车主专属（如中国银联车主生活）
+    const carExclusive =
+      activity.card_products.length > 0 &&
+      activity.card_products.every((p) => CAR_KEYWORDS.some((kw) => p.includes(kw)));
+    if (carExclusive) {
+      if (userIsCarOwner) {
+        return {
+          eligible: true,
+          source: 'network',
+          reason: `${networkName}车主卡专属权益`,
+        };
+      }
+      return { eligible: false };
+    }
+
+    // 5) 卡组织全系通用个人卡活动（如云闪付有礼乐开花、万事达环球赏/万事网联、Visa精选商户、Amex Offers、JCB日本特选）
     if (hasGenericProduct) {
       return {
         eligible: true,
         source: 'network',
-        reason: `卡组织权益匹配（${networkName}通用）`,
+        reason: `卡组织通用权益匹配（${networkName}）`,
       };
     }
 
-    // 4) 卡组织白金/高端卡专属权益（如银联白金/钻石、Visa御玺/无限、万事达世界/世界之极、运通高端餐饮、JCB白金贵宾厅）
-    const requiresTopOrPlat =
-      VIP_HIGH_KEYWORDS.some((kw) => productsJoined.includes(kw)) ||
-      PLATINUM_KEYWORDS.some((kw) => productsJoined.includes(kw));
-    if (requiresTopOrPlat) {
+    // 6) 卡组织顶级卡专属（如银联钻石卡专属、Visa无限卡专属、万事达世界之极专属、JCB御尊专属）
+    //    注意：普通白金卡/普卡不误匹配纯顶级卡专属权益！
+    const topTierExclusive =
+      activity.card_products.length > 0 &&
+      activity.card_products.every((p) =>
+        VIP_HIGH_KEYWORDS.some((kw) => p.toLowerCase().includes(kw.toLowerCase()))
+      ) &&
+      !activity.card_products.some((p) =>
+        PLATINUM_KEYWORDS.some((kw) => p.toLowerCase().includes(kw.toLowerCase()))
+      );
+    if (topTierExclusive) {
+      if (userIsTopTier) {
+        return {
+          eligible: true,
+          source: 'network',
+          reason: `${networkName}顶级卡组织专属权益`,
+        };
+      }
+      return { eligible: false };
+    }
+
+    // 7) 卡组织留学 / 跨境全币种专属（如 Visa 留学/全币种海外学费返现）
+    const overseasExclusive =
+      activity.card_products.length > 0 &&
+      activity.card_products.every((p) => OVERSEAS_KEYWORDS.some((kw) => p.includes(kw)));
+    if (overseasExclusive) {
+      if (userIsOverseas || userIsHighTier) {
+        return {
+          eligible: true,
+          source: 'network',
+          reason: `${networkName}跨境/留学卡专属权益`,
+        };
+      }
+      return { eligible: false };
+    }
+
+    // 8) 卡组织白金 / 御玺 / 世界卡及以上高端权益（如银联白金/钻石、Visa白金/御玺/无限、万事达白金/世界/世界之极、运通高端餐饮、JCB白金贵宾厅）
+    const requiresPlatinumOrAbove =
+      VIP_HIGH_KEYWORDS.some((kw) => productsJoined.toLowerCase().includes(kw.toLowerCase())) ||
+      PLATINUM_KEYWORDS.some((kw) => productsJoined.toLowerCase().includes(kw.toLowerCase()));
+    if (requiresPlatinumOrAbove) {
       if (userIsHighTier) {
         return {
           eligible: true,
           source: 'network',
-          reason: `卡组织高端权益匹配（${networkName}）`,
+          reason: `${networkName}白金/高端卡组织权益匹配`,
         };
       }
       return { eligible: false };
@@ -363,7 +427,6 @@ function isSingleCardEligible(
     return { eligible: false };
   }
 
-  // 卡组织匹配规则（全行通用活动向下兼容全部卡组织；显式限定卡组织时严格交集）
   const strictBrand = isBrandStrictlyRestricted(activity);
   if (activity.card_brands.length > 0 && effectiveBrands.length > 0) {
     const brandOverlap = activity.card_brands.some((b) => effectiveBrands.includes(b));
@@ -372,7 +435,6 @@ function isSingleCardEligible(
     }
   }
 
-  // 新户/拟申办
   if (card.cardLevel === 'new_user') {
     return {
       eligible: true,
@@ -381,7 +443,6 @@ function isSingleCardEligible(
     };
   }
 
-  // 具体卡名精准命中（含百夫长等别名）
   if (userCardName.length >= 2) {
     const exactHit = activity.card_products.some((p) => {
       const lp = p.toLowerCase();
@@ -400,7 +461,6 @@ function isSingleCardEligible(
     }
   }
 
-  // 全行通用个人信用卡活动：本行全部持卡类型向下兼容适配
   if (hasGenericProduct) {
     return {
       eligible: true,
@@ -409,7 +469,6 @@ function isSingleCardEligible(
     };
   }
 
-  // 专属卡种 / 等级匹配（高端卡向下兼容白金与通用活动）
   const requiresTopVip = VIP_HIGH_KEYWORDS.some((kw) => productsJoined.includes(kw));
   const requiresPlatinum = PLATINUM_KEYWORDS.some((kw) => productsJoined.includes(kw));
   const requiresCar = CAR_KEYWORDS.some((kw) => productsJoined.includes(kw));
@@ -418,17 +477,14 @@ function isSingleCardEligible(
   const requiresCobrand = COBRAND_SPECIFIC_KEYWORDS.some((kw) => productsJoined.includes(kw));
 
   if (requiresCar) {
-    if (
-      card.cardLevel === 'car_owner' ||
-      CAR_KEYWORDS.some((kw) => userCardName.includes(kw.toLowerCase()))
-    ) {
+    if (userIsCarOwner) {
       return { eligible: true, source: 'issuer', reason: '车主卡专属匹配' };
     }
     return { eligible: false };
   }
 
   if (requiresOverseas) {
-    if (card.cardLevel === 'overseas' || userIsHighTier) {
+    if (userIsOverseas || userIsHighTier) {
       return { eligible: true, source: 'issuer', reason: '境外 / 跨境卡适配' };
     }
     return { eligible: false };

@@ -152,5 +152,159 @@
     "created_at": "2027-01-02T21:15:00+08:00",
     "updated_at": "2027-01-02T21:15:00+08:00",
     "version": 1
+  },
+  {
+    "id": "VISA-2027-003",
+    "issuer_code": "VISA",
+    "issuer_name": "Visa（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "Visa 无限卡专属高端礼宾、全球奢华酒店连住与米其林餐飨礼遇",
+    "title_raw": "Visa Infinite 无限卡顶级专属礼遇计划",
+    "activity_types": [
+      "travel",
+      "dining",
+      "other_benefit"
+    ],
+    "card_products": [
+      "Visa无限卡"
+    ],
+    "card_brands": [
+      "Visa"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "is_new": true,
+    "summary": "持有国内各行发行的 Visa 无限卡（Infinite），专享 24 小时 Visa 无限礼宾秘书、全球奢华酒店免费房型升级与消费额度、米其林餐厅优先订座及高端餐饮 5 折起礼遇。",
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 1500.0,
+      "benefit_score": null
+    },
+    "threshold": null,
+    "participate_steps": [
+      "关注“Visa官方服务号”或登录 Visa 无限卡礼遇平台验证无限卡卡号前六位",
+      "通过专属礼宾或预订通道预约并使用 Visa 无限卡结算"
+    ],
+    "limit_note": "由 Visa 卡组织提供，仅限 Visa 无限卡（Infinite）顶级持卡人专享",
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "Visa中国官网礼遇页",
+        "url": "https://www.visa.com.cn/zh_cn/visa-offers-and-perks/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "Visa无限卡专属",
+      "奢华酒店"
+    ],
+    "raw_text": "Visa 无限卡顶级专属酒店礼遇、礼宾服务与高端餐饮优惠。",
+    "created_at": "2027-01-02T21:25:00+08:00",
+    "updated_at": "2027-01-02T21:25:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "VISA-2027-004",
+    "issuer_code": "VISA",
+    "issuer_name": "Visa（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "Visa 留学/全币种信用卡海外学费缴纳与跨境线上消费返现",
+    "title_raw": "Visa 留学生与跨境全币种卡专属返现",
+    "activity_types": [
+      "overseas",
+      "cashback",
+      "online"
+    ],
+    "card_products": [
+      "Visa留学信用卡",
+      "Visa全币种信用卡",
+      "Visa卓隽卡"
+    ],
+    "card_brands": [
+      "Visa"
+    ],
+    "target_audience": [
+      "跨境/留学持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "持有国内各行 Visa 留学卡、卓隽卡或全币种国际信用卡，通过 Flywire/易思汇等渠道缴纳海外学费、考试费及跨境线上消费，享免外币转换费叠加阶梯返现（至高返 150 美元）。",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 5.0,
+      "discount_rate": null,
+      "cap_amount": 1000.0,
+      "cap_period": "per_year",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 78
+    },
+    "threshold": null,
+    "participate_steps": [
+      "访问“Visa官方服务号”进入留学/跨境返现专区报名",
+      "绑定名下 Visa 留学或全币种卡并走 Visa 通道完成境外支付"
+    ],
+    "limit_note": "由 Visa 卡组织提供，适用于各行 Visa 留学/全币种/高端跨境卡，可与发卡行留学返现叠加",
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "Visa中国官网礼遇页",
+        "url": "https://www.visa.com.cn/zh_cn/visa-offers-and-perks/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "Visa留学卡",
+      "跨境返现"
+    ],
+    "raw_text": "Visa 留学与全币种信用卡海外学费缴纳及跨境线上消费返现活动。",
+    "created_at": "2027-01-02T21:25:00+08:00",
+    "updated_at": "2027-01-02T21:25:00+08:00",
+    "version": 1
   }
 ]

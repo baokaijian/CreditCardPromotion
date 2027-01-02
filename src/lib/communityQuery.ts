@@ -13,6 +13,7 @@ export interface CommunityFilterOptions {
   category: 'all' | CommunityCategory;
   onlyMyBanks: boolean;
   myBankCodes: Set<string>;
+  myCardBrands?: Set<string>;
   showEnded: boolean;
 }
 
@@ -52,12 +53,15 @@ export function filterCommunityActivities(
     }
     if (options.category !== 'all' && item.category !== options.category) return false;
     if (options.banks.length > 0 && !options.banks.includes(item.issuer_code)) return false;
-    if (
-      options.onlyMyBanks &&
-      options.myBankCodes.size > 0 &&
-      !options.myBankCodes.has(item.issuer_code)
-    ) {
-      return false;
+    if (options.onlyMyBanks && options.myBankCodes.size > 0) {
+      const bankHit = options.myBankCodes.has(item.issuer_code);
+      const isCrossBankTip =
+        item.source_platform === 'cardholder' ||
+        item.tags.some((t) => t.includes('云闪付') || t.includes('境外') || t.includes('卡组织'));
+      const brandHit =
+        isCrossBankTip &&
+        Boolean(options.myCardBrands && item.card_brands.some((b) => options.myCardBrands!.has(b)));
+      if (!bankHit && !brandHit) return false;
     }
     if (tokens.length > 0) {
       const bank = bankMap?.get(item.issuer_code);

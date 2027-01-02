@@ -17,7 +17,9 @@ export const CURATED_BANK_CARDS: BankCardCatalogItem[] = [
   // ======================== T1 国有六大行 ========================
   // 1. 中国工商银行 ICBC
   { id: 'ICBC-BLACK', bankCode: 'ICBC', name: '工银黑金卡 / 私人银行钻石卡', level: 'diamond', brands: ['银联', 'Visa', 'Mastercard'] },
+  { id: 'ICBC-MC-CHIP', bankCode: 'ICBC', name: '工银万事达双应用芯片白金卡 / 环球Plus', level: 'platinum', brands: ['Mastercard'] },
   { id: 'ICBC-PEONY-PLAT', bankCode: 'ICBC', name: '工银牡丹白金卡 / 超惠真金白金', level: 'platinum', brands: ['银联'] },
+  { id: 'ICBC-WUJIE', bankCode: 'ICBC', name: '工银银联无界数字信用卡', level: 'cobrand', brands: ['银联'], aliases: ['无界卡'] },
   { id: 'ICBC-GLOBAL-PLUS', bankCode: 'ICBC', name: '工银环球旅行Plus信用卡', level: 'overseas', brands: ['Visa', 'Mastercard'] },
   { id: 'ICBC-STUDY', bankCode: 'ICBC', name: '工银留学信用卡', level: 'overseas', brands: ['Visa', 'Mastercard'] },
   { id: 'ICBC-AIRLINE', bankCode: 'ICBC', name: '工银国航 / 东航 / 南航 / 香格里拉联名卡', level: 'travel', brands: ['银联', 'Visa'] },
@@ -40,8 +42,10 @@ export const CURATED_BANK_CARDS: BankCardCatalogItem[] = [
   { id: 'ABC-OFFICIAL', bankCode: 'ABC', name: '农行金穗公务卡', level: 'official', brands: ['银联'] },
 
   // 3. 中国银行 BOC
+  { id: 'BOC-WORLD-ELITE', bankCode: 'BOC', name: '中银长城万事达世界之极卡', level: 'diamond', brands: ['Mastercard'], aliases: ['世界之极'] },
   { id: 'BOC-INFINITE', bankCode: 'BOC', name: '长城私人银行 / Visa无限 / 银联钻石卡', level: 'diamond', brands: ['银联', 'Visa'] },
   { id: 'BOC-PLAT', bankCode: 'BOC', name: '长城白金卡 / 数字白金卡', level: 'platinum', brands: ['银联'] },
+  { id: 'BOC-JCB-PLAT', bankCode: 'BOC', name: '中银长城JCB招财猫白金卡', level: 'overseas', brands: ['JCB'] },
   { id: 'BOC-MULTI', bankCode: 'BOC', name: '长城卓隽留学 / 环球通全币种芯片卡', level: 'overseas', brands: ['Visa', 'Mastercard', '银联'] },
   { id: 'BOC-AIRLINE', bankCode: 'BOC', name: '中银国航 / 南航 / 东航商旅联名卡', level: 'travel', brands: ['银联', 'Visa'] },
   { id: 'BOC-CAR', bankCode: 'BOC', name: '中银爱驾汽车信用卡', level: 'car_owner', brands: ['银联'] },
@@ -52,7 +56,9 @@ export const CURATED_BANK_CARDS: BankCardCatalogItem[] = [
 
   // 4. 中国建设银行 CCB
   { id: 'CCB-DASHAN', bankCode: 'CCB', name: '龙卡尊享白金卡（大山白）/ 钻石卡', level: 'diamond', brands: ['银联'], aliases: ['大山白'] },
+  { id: 'CCB-WORLD-ELITE', bankCode: 'CCB', name: '龙卡万事达世界之极 / 全球智尊卡', level: 'diamond', brands: ['Mastercard'] },
   { id: 'CCB-FAMILY', bankCode: 'CCB', name: '龙卡家庭挚爱白金卡', level: 'platinum', brands: ['银联'], aliases: ['家庭挚爱'] },
+  { id: 'CCB-WUJIE', bankCode: 'CCB', name: '建行龙卡银联无界数字信用卡', level: 'cobrand', brands: ['银联'], aliases: ['无界卡'] },
   { id: 'CCB-MUSE', bankCode: 'CCB', name: '龙卡MUSE / 全球支付全币种信用卡', level: 'overseas', brands: ['Visa', 'Mastercard'] },
   { id: 'CCB-AIRLINE', bankCode: 'CCB', name: '龙卡东航 / 国航 / 南航商旅白金卡', level: 'travel', brands: ['银联'] },
   { id: 'CCB-CAR', bankCode: 'CCB', name: '龙卡汽车卡 / 车主生活卡', level: 'car_owner', brands: ['银联'] },
@@ -92,7 +98,8 @@ export const CURATED_BANK_CARDS: BankCardCatalogItem[] = [
   { id: 'CMB-CENTURION-PLAT', bankCode: 'CMB', name: '百夫长白金卡', level: 'platinum', brands: ['AMEX'], aliases: ['百夫长', '美国运通百夫长白金', '招行百夫长'] },
   { id: 'CMB-CLASSIC-PLAT', bankCode: 'CMB', name: '经典白金卡', level: 'platinum', brands: ['银联', 'Visa'], aliases: ['经典白'] },
   { id: 'CMB-FREE-LIFE-PLAT', bankCode: 'CMB', name: '自由人生白金卡（鸟白）', level: 'platinum', brands: ['银联'], aliases: ['自由人生白金卡', '鸟白'] },
-  { id: 'CMB-ALL-CURRENCY', bankCode: 'CMB', name: '全币种国际白金卡', level: 'overseas', brands: ['Visa', 'Mastercard'] },
+  { id: 'CMB-ALL-CURRENCY', bankCode: 'CMB', name: '全币种国际白金卡（Visa / 万事达）', level: 'overseas', brands: ['Visa', 'Mastercard'] },
+  { id: 'CMB-MC-WORLD', bankCode: 'CMB', name: '招行万事达世界卡 / 双应用芯片卡', level: 'platinum', brands: ['Mastercard'] },
   { id: 'CMB-AIRLINE', bankCode: 'CMB', name: '招行国航 / 东航 / 南航 / 厦航联名卡', level: 'travel', brands: ['银联'] },
   { id: 'CMB-CAR', bankCode: 'CMB', name: '招行CarCard汽车信用卡', level: 'car_owner', brands: ['银联'] },
   { id: 'CMB-COBRAND', bankCode: 'CMB', name: '招行银联宠物卡 / B站 / 微博联名卡', level: 'cobrand', brands: ['银联'] },

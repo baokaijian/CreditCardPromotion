@@ -5,6 +5,7 @@ import { useFilters } from '../hooks/useFilters';
 import { useMyCards } from '../hooks/useMyCards';
 import { launchBankApp } from '../lib/appLauncher';
 import { filterCommunityActivities } from '../lib/communityQuery';
+import { getEffectiveCardBrands } from '../lib/myCards';
 import {
   Bank,
   COMMUNITY_CATEGORY_LABELS,
@@ -91,6 +92,10 @@ export const CommunityView: React.FC<CommunityViewProps> = ({
 
   const myCards = useMyCards((s) => s.cards);
   const myBankCodes = useMemo(() => new Set(myCards.map((c) => c.bankCode)), [myCards]);
+  const myCardBrands = useMemo(
+    () => new Set(myCards.flatMap((c) => getEffectiveCardBrands(c))),
+    [myCards]
+  );
 
   const userNotes = useCommunityNotes((s) => s.notes);
   const addNote = useCommunityNotes((s) => s.addNote);
@@ -136,6 +141,7 @@ export const CommunityView: React.FC<CommunityViewProps> = ({
           category: categoryFilter,
           onlyMyBanks,
           myBankCodes,
+          myCardBrands,
           showEnded,
         },
         bankMap
@@ -148,6 +154,7 @@ export const CommunityView: React.FC<CommunityViewProps> = ({
       categoryFilter,
       onlyMyBanks,
       myBankCodes,
+      myCardBrands,
       showEnded,
       bankMap,
     ]
@@ -505,7 +512,7 @@ export const CommunityView: React.FC<CommunityViewProps> = ({
                   : 'bg-panel dark:bg-white/[0.06] border-transparent text-muted hover:text-ink'
               )}
             >
-              仅我持有的银行
+              仅看适合我持卡
             </button>
           )}
 

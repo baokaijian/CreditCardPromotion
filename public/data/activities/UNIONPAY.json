@@ -226,5 +226,234 @@
     "created_at": "2027-01-02T21:15:00+08:00",
     "updated_at": "2027-01-02T21:15:00+08:00",
     "version": 1
+  },
+  {
+    "id": "UNIONPAY-2027-004",
+    "issuer_code": "UNIONPAY",
+    "issuer_name": "中国银联（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "银联钻石卡专属高端机场接送机、星级酒店礼遇与健康医疗服务",
+    "title_raw": "中国银联钻石卡尊享出行与健康礼遇",
+    "activity_types": [
+      "travel",
+      "lounge",
+      "health"
+    ],
+    "card_products": [
+      "银联钻石卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "is_new": true,
+    "summary": "持有国内各行发行的 62 开头银联钻石信用卡，在云闪付“权益U赏”专享境内/境外机场专车接送、高端酒店礼遇、机场/高铁贵宾室及重疾绿通等钻石级专属权益。",
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 1200.0,
+      "benefit_score": null
+    },
+    "threshold": null,
+    "participate_steps": [
+      "打开云闪付 App 搜索“权益U赏”进入钻石卡专区",
+      "绑定本人 62 开头银联钻石卡并预约使用"
+    ],
+    "limit_note": "由中国银联卡组织提供，仅限银联钻石级信用卡持卡人专享，年度使用次数以云闪付页面为准",
+    "channel": [
+      "app",
+      "unionpay"
+    ],
+    "sources": [
+      {
+        "name": "中国银联权益平台",
+        "url": "https://benefit.95516.com/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "银联钻石专属",
+      "接送机"
+    ],
+    "raw_text": "中国银联钻石卡专属机场接送机、星级酒店及医疗健康礼遇。",
+    "created_at": "2027-01-02T21:25:00+08:00",
+    "updated_at": "2027-01-02T21:25:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "UNIONPAY-2027-005",
+    "issuer_code": "UNIONPAY",
+    "issuer_name": "中国银联（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "中国银联白金/钻石卡星级酒店自助餐与下午茶「两人同行一人免单」",
+    "title_raw": "中国银联高端卡星级酒店餐饮礼遇",
+    "activity_types": [
+      "dining",
+      "threshold_reduction"
+    ],
+    "card_products": [
+      "银联钻石卡",
+      "银联白金卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "国内各行 62 开头银联白金卡及钻石卡持卡人，通过云闪付“权益U赏”提前预约全国数十城五星级酒店自助餐或下午茶，享两人同行一人免单（相当于 5 折）优惠。",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.5,
+      "cap_amount": 350.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 86
+    },
+    "threshold": null,
+    "participate_steps": [
+      "打开云闪付 App 进入“权益U赏 -> 酒店餐饮”",
+      "验证名下银联白金/钻石卡提前预约餐厅并到店刷卡结算"
+    ],
+    "limit_note": "由中国银联卡组织提供，仅限银联白金及以上等级卡片参与，热门周末名额需提前预约",
+    "channel": [
+      "app",
+      "unionpay"
+    ],
+    "sources": [
+      {
+        "name": "中国银联权益平台",
+        "url": "https://benefit.95516.com/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "银联白金",
+      "自助餐买一赠一"
+    ],
+    "raw_text": "中国银联白金/钻石卡全国星级酒店自助餐及下午茶两人同行一人免单礼遇。",
+    "created_at": "2027-01-02T21:25:00+08:00",
+    "updated_at": "2027-01-02T21:25:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "UNIONPAY-2027-006",
+    "issuer_code": "UNIONPAY",
+    "issuer_name": "中国银联（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "银联车主卡「车主生活」加油/充电/洗车满减与停车立减活动",
+    "title_raw": "中国银联车主卡专属车生活优惠",
+    "activity_types": [
+      "fuel",
+      "transport",
+      "threshold_reduction"
+    ],
+    "card_products": [
+      "银联车主卡",
+      "银联汽车信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "车主客群"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "持有国内各行发行的 62 开头银联车主/汽车主题信用卡，在云闪付“车主生活”专区享加油/新能源充电满额立减、1 元洗车、代驾及高速/机场停车立减优惠。",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.85,
+      "cap_amount": 120.0,
+      "cap_period": "per_month",
+      "threshold_amount": 200.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 85
+    },
+    "threshold": null,
+    "participate_steps": [
+      "打开云闪付 App 搜索“车主生活”",
+      "验证本人银联车主信用卡领取加油/充电/洗车立减券"
+    ],
+    "limit_note": "由中国银联卡组织提供，仅限银联车主/汽车主题信用卡参与，每月每类权益有名额限制",
+    "channel": [
+      "app",
+      "unionpay"
+    ],
+    "sources": [
+      {
+        "name": "中国银联权益平台",
+        "url": "https://benefit.95516.com/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "银联车主卡",
+      "加油洗车"
+    ],
+    "raw_text": "中国银联车主生活专区加油、充电、洗车与停车立减活动。",
+    "created_at": "2027-01-02T21:25:00+08:00",
+    "updated_at": "2027-01-02T21:25:00+08:00",
+    "version": 1
   }
 ]

@@ -150,5 +150,158 @@
     "created_at": "2027-01-02T21:15:00+08:00",
     "updated_at": "2027-01-02T21:15:00+08:00",
     "version": 1
+  },
+  {
+    "id": "MASTERCARD-2027-003",
+    "issuer_code": "MASTERCARD",
+    "issuer_name": "万事达卡（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "万事达世界之极卡顶级酒店/航司会籍匹配与无限次机场礼遇",
+    "title_raw": "Mastercard World Elite 世界之极卡顶级礼遇",
+    "activity_types": [
+      "travel",
+      "lounge",
+      "other_benefit"
+    ],
+    "card_products": [
+      "万事达世界之极卡"
+    ],
+    "card_brands": [
+      "Mastercard"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "is_new": true,
+    "summary": "持有国内各行发行的万事达世界之极卡（World Elite），专享 GHA/温德姆/携程等高端酒店及商旅会籍匹配、全球精选奢华酒店住3付2、无限次合作机场贵宾室及高端餐饮礼遇。",
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 1500.0,
+      "benefit_score": null
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录“万事达卡”官方微信公众号/礼遇平台验证世界之极卡号",
+      "在线一键申请酒店/商旅会籍匹配或预订高端礼遇"
+    ],
+    "limit_note": "由万事达卡组织提供，仅限万事达世界之极（World Elite）顶级卡持卡人专享",
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "万事达卡环球赏官网",
+        "url": "https://specials.priceless.com/zh-cn/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "世界之极专属",
+      "会籍匹配"
+    ],
+    "raw_text": "万事达世界之极卡高端酒店/航司会籍匹配与机场贵宾厅礼遇。",
+    "created_at": "2027-01-02T21:25:00+08:00",
+    "updated_at": "2027-01-02T21:25:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "MASTERCARD-2027-004",
+    "issuer_code": "MASTERCARD",
+    "issuer_name": "万事达卡（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "中国万事网联新万事达卡境内微信/支付宝绑卡消费立减与境外笔笔返现",
+    "title_raw": "万事达双应用芯片卡境内+境外双场景立减返现",
+    "activity_types": [
+      "online",
+      "cashback",
+      "overseas"
+    ],
+    "card_products": [
+      "万事达个人信用卡",
+      "万事达双应用芯片卡"
+    ],
+    "card_brands": [
+      "Mastercard"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "持有国内各行发行的万事达双应用芯片卡（万事网联人民币/外币卡）及万事达个人信用卡，境内绑定微信/支付宝/美团消费享首绑及笔笔立减，境外消费叠加万事达返现池。",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 3.0,
+      "discount_rate": null,
+      "cap_amount": 200.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 59
+    },
+    "threshold": null,
+    "participate_steps": [
+      "将名下万事达信用卡（含新万事达双应用芯片卡）绑定至微信支付/支付宝",
+      "关注“万事达卡”官方服务号报名境内立减与境外返现活动"
+    ],
+    "limit_note": "由万事达卡/万事网联提供，适用各行万事达个人信用卡（境内人民币通道需支持万事网联芯片卡）",
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "万事达卡环球赏官网",
+        "url": "https://specials.priceless.com/zh-cn/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "万事网联",
+      "境内外通用"
+    ],
+    "raw_text": "万事达双应用芯片卡及万事达个人卡境内快捷支付立减与境外返现活动。",
+    "created_at": "2027-01-02T21:25:00+08:00",
+    "updated_at": "2027-01-02T21:25:00+08:00",
+    "version": 1
   }
 ]

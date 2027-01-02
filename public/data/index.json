@@ -240,6 +240,251 @@
     "version": 1
   },
   {
+    "id": "AMEX-2027-001",
+    "issuer_code": "AMEX",
+    "issuer_name": "美国运通（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "美国运通百夫长 FHR 豪华酒店礼遇（免费双早/房型升级/100美元消费额度/住3付2）",
+    "summary": "持有国内各行发行的美国运通百夫长黑金卡/白金卡（含招行、民生、平安、浦发、宁波等），通过 FHR 预订全球及国内 1900+ 奢华酒店可享免费双早、视房态升房与延迟退房、50-100 美元酒店消费额度及部分住3付2。",
+    "activity_types": [
+      "travel",
+      "other_benefit"
+    ],
+    "card_products": [
+      "百夫长黑金卡",
+      "百夫长白金卡"
+    ],
+    "card_brands": [
+      "AMEX"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 1500.0,
+      "benefit_score": null
+    },
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.americanexpress.com.cn/",
+    "tags": [
+      "卡组织权益",
+      "百夫长专属",
+      "FHR酒店"
+    ],
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "AMEX-2027-002",
+    "issuer_code": "AMEX",
+    "issuer_name": "美国运通（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "美国运通中国精选星级酒店餐饮 7 折及自助餐买一赠一礼遇",
+    "summary": "国内各行美国运通百夫长卡、巅峰及白金级信用卡持卡人，在内地及港澳指定星级酒店餐厅与精选食府享单点高达 7 折、高端酒店自助餐/下午茶买一赠一或 5 折起。",
+    "activity_types": [
+      "dining",
+      "threshold_reduction"
+    ],
+    "card_products": [
+      "美国运通百夫长卡",
+      "美国运通巅峰/白金信用卡",
+      "美国运通高端人民币卡"
+    ],
+    "card_brands": [
+      "AMEX"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.7,
+      "cap_amount": 300.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 85
+    },
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.americanexpress.com.cn/",
+    "tags": [
+      "卡组织权益",
+      "运通餐饮",
+      "星级酒店自助"
+    ],
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "AMEX-2027-003",
+    "issuer_code": "AMEX",
+    "issuer_name": "美国运通（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "美国运通 Amex Offers 精选商户返现与轻触支付交通立减",
+    "summary": "所有持有国内银行发行美国运通卡的持卡人，在“美国运通卡礼遇”小程序报名 Amex Offers 即可参与指定百货、线上商户消费返现，及北上广等地铁拍卡/轻触支付即时立减。",
+    "activity_types": [
+      "cashback",
+      "merchant",
+      "transport"
+    ],
+    "card_products": [
+      "美国运通个人信用卡"
+    ],
+    "card_brands": [
+      "AMEX"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 5.0,
+      "discount_rate": null,
+      "cap_amount": 200.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 68
+    },
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.americanexpress.com.cn/",
+    "tags": [
+      "卡组织权益",
+      "Amex Offers",
+      "全行运通卡"
+    ],
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "AMEX-2027-004",
+    "issuer_code": "AMEX",
+    "issuer_name": "美国运通（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "美国运通百夫长机场贵宾厅及高端商场会籍匹配礼遇",
+    "summary": "百夫长黑金及白金持卡人专享境内外美国运通百夫长贵宾厅（含上海虹桥等合作贵宾厅）、星级酒店健身/瑜伽礼遇以及指定高端商场（如万象城等）高等级会籍匹配权益。",
+    "activity_types": [
+      "lounge",
+      "other_benefit"
+    ],
+    "card_products": [
+      "百夫长黑金卡",
+      "百夫长白金卡"
+    ],
+    "card_brands": [
+      "AMEX"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 1200.0,
+      "benefit_score": null
+    },
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.americanexpress.com.cn/",
+    "tags": [
+      "卡组织权益",
+      "百夫长贵宾厅",
+      "会籍匹配"
+    ],
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
     "id": "BANKCOMM-2026-001",
     "issuer_code": "BANKCOMM",
     "issuer_name": "交通银行",
@@ -3890,6 +4135,127 @@
     "version": 1
   },
   {
+    "id": "JCB-2027-001",
+    "issuer_code": "JCB",
+    "issuer_name": "JCB（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "JCB 白金/御尊卡日本及亚洲主要机场免费贵宾厅礼遇",
+    "summary": "持有国内各行（中行/招行/建行/中信/光大/浦发等）发行的 JCB 白金卡或御尊卡，本人可免费使用日本国内主要机场及夏威夷、亚洲指定机场贵宾休息室。",
+    "activity_types": [
+      "lounge",
+      "travel",
+      "overseas"
+    ],
+    "card_products": [
+      "JCB御尊卡",
+      "JCB白金卡"
+    ],
+    "card_brands": [
+      "JCB"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 500.0,
+      "benefit_score": null
+    },
+    "channel": [
+      "official_site"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.jcbcard.cn/zh/campaign/",
+    "tags": [
+      "卡组织权益",
+      "JCB贵宾厅",
+      "日本出行"
+    ],
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "JCB-2027-002",
+    "issuer_code": "JCB",
+    "issuer_name": "JCB（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "JCB 日本药妆百货特选优惠与境外商户立减活动",
+    "summary": "所有国内银行 JCB 信用卡持卡人在日本松本清等药妆店、三越/伊势丹/大丸百货及精选餐饮商户走 JCB 通道消费，可享最高 10% 折扣或满额返现。",
+    "activity_types": [
+      "overseas",
+      "merchant",
+      "threshold_reduction"
+    ],
+    "card_products": [
+      "JCB个人信用卡"
+    ],
+    "card_brands": [
+      "JCB"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.9,
+      "cap_amount": 200.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 90
+    },
+    "channel": [
+      "official_site"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.jcbcard.cn/zh/campaign/",
+    "tags": [
+      "卡组织权益",
+      "JCB",
+      "日本购物"
+    ],
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
     "id": "JHBANK-2026-001",
     "issuer_code": "JHBANK",
     "issuer_name": "金华银行",
@@ -4138,6 +4504,128 @@
     ],
     "created_at": "2026-11-22T10:00:00+08:00",
     "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "MASTERCARD-2027-001",
+    "issuer_code": "MASTERCARD",
+    "issuer_name": "万事达卡（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "万事达卡「环球赏」全球精选线上线下商户消费自动返现",
+    "summary": "国内各行万事达个人信用卡持卡人在“万事达卡环球赏”注册绑定卡片并激活心仪商户，在境外百货、免税店、航司酒店及海淘网站消费达标自动返现至信用卡账单。",
+    "activity_types": [
+      "overseas",
+      "cashback",
+      "merchant"
+    ],
+    "card_products": [
+      "万事达个人信用卡"
+    ],
+    "card_brands": [
+      "Mastercard"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 6.0,
+      "discount_rate": null,
+      "cap_amount": 350.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 78
+    },
+    "channel": [
+      "official_site"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://specials.priceless.com/zh-cn/",
+    "tags": [
+      "卡组织权益",
+      "环球赏",
+      "叠加返现"
+    ],
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "MASTERCARD-2027-002",
+    "issuer_code": "MASTERCARD",
+    "issuer_name": "万事达卡（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "万事达世界/世界之极卡境外消费挑战与豪华酒店「住3付2」礼遇",
+    "summary": "万事达白金、世界及世界之极卡持卡人专享悦榕庄/朗廷/康得思等豪华酒店住3付2、酒店及航司高阶会籍匹配，及境外大额消费达标返现/房晚挑战。",
+    "activity_types": [
+      "travel",
+      "overseas",
+      "other_benefit"
+    ],
+    "card_products": [
+      "万事达世界之极卡",
+      "万事达世界卡",
+      "万事达白金卡"
+    ],
+    "card_brands": [
+      "Mastercard"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.67,
+      "cap_amount": 800.0,
+      "cap_period": "per_year",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 99
+    },
+    "channel": [
+      "official_site"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://specials.priceless.com/zh-cn/",
+    "tags": [
+      "卡组织权益",
+      "世界之极",
+      "酒店住3付2"
+    ],
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
     "version": 1
   },
   {
@@ -5203,6 +5691,313 @@
     ],
     "created_at": "2026-11-28T10:00:00+08:00",
     "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "UNIONPAY-2027-001",
+    "issuer_code": "UNIONPAY",
+    "issuer_name": "中国银联（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "云闪付「有礼乐开花」62银联信用卡消费攒积点抽红包",
+    "summary": "国内各行 62 开头银联信用卡持卡人在云闪付 App 报名参与“有礼乐开花”，日常消费与签到攒积点即可抽取云闪付通用红包与满减券，可与发卡行自身活动叠加享受。",
+    "activity_types": [
+      "cashback",
+      "lottery"
+    ],
+    "card_products": [
+      "62开头银联个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 1.0,
+      "discount_rate": null,
+      "cap_amount": 100.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 47
+    },
+    "channel": [
+      "app",
+      "unionpay"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://benefit.95516.com/",
+    "tags": [
+      "卡组织权益",
+      "云闪付",
+      "叠加玩法"
+    ],
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "UNIONPAY-2027-002",
+    "issuer_code": "UNIONPAY",
+    "issuer_name": "中国银联（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "银联白金/钻石卡「权益U赏」境外消费领机场贵宾厅及 1 元机场停车",
+    "summary": "国内各行银联白金卡与钻石卡持卡人在云闪付“权益U赏”专区可享指定机场 1 元停车（2小时/48小时）、境外消费达标领龙腾全球机场贵宾厅及高铁休息室礼遇。",
+    "activity_types": [
+      "lounge",
+      "travel",
+      "transport"
+    ],
+    "card_products": [
+      "银联钻石卡",
+      "银联白金卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 600.0,
+      "benefit_score": null
+    },
+    "channel": [
+      "app",
+      "unionpay"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://benefit.95516.com/",
+    "tags": [
+      "卡组织权益",
+      "银联高端卡",
+      "1元停车"
+    ],
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "UNIONPAY-2027-003",
+    "issuer_code": "UNIONPAY",
+    "issuer_name": "中国银联（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "银联无界数字信用卡「数字生活礼遇」季度达标领券包与会员",
+    "summary": "持有各行发行的银联无界数字信用卡，在云闪付报名后按季完成指定笔数消费，即可领取还款红包、商超立减券及主流视频/生活会员权益。",
+    "activity_types": [
+      "merchant",
+      "online"
+    ],
+    "card_products": [
+      "银联无界卡",
+      "银联数字信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 60.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 60.0,
+      "benefit_score": 50
+    },
+    "channel": [
+      "app",
+      "unionpay"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://benefit.95516.com/",
+    "tags": [
+      "卡组织权益",
+      "无界卡",
+      "云闪付"
+    ],
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "VISA-2027-001",
+    "issuer_code": "VISA",
+    "issuer_name": "Visa（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "Visa 御玺/无限卡境外豪华酒店连住优惠及全球机场礼遇",
+    "summary": "持有国内各行 Visa 白金、御玺或无限卡，通过 Visa 官方礼遇渠道预订海外及亚太合作高端酒店享连住特惠（住3付2/住4付3）、免费早餐及机场快速通关/接送机优惠。",
+    "activity_types": [
+      "travel",
+      "lounge",
+      "overseas"
+    ],
+    "card_products": [
+      "Visa无限卡",
+      "Visa御玺卡",
+      "Visa白金卡"
+    ],
+    "card_brands": [
+      "Visa"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.75,
+      "cap_amount": 500.0,
+      "cap_period": "per_year",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 87
+    },
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.visa.com.cn/zh_cn/visa-offers-and-perks/",
+    "tags": [
+      "卡组织权益",
+      "Visa高端卡",
+      "酒店住3付2"
+    ],
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "VISA-2027-002",
+    "issuer_code": "VISA",
+    "issuer_name": "Visa（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "Visa 信用卡境外精选商户立减与海淘消费返现礼遇",
+    "summary": "所有持有国内银行发行 Visa 信用卡的持卡人，在日韩欧美及线上精选海淘、免税店与 OTA 商户走 Visa 清算通道消费，享最高 10% 立减或返现，免外币转换费卡片更划算。",
+    "activity_types": [
+      "overseas",
+      "cashback",
+      "merchant"
+    ],
+    "card_products": [
+      "Visa个人信用卡"
+    ],
+    "card_brands": [
+      "Visa"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 8.0,
+      "discount_rate": null,
+      "cap_amount": 300.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 83
+    },
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.visa.com.cn/zh_cn/visa-offers-and-perks/",
+    "tags": [
+      "卡组织权益",
+      "Visa",
+      "境外海淘"
+    ],
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
     "version": 1
   },
   {

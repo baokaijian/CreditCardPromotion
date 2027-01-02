@@ -1,0 +1,153 @@
+[
+  {
+    "id": "JCB-2027-001",
+    "issuer_code": "JCB",
+    "issuer_name": "JCB（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "JCB 白金/御尊卡日本及亚洲主要机场免费贵宾厅礼遇",
+    "title_raw": "JCB 高端卡机场贵宾厅专属权益",
+    "activity_types": [
+      "lounge",
+      "travel",
+      "overseas"
+    ],
+    "card_products": [
+      "JCB御尊卡",
+      "JCB白金卡"
+    ],
+    "card_brands": [
+      "JCB"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "is_new": true,
+    "summary": "持有国内各行（中行/招行/建行/中信/光大/浦发等）发行的 JCB 白金卡或御尊卡，本人可免费使用日本国内主要机场及夏威夷、亚洲指定机场贵宾休息室。",
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 500.0,
+      "benefit_score": null
+    },
+    "threshold": null,
+    "participate_steps": [
+      "前往日本或亚洲指定合作机场 JCB 贵宾厅",
+      "出示本人实体 JCB 白金/御尊卡及当日登机牌即可免费进入"
+    ],
+    "limit_note": "由 JCB 卡组织提供，适用于全部中国大陆发卡行 JCB 白金及以上卡片，年度免费次数以 JCB 官网为准",
+    "channel": [
+      "official_site"
+    ],
+    "sources": [
+      {
+        "name": "JCB中国官网",
+        "url": "https://www.jcbcard.cn/zh/campaign/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "JCB贵宾厅",
+      "日本出行"
+    ],
+    "raw_text": "JCB 中国官方白金/御尊卡日本及亚洲主要机场免费贵宾厅礼遇。",
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "JCB-2027-002",
+    "issuer_code": "JCB",
+    "issuer_name": "JCB（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "JCB 日本药妆百货特选优惠与境外商户立减活动",
+    "title_raw": "JCB Special Offers 日本及境外消费优惠",
+    "activity_types": [
+      "overseas",
+      "merchant",
+      "threshold_reduction"
+    ],
+    "card_products": [
+      "JCB个人信用卡"
+    ],
+    "card_brands": [
+      "JCB"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "所有国内银行 JCB 信用卡持卡人在日本松本清等药妆店、三越/伊势丹/大丸百货及精选餐饮商户走 JCB 通道消费，可享最高 10% 折扣或满额返现。",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.9,
+      "cap_amount": 200.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 90
+    },
+    "threshold": null,
+    "participate_steps": [
+      "出行前访问 JCB 中国官网“特选优惠”查看参与商户与优惠券",
+      "结账时出示 JCB 优惠码并使用 JCB 信用卡支付"
+    ],
+    "limit_note": "由 JCB 卡组织提供，适用各行 JCB 个人信用卡，部分优惠需走 JCB 清算通道结算",
+    "channel": [
+      "official_site"
+    ],
+    "sources": [
+      {
+        "name": "JCB中国官网",
+        "url": "https://www.jcbcard.cn/zh/campaign/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "JCB",
+      "日本购物"
+    ],
+    "raw_text": "JCB 中国官方日本药妆、百货特选折扣及返现活动。",
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  }
+]

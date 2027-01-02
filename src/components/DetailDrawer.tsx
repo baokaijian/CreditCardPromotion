@@ -471,8 +471,8 @@ export const DetailDrawer: React.FC<DetailDrawerProps> = ({ banks }) => {
                 </div>
 
                 {myCardMatch?.matched ? (
-                  <div className="rounded-[10px] bg-ok/12 text-[#167934] dark:text-[#5EE07F] px-3 py-2 text-xs flex items-center gap-2">
-                    <CheckIcon className="w-3.5 h-3.5 shrink-0" />
+                  <div className="rounded-[10px] bg-ok/12 text-[#167934] dark:text-[#5EE07F] px-3 py-2 text-xs flex items-start gap-2">
+                    <CheckIcon className="w-3.5 h-3.5 shrink-0 mt-0.5" />
                     <span>
                       已匹配您的持卡：
                       <strong>
@@ -480,6 +480,7 @@ export const DetailDrawer: React.FC<DetailDrawerProps> = ({ banks }) => {
                           .map((c) => c.cardName || USER_CARD_LEVEL_LABELS[c.cardLevel])
                           .join(' / ')}
                       </strong>
+                      {myCardMatch.reasons[0] ? `（${myCardMatch.reasons[0]}）` : ''}
                     </span>
                   </div>
                 ) : myCards.length === 0 ? (

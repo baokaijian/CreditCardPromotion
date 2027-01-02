@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-export type IssuerTier = 'T1' | 'T2' | 'T3' | 'T4';
+export type IssuerTier = 'T1' | 'T2' | 'T3' | 'T4' | 'NETWORK';
 export type AreaScope = 'national' | 'province' | 'city' | 'branch' | 'online';
 export type ActivityStatus = 'upcoming' | 'active' | 'ending_soon' | 'ended';
 export type RegionView = 'national' | 'national_only' | 'zj_excl_nb' | 'zj_all';
@@ -517,7 +517,7 @@ export const ActivityIndexItemSchema = z.object({
   id: z.string(),
   issuer_code: z.string(),
   issuer_name: z.string(),
-  issuer_tier: z.enum(['T1', 'T2', 'T3', 'T4']),
+  issuer_tier: z.enum(['T1', 'T2', 'T3', 'T4', 'NETWORK']),
   title: z.string(),
   summary: z.string(),
   activity_types: z.array(ActivityTypeEnum).min(1),
@@ -547,7 +547,7 @@ export const ActivitySchema = z.object({
   id: z.string(),
   issuer_code: z.string(),
   issuer_name: z.string(),
-  issuer_tier: z.enum(['T1', 'T2', 'T3', 'T4']),
+  issuer_tier: z.enum(['T1', 'T2', 'T3', 'T4', 'NETWORK']),
   title: z.string(),
   title_raw: z.string().nullable().optional(),
   activity_types: z.array(ActivityTypeEnum).min(1),
@@ -581,7 +581,7 @@ export const BankSchema = z.object({
   code: z.string(),
   name: z.string(),
   short_name: z.string(),
-  tier: z.enum(['T1', 'T2', 'T3', 'T4']),
+  tier: z.enum(['T1', 'T2', 'T3', 'T4', 'NETWORK']),
   group: z.string(),
   region: z.string(),
   color: z.string(),
@@ -610,7 +610,7 @@ export const CommunityActivitySchema = z.object({
   id: z.string(),
   issuer_code: z.string(),
   issuer_name: z.string(),
-  issuer_tier: z.enum(['T1', 'T2', 'T3', 'T4']),
+  issuer_tier: z.enum(['T1', 'T2', 'T3', 'T4', 'NETWORK']),
   title: z.string(),
   source_platform: z.enum(['flyert', 'smzdm', '51credit', 'cardholder']),
   source_board: z.string(),

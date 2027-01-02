@@ -181,9 +181,15 @@ export const QuickBrowseList: React.FC<QuickBrowseListProps> = ({
                 <div className="flex items-center justify-between gap-2 flex-wrap">
                   <div className="flex items-center gap-2 flex-wrap min-w-0">
                     <BankBadge name={bank?.short_name ?? act.issuer_name} bank={bank} />
-                    <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-accent/10 text-accent">
-                      官方
-                    </span>
+                    {act.issuer_tier === 'NETWORK' ? (
+                      <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#6E40C9]/12 text-[#6E40C9] dark:text-[#C59BFF]">
+                        卡组织
+                      </span>
+                    ) : (
+                      <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-accent/10 text-accent">
+                        官方
+                      </span>
+                    )}
                     <StatusBadge status={act.status} compact />
                     {act.is_new && act.status !== 'ended' && <NewBadge label="新上线" />}
                   </div>

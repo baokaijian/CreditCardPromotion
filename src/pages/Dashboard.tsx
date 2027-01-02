@@ -47,7 +47,7 @@ interface DashboardProps {
 
 const HOT_KEYWORDS = ['境外返现', '新户礼', '多倍积分', '满减', '百夫长', '加油'];
 
-const POPULAR_BANK_CODES = ['CMB', 'ICBC', 'CCB', 'ABC', 'BOC', 'BANKCOMM', 'CITICB', 'CIB', 'CGB', 'PAB', 'CZBANK'];
+const POPULAR_BANK_CODES = ['CMB', 'AMEX', 'UNIONPAY', 'VISA', 'MASTERCARD', 'ICBC', 'CCB', 'ABC', 'BOC', 'CITICB', 'CIB'];
 
 const QUICK_TYPE_PILLS: Array<{ key: string; label: string; types: ActivityType[] }> = [
   { key: 'all', label: '全部类型', types: [] },
@@ -576,7 +576,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
               onClick={() => setAllBanksOpen((v) => !v)}
               className="h-7 px-2.5 rounded-[8px] bg-panel dark:bg-white/[0.07] text-xs font-medium text-muted hover:text-ink dark:hover:text-white inline-flex items-center gap-1 transition"
             >
-              <span>全部38家</span>
+              <span>全部银行/卡组织</span>
               <ChevronDownIcon className="w-3 h-3" />
             </button>
 

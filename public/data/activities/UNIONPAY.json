@@ -1,0 +1,230 @@
+[
+  {
+    "id": "UNIONPAY-2027-001",
+    "issuer_code": "UNIONPAY",
+    "issuer_name": "中国银联（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "云闪付「有礼乐开花」62银联信用卡消费攒积点抽红包",
+    "title_raw": "中国银联云闪付有礼乐开花消费激励活动",
+    "activity_types": [
+      "cashback",
+      "lottery"
+    ],
+    "card_products": [
+      "62开头银联个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "国内各行 62 开头银联信用卡持卡人在云闪付 App 报名参与“有礼乐开花”，日常消费与签到攒积点即可抽取云闪付通用红包与满减券，可与发卡行自身活动叠加享受。",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 1.0,
+      "discount_rate": null,
+      "cap_amount": 100.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 47
+    },
+    "threshold": null,
+    "participate_steps": [
+      "打开云闪付 App 首页搜索“有礼乐开花”点击报名",
+      "使用已绑定的 62 开头银联信用卡完成日常消费后领奖"
+    ],
+    "limit_note": "由中国银联卡组织提供，适用所有 62 开头银联信用卡，可与发卡行刷卡活动叠加（一鱼两吃）",
+    "channel": [
+      "app",
+      "unionpay"
+    ],
+    "sources": [
+      {
+        "name": "中国银联权益平台",
+        "url": "https://benefit.95516.com/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "云闪付",
+      "叠加玩法"
+    ],
+    "raw_text": "中国银联云闪付“有礼乐开花”消费攒积点抽红包活动。",
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "UNIONPAY-2027-002",
+    "issuer_code": "UNIONPAY",
+    "issuer_name": "中国银联（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "银联白金/钻石卡「权益U赏」境外消费领机场贵宾厅及 1 元机场停车",
+    "title_raw": "中国银联高端卡权益U赏出行礼遇",
+    "activity_types": [
+      "lounge",
+      "travel",
+      "transport"
+    ],
+    "card_products": [
+      "银联钻石卡",
+      "银联白金卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "国内各行银联白金卡与钻石卡持卡人在云闪付“权益U赏”专区可享指定机场 1 元停车（2小时/48小时）、境外消费达标领龙腾全球机场贵宾厅及高铁休息室礼遇。",
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 600.0,
+      "benefit_score": null
+    },
+    "threshold": null,
+    "participate_steps": [
+      "打开云闪付 App 搜索“权益U赏”或“车主生活”",
+      "验证名下 62 开头银联白金/钻石卡并按需预约领取"
+    ],
+    "limit_note": "由中国银联卡组织提供，仅限银联白金及以上等级卡片参与，各机场停车与贵宾厅每日名额先到先得",
+    "channel": [
+      "app",
+      "unionpay"
+    ],
+    "sources": [
+      {
+        "name": "中国银联权益平台",
+        "url": "https://benefit.95516.com/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "银联高端卡",
+      "1元停车"
+    ],
+    "raw_text": "中国银联白金/钻石卡“权益U赏”机场贵宾厅及1元停车礼遇。",
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "UNIONPAY-2027-003",
+    "issuer_code": "UNIONPAY",
+    "issuer_name": "中国银联（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "银联无界数字信用卡「数字生活礼遇」季度达标领券包与会员",
+    "title_raw": "中国银联无界卡数字生活礼遇",
+    "activity_types": [
+      "merchant",
+      "online"
+    ],
+    "card_products": [
+      "银联无界卡",
+      "银联数字信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "持有各行发行的银联无界数字信用卡，在云闪付报名后按季完成指定笔数消费，即可领取还款红包、商超立减券及主流视频/生活会员权益。",
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 60.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 60.0,
+      "benefit_score": 50
+    },
+    "threshold": null,
+    "participate_steps": [
+      "打开云闪付 App 搜索“无界卡”或“数字生活礼遇”",
+      "绑定本人银联无界卡报名并按季度达标领券"
+    ],
+    "limit_note": "由中国银联卡组织提供，仅限无界/数字银联信用卡参与，权益券包需在有效期内使用",
+    "channel": [
+      "app",
+      "unionpay"
+    ],
+    "sources": [
+      {
+        "name": "中国银联权益平台",
+        "url": "https://benefit.95516.com/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "无界卡",
+      "云闪付"
+    ],
+    "raw_text": "中国银联无界数字信用卡季度数字生活礼遇。",
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  }
+]

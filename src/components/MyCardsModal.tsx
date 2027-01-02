@@ -34,7 +34,10 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
   const removeCard = useMyCards((s) => s.removeCard);
   const setViewMode = useFilters((s) => s.setViewMode);
 
-  const activeBanks = useMemo(() => banks.filter((b) => b.active), [banks]);
+  const activeBanks = useMemo(
+    () => banks.filter((b) => b.active && b.tier !== 'NETWORK'),
+    [banks]
+  );
   const bankMap = useMemo(() => new Map(banks.map((b) => [b.code, b])), [banks]);
 
   const [bankFilter, setBankFilter] = useState<string>('');

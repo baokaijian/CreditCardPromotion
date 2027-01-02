@@ -1,0 +1,154 @@
+[
+  {
+    "id": "MASTERCARD-2027-001",
+    "issuer_code": "MASTERCARD",
+    "issuer_name": "万事达卡（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "万事达卡「环球赏」全球精选线上线下商户消费自动返现",
+    "title_raw": "万事达卡环球赏 Priceless Specials 返现计划",
+    "activity_types": [
+      "overseas",
+      "cashback",
+      "merchant"
+    ],
+    "card_products": [
+      "万事达个人信用卡"
+    ],
+    "card_brands": [
+      "Mastercard"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "国内各行万事达个人信用卡持卡人在“万事达卡环球赏”注册绑定卡片并激活心仪商户，在境外百货、免税店、航司酒店及海淘网站消费达标自动返现至信用卡账单。",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 6.0,
+      "discount_rate": null,
+      "cap_amount": 350.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 78
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录万事达卡环球赏官网（specials.priceless.com）绑定万事达卡",
+      "勾选激活目标商户优惠并走 Mastercard 线路支付"
+    ],
+    "limit_note": "由万事达卡组织提供，适用全部合作银行万事达信用卡，可与发卡行境外返现叠加领取",
+    "channel": [
+      "official_site"
+    ],
+    "sources": [
+      {
+        "name": "万事达卡环球赏官网",
+        "url": "https://specials.priceless.com/zh-cn/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "环球赏",
+      "叠加返现"
+    ],
+    "raw_text": "万事达卡官方“环球赏”全球商户消费自动返现计划。",
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "MASTERCARD-2027-002",
+    "issuer_code": "MASTERCARD",
+    "issuer_name": "万事达卡（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "万事达世界/世界之极卡境外消费挑战与豪华酒店「住3付2」礼遇",
+    "title_raw": "万事达高端卡境外挑战与酒店礼遇",
+    "activity_types": [
+      "travel",
+      "overseas",
+      "other_benefit"
+    ],
+    "card_products": [
+      "万事达世界之极卡",
+      "万事达世界卡",
+      "万事达白金卡"
+    ],
+    "card_brands": [
+      "Mastercard"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "万事达白金、世界及世界之极卡持卡人专享悦榕庄/朗廷/康得思等豪华酒店住3付2、酒店及航司高阶会籍匹配，及境外大额消费达标返现/房晚挑战。",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.67,
+      "cap_amount": 800.0,
+      "cap_period": "per_year",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 99
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录万事达卡礼遇平台或发卡行 App 万事达专区报名",
+      "通过指定通道预订酒店或完成境外消费挑战"
+    ],
+    "limit_note": "由万事达卡组织提供，适用于各行万事达白金、世界及世界之极高端卡",
+    "channel": [
+      "official_site"
+    ],
+    "sources": [
+      {
+        "name": "万事达卡环球赏官网",
+        "url": "https://specials.priceless.com/zh-cn/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "世界之极",
+      "酒店住3付2"
+    ],
+    "raw_text": "万事达卡官方世界/世界之极高端卡酒店住3付2及境外消费挑战。",
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  }
+]

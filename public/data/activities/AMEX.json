@@ -1,0 +1,307 @@
+[
+  {
+    "id": "AMEX-2027-001",
+    "issuer_code": "AMEX",
+    "issuer_name": "美国运通（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "美国运通百夫长 FHR 豪华酒店礼遇（免费双早/房型升级/100美元消费额度/住3付2）",
+    "title_raw": "美国运通百夫长 Fine Hotels + Resorts 豪华酒店计划",
+    "activity_types": [
+      "travel",
+      "other_benefit"
+    ],
+    "card_products": [
+      "百夫长黑金卡",
+      "百夫长白金卡"
+    ],
+    "card_brands": [
+      "AMEX"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "is_new": true,
+    "summary": "持有国内各行发行的美国运通百夫长黑金卡/白金卡（含招行、民生、平安、浦发、宁波等），通过 FHR 预订全球及国内 1900+ 奢华酒店可享免费双早、视房态升房与延迟退房、50-100 美元酒店消费额度及部分住3付2。",
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 1500.0,
+      "benefit_score": null
+    },
+    "threshold": null,
+    "participate_steps": [
+      "打开微信/支付宝搜索“美国运通卡礼遇”小程序或致电百夫长礼宾专线",
+      "通过 FHR 渠道预订并使用百夫长卡结账"
+    ],
+    "limit_note": "由美国运通卡组织提供，适用于所有合作发卡行百夫长黑金/白金卡，具体酒店名单与额度以运通礼遇页实时展示为准",
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "美国运通中国官网",
+        "url": "https://www.americanexpress.com.cn/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "百夫长专属",
+      "FHR酒店"
+    ],
+    "raw_text": "美国运通官方百夫长 FHR 全球奢华酒店礼遇（适用招行/民生/平安/浦发/宁波等各行百夫长卡）。",
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "AMEX-2027-002",
+    "issuer_code": "AMEX",
+    "issuer_name": "美国运通（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "美国运通中国精选星级酒店餐饮 7 折及自助餐买一赠一礼遇",
+    "title_raw": "美国运通中国精选餐饮与星级酒店自助餐礼遇",
+    "activity_types": [
+      "dining",
+      "threshold_reduction"
+    ],
+    "card_products": [
+      "美国运通百夫长卡",
+      "美国运通巅峰/白金信用卡",
+      "美国运通高端人民币卡"
+    ],
+    "card_brands": [
+      "AMEX"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "国内各行美国运通百夫长卡、巅峰及白金级信用卡持卡人，在内地及港澳指定星级酒店餐厅与精选食府享单点高达 7 折、高端酒店自助餐/下午茶买一赠一或 5 折起。",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.7,
+      "cap_amount": 300.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 85
+    },
+    "threshold": null,
+    "participate_steps": [
+      "打开“美国运通卡礼遇”官方微信/支付宝小程序绑定运通卡",
+      "在“餐饮美馔”专区预约参与餐厅并刷绑定运通卡结算"
+    ],
+    "limit_note": "由美国运通卡组织提供，需提前在小程序预约，不同等级运通卡可享餐厅范围与次数上限略有差异",
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "美国运通中国官网",
+        "url": "https://www.americanexpress.com.cn/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "运通餐饮",
+      "星级酒店自助"
+    ],
+    "raw_text": "美国运通官方精选餐厅7折及星级酒店自助餐买一赠一礼遇。",
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "AMEX-2027-003",
+    "issuer_code": "AMEX",
+    "issuer_name": "美国运通（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "美国运通 Amex Offers 精选商户返现与轻触支付交通立减",
+    "title_raw": "美国运通 Amex Offers 消费返现与便民出行优惠",
+    "activity_types": [
+      "cashback",
+      "merchant",
+      "transport"
+    ],
+    "card_products": [
+      "美国运通个人信用卡"
+    ],
+    "card_brands": [
+      "AMEX"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "所有持有国内银行发行美国运通卡的持卡人，在“美国运通卡礼遇”小程序报名 Amex Offers 即可参与指定百货、线上商户消费返现，及北上广等地铁拍卡/轻触支付即时立减。",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 5.0,
+      "discount_rate": null,
+      "cap_amount": 200.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 68
+    },
+    "threshold": null,
+    "participate_steps": [
+      "打开微信/支付宝“美国运通卡礼遇”小程序绑定名下美国运通卡",
+      "提前点击“报名/Enroll”激活对应商户返现或出行立减资格"
+    ],
+    "limit_note": "由美国运通卡组织提供，适用全部合作银行运通个人信用卡，返现活动须先报名后消费且名额有限",
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "美国运通中国官网",
+        "url": "https://www.americanexpress.com.cn/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "Amex Offers",
+      "全行运通卡"
+    ],
+    "raw_text": "美国运通官方 Amex Offers 商户返现与公共交通轻触支付立减。",
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "AMEX-2027-004",
+    "issuer_code": "AMEX",
+    "issuer_name": "美国运通（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "美国运通百夫长机场贵宾厅及高端商场会籍匹配礼遇",
+    "title_raw": "美国运通百夫长贵宾厅与奢华商场会籍权益",
+    "activity_types": [
+      "lounge",
+      "other_benefit"
+    ],
+    "card_products": [
+      "百夫长黑金卡",
+      "百夫长白金卡"
+    ],
+    "card_brands": [
+      "AMEX"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "is_new": true,
+    "summary": "百夫长黑金及白金持卡人专享境内外美国运通百夫长贵宾厅（含上海虹桥等合作贵宾厅）、星级酒店健身/瑜伽礼遇以及指定高端商场（如万象城等）高等级会籍匹配权益。",
+    "benefit": {
+      "type": "service",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 1200.0,
+      "benefit_score": null
+    },
+    "threshold": null,
+    "participate_steps": [
+      "在“美国运通卡礼遇”小程序查看百夫长专属礼遇专区",
+      "凭本人有效百夫长卡及当日登机牌或小程序预约码使用"
+    ],
+    "limit_note": "由美国运通卡组织提供，适用于各行百夫长黑金/白金卡，部分高端商场会籍匹配有季度名额限制",
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "美国运通中国官网",
+        "url": "https://www.americanexpress.com.cn/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "百夫长贵宾厅",
+      "会籍匹配"
+    ],
+    "raw_text": "美国运通百夫长贵宾厅、星级酒店健身及高端商场会籍匹配礼遇。",
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  }
+]

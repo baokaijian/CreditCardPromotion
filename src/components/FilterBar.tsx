@@ -102,7 +102,8 @@ export const FilterBar: React.FC<FilterBarProps> = ({ banks, totalMatched }) => 
 
   const groupedBanks = useMemo(() => {
     const q = bankQuery.trim().toLowerCase();
-    const tiers: Array<{ tier: 'T1' | 'T2' | 'T3'; title: string; items: Bank[] }> = [
+    const tiers: Array<{ tier: 'NETWORK' | 'T1' | 'T2' | 'T3'; title: string; items: Bank[] }> = [
+      { tier: 'NETWORK', title: '卡组织（跨行通用权益）', items: [] },
       { tier: 'T1', title: 'T1 核心（全国性银行）', items: [] },
       { tier: 'T2', title: 'T2 重点（浙江法人行）', items: [] },
       { tier: 'T3', title: 'T3 长尾（城商/外资/宁波）', items: [] },

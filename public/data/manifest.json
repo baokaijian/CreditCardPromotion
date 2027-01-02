@@ -1,11 +1,11 @@
 {
   "version": "2026.W53",
-  "generated_at": "2027-01-02T20:54:11+08:00",
+  "generated_at": "2027-01-02T21:18:05+08:00",
   "last_updated": "2027-01-02",
   "mock": false,
-  "total_activities": 89,
-  "active_activities": 70,
-  "new_activities_count": 7,
+  "total_activities": 102,
+  "active_activities": 83,
+  "new_activities_count": 20,
   "offline_activities_count": 19,
   "pending_review_count": 0,
   "community_activities_count": 18,
@@ -13,6 +13,7 @@
   "duplicates_merged": 0,
   "shards": [
     "ABC",
+    "AMEX",
     "BANKCOMM",
     "BJBANK",
     "BOC",
@@ -33,9 +34,11 @@
     "HZBANK",
     "HZRCB",
     "ICBC",
+    "JCB",
     "JHBANK",
     "JSBANK",
     "JXBANK",
+    "MASTERCARD",
     "NBCB",
     "NBTSB",
     "NJBANK",
@@ -46,6 +49,8 @@
     "SPDB",
     "SXBANK",
     "TZBANK",
+    "UNIONPAY",
+    "VISA",
     "WZBANK",
     "ZJMTCB",
     "ZJRCU",
@@ -68,7 +73,7 @@
   "validation": {
     "passed": true,
     "errors": 0,
-    "verified_ratio": 0.9438
+    "verified_ratio": 0.951
   },
   "daily_sync": {
     "last_run_at": "2027-01-02T20:40:51+08:00",

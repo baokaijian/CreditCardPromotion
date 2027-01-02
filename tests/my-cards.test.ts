@@ -189,7 +189,7 @@ describe('myCards.ts 我的银行卡清单智能匹配与按卡目录', () => {
     const czbCards = getBankCardCatalog('CZBANK', [], '浙商银行');
     expect(czbCards.some((c) => c.name.includes('浙商红利信用卡'))).toBe(true);
 
-    const activeBanks = rawBanks.filter((b) => b.active);
+    const activeBanks = rawBanks.filter((b) => b.active && b.tier !== 'NETWORK');
     expect(activeBanks.length).toBeGreaterThanOrEqual(38);
     for (const bank of activeBanks) {
       const catalog = getBankCardCatalog(bank.code, [], bank.short_name);
@@ -200,5 +200,94 @@ describe('myCards.ts 我的银行卡清单智能匹配与按卡目录', () => {
         ).toBe(true);
       }
     }
+  });
+
+  it('跨发卡行卡组织活动匹配：招商银行百夫长（AMEX）自动匹配美国运通官方权益，不误匹配其他卡组织', () => {
+    const amexFhr = makeAct({
+      id: 'AMEX-FHR',
+      issuer_code: 'AMEX',
+      issuer_name: '美国运通（卡组织）',
+      issuer_tier: 'NETWORK',
+      title: '美国运通百夫长 FHR 豪华酒店礼遇',
+      card_products: ['百夫长黑金卡', '百夫长白金卡'],
+      card_brands: ['AMEX'],
+      target_audience: ['高端持卡人'],
+    });
+    const amexOffers = makeAct({
+      id: 'AMEX-OFFERS',
+      issuer_code: 'AMEX',
+      issuer_name: '美国运通（卡组织）',
+      issuer_tier: 'NETWORK',
+      title: '美国运通 Amex Offers 精选商户返现',
+      card_products: ['美国运通个人信用卡'],
+      card_brands: ['AMEX'],
+      target_audience: ['持卡人'],
+    });
+    const visaVip = makeAct({
+      id: 'VISA-VIP',
+      issuer_code: 'VISA',
+      issuer_name: 'Visa（卡组织）',
+      issuer_tier: 'NETWORK',
+      title: 'Visa 御玺/无限卡境外豪华酒店连住优惠',
+      card_products: ['Visa无限卡', 'Visa御玺卡', 'Visa白金卡'],
+      card_brands: ['Visa'],
+      target_audience: ['高端持卡人'],
+    });
+    const unionpayAll = makeAct({
+      id: 'UP-ALL',
+      issuer_code: 'UNIONPAY',
+      issuer_name: '中国银联（卡组织）',
+      issuer_tier: 'NETWORK',
+      title: '云闪付有礼乐开花 62银联信用卡消费抽红包',
+      card_products: ['62开头银联个人信用卡'],
+      card_brands: ['银联'],
+      target_audience: ['持卡人'],
+    });
+    const unionpayVip = makeAct({
+      id: 'UP-VIP',
+      issuer_code: 'UNIONPAY',
+      issuer_name: '中国银联（卡组织）',
+      issuer_tier: 'NETWORK',
+      title: '银联白金/钻石卡权益U赏机场贵宾厅',
+      card_products: ['银联钻石卡', '银联白金卡'],
+      card_brands: ['银联'],
+      target_audience: ['高端持卡人'],
+    });
+
+    // 1) 招商银行百夫长白金卡（AMEX）自动匹配美国运通 FHR 与 Amex Offers，不匹配 Visa/银联卡组织活动
+    const fhrMatch = matchActivityToCards(amexFhr, [cmbCenturionAmex]);
+    expect(fhrMatch.matched).toBe(true);
+    expect(fhrMatch.isNetworkMatch).toBe(true);
+    expect(matchActivityToCards(amexOffers, [cmbCenturionAmex]).matched).toBe(true);
+    expect(matchActivityToCards(visaVip, [cmbCenturionAmex]).matched).toBe(false);
+    expect(matchActivityToCards(unionpayAll, [cmbCenturionAmex]).matched).toBe(false);
+
+    // 2) 即使用户保存「招商银行百夫长白金卡」时忘了手动勾选 AMEX 卡组织，也能通过卡名自动识别并匹配美国运通活动
+    const centurionWithoutBrandTicked: UserCard = {
+      id: 'c-centurion-no-brand',
+      bankCode: 'CMB',
+      cardLevel: 'diamond',
+      cardBrands: [],
+      cardName: '招商银行百夫长白金卡',
+      createdAt: '2027-01-02T00:00:00Z',
+    };
+    expect(matchActivityToCards(amexFhr, [centurionWithoutBrandTicked]).matched).toBe(true);
+    expect(matchActivityToCards(amexOffers, [centurionWithoutBrandTicked]).matched).toBe(true);
+
+    // 3) 普通美国运通蓝盒子普卡：可匹配 Amex Offers，但不误匹配百夫长专属 FHR
+    const amexBlueStandard: UserCard = {
+      id: 'c-amex-blue',
+      bankCode: 'PAB',
+      cardLevel: 'standard',
+      cardBrands: ['AMEX'],
+      cardName: '平安美国运通蓝盒子普卡',
+      createdAt: '2027-01-02T00:00:00Z',
+    };
+    expect(matchActivityToCards(amexOffers, [amexBlueStandard]).matched).toBe(true);
+    expect(matchActivityToCards(amexFhr, [amexBlueStandard]).matched).toBe(false);
+
+    // 4) 浙商银行红利卡（银联普卡）：自动匹配云闪付有礼乐开花，但不误匹配银联白金/钻石专属贵宾厅
+    expect(matchActivityToCards(unionpayAll, [czbHongli]).matched).toBe(true);
+    expect(matchActivityToCards(unionpayVip, [czbHongli]).matched).toBe(false);
   });
 });

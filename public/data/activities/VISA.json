@@ -1,0 +1,156 @@
+[
+  {
+    "id": "VISA-2027-001",
+    "issuer_code": "VISA",
+    "issuer_name": "Visa（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "Visa 御玺/无限卡境外豪华酒店连住优惠及全球机场礼遇",
+    "title_raw": "Visa 高端卡商旅与酒店专属礼遇",
+    "activity_types": [
+      "travel",
+      "lounge",
+      "overseas"
+    ],
+    "card_products": [
+      "Visa无限卡",
+      "Visa御玺卡",
+      "Visa白金卡"
+    ],
+    "card_brands": [
+      "Visa"
+    ],
+    "target_audience": [
+      "高端持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "持有国内各行 Visa 白金、御玺或无限卡，通过 Visa 官方礼遇渠道预订海外及亚太合作高端酒店享连住特惠（住3付2/住4付3）、免费早餐及机场快速通关/接送机优惠。",
+    "benefit": {
+      "type": "discount",
+      "cashback_rate": null,
+      "discount_rate": 0.75,
+      "cap_amount": 500.0,
+      "cap_period": "per_year",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 87
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录 Visa 中国礼遇官网或“Visa官方服务号”验证卡号前六位",
+      "通过专属预订通道使用 Visa 高端卡支付"
+    ],
+    "limit_note": "由 Visa 卡组织提供，适用全部合作银行 Visa 白金及以上卡片，可叠加发卡行自身境外返现活动",
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "Visa中国官网礼遇页",
+        "url": "https://www.visa.com.cn/zh_cn/visa-offers-and-perks/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "Visa高端卡",
+      "酒店住3付2"
+    ],
+    "raw_text": "Visa 中国官方高端卡酒店连住优惠与全球商旅礼遇。",
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "VISA-2027-002",
+    "issuer_code": "VISA",
+    "issuer_name": "Visa（卡组织）",
+    "issuer_tier": "NETWORK",
+    "title": "Visa 信用卡境外精选商户立减与海淘消费返现礼遇",
+    "title_raw": "Visa 全球精选商户与海淘返现",
+    "activity_types": [
+      "overseas",
+      "cashback",
+      "merchant"
+    ],
+    "card_products": [
+      "Visa个人信用卡"
+    ],
+    "card_brands": [
+      "Visa"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "所有持有国内银行发行 Visa 信用卡的持卡人，在日韩欧美及线上精选海淘、免税店与 OTA 商户走 Visa 清算通道消费，享最高 10% 立减或返现，免外币转换费卡片更划算。",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 8.0,
+      "discount_rate": null,
+      "cap_amount": 300.0,
+      "cap_period": "per_month",
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 83
+    },
+    "threshold": null,
+    "participate_steps": [
+      "访问 Visa 官方礼遇平台或“Visa官方服务号”领取商户优惠券",
+      "境外及海淘消费时选择当地货币走 Visa 通道结算（勿走DCC）"
+    ],
+    "limit_note": "由 Visa 卡组织提供，适用各行 Visa 个人信用卡，须走 Visa 线路清算方可触发返现",
+    "channel": [
+      "official_site",
+      "wechat"
+    ],
+    "sources": [
+      {
+        "name": "Visa中国官网礼遇页",
+        "url": "https://www.visa.com.cn/zh_cn/visa-offers-and-perks/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "卡组织权益",
+      "Visa",
+      "境外海淘"
+    ],
+    "raw_text": "Visa 官方全球精选商户立减与境外返现礼遇。",
+    "created_at": "2027-01-02T21:15:00+08:00",
+    "updated_at": "2027-01-02T21:15:00+08:00",
+    "version": 1
+  }
+]

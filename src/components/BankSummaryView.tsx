@@ -36,6 +36,7 @@ interface BankSummaryItem {
 }
 
 const TIER_META: Array<{ tier: IssuerTier; title: string; subtitle: string }> = [
+  { tier: 'NETWORK', title: '卡组织官方权益（跨行通用）', subtitle: '美国运通 / 中国银联 / Visa / 万事达卡 / JCB（对应卡组织持卡人均可享）' },
   { tier: 'T1', title: 'T1 核心 · 全国性银行', subtitle: '6 大国有行 + 12 家全国性股份行' },
   { tier: 'T2', title: 'T2 重点 · 浙江省法人银行（不含宁波）', subtitle: '省农信体系及 10 地市法人城商/农商行' },
   { tier: 'T3', title: 'T3 长尾 · 城商 / 宁波法人 / 外资行', subtitle: '北京、上海、江苏、宁波及在华外资行' },
@@ -54,7 +55,7 @@ export const BankSummaryView: React.FC<BankSummaryViewProps> = ({
   const openCommunity = useFilters((s) => s.openCommunity);
   const resetFilters = useFilters((s) => s.resetFilters);
 
-  const [tierFilter, setTierFilter] = useState<'ALL' | 'T1' | 'T2' | 'T3'>('ALL');
+  const [tierFilter, setTierFilter] = useState<'ALL' | 'NETWORK' | 'T1' | 'T2' | 'T3'>('ALL');
   const [bankSort, setBankSort] = useState<BankSort>('new');
 
   const bankMap = useMemo(() => new Map(banks.map((b) => [b.code, b])), [banks]);
@@ -312,7 +313,11 @@ export const BankSummaryView: React.FC<BankSummaryViewProps> = ({
         <div className="flex flex-wrap items-center gap-1.5">
           {(
             [
-              { key: 'ALL', label: `全部银行 (${summaries.length})` },
+              { key: 'ALL', label: `全部机构 (${summaries.length})` },
+              {
+                key: 'NETWORK',
+                label: `卡组织 (${summaries.filter((s) => s.bank.tier === 'NETWORK').length})`,
+              },
               {
                 key: 'T1',
                 label: `T1 全国性 (${summaries.filter((s) => s.bank.tier === 'T1').length})`,

@@ -37,7 +37,7 @@ PUBLIC_ACTS_DIR = PUBLIC_DATA_DIR / "activities"
 TZ_CN = timezone(timedelta(hours=8))
 NEW_WINDOW_DAYS = 3
 
-IssuerTier = Literal["T1", "T2", "T3", "T4"]
+IssuerTier = Literal["T1", "T2", "T3", "T4", "NETWORK"]
 AreaScope = Literal["national", "province", "city", "branch", "online"]
 ActivityStatus = Literal["upcoming", "active", "ending_soon", "ended"]
 CommunityPlatform = Literal["flyert", "smzdm", "51credit", "cardholder"]

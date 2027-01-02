@@ -32,6 +32,7 @@ jobs:
         run: |
           python3 scripts/daily_sync.py
           python3 scripts/validate.py
+          python3 -m unittest discover -s tests -p "test_*.py" -v
 
       - name: Setup Node.js and verify frontend contract tests
         uses: actions/setup-node@v4

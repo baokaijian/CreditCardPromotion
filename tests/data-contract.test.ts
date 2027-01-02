@@ -32,14 +32,46 @@ describe('public/data 真实数据契约与每日同步校验', () => {
     );
   });
 
-  it('index.json 与代表银行分片通过 Zod 校验、无示例占位文案且支持 onlyNew 筛选', () => {
+  it('index.json 与代表银行分片通过 Zod 校验、无示例占位文案且无过期活动误标进行中或新增', () => {
+    const manifest = ManifestSchema.parse(rawManifest);
     const index = z.array(ActivityIndexItemSchema).parse(rawIndex);
+    const buildDate = manifest.generated_at.slice(0, 10);
 
     expect(index.some((a) => a.title.includes('示例：'))).toBe(false);
     expect(index.some((a) => a.primary_source_url.includes('example.com'))).toBe(false);
     // 每条真实活动均需标注适配卡种与卡组织
     expect(index.every((a) => a.card_products.length > 0 && a.card_brands.length > 0)).toBe(true);
 
+    // 数据质量红线：已过期活动严禁标为进行中或新增
+    const badExpired = index.filter(
+      (a) => !a.is_long_term && a.end_date < buildDate && (a.status !== 'ended' || a.is_new)
+    );
+    expect(badExpired).toEqual([]);
+
+    // 回归验证：4 条已核实截止的兴业银行历史活动必须为 ended 且 is_new=false
+    const verifiedExpiredCibUrls = [
+      'https://creditcard.cib.com.cn/promotion/national/20250916.html',
+      'https://creditcard.cib.com.cn/promotion/national/20250916_1.html',
+      'https://creditcard.cib.com.cn/promotion/national/20251231.html',
+      'https://creditcard.cib.com.cn/promotion/national/20260930.html',
+    ];
+    for (const url of verifiedExpiredCibUrls) {
+      const found = index.find((a) => a.primary_source_url === url);
+      expect(found).toBeDefined();
+      expect(found?.status).toBe('ended');
+      expect(found?.is_new).toBe(false);
+    }
+
+    // 真实跨年活动保留为有效进行中
+    const crossYearCib = index.find(
+      (a) => a.primary_source_url === 'https://creditcard.cib.com.cn/promotion/national/20260413.html'
+    );
+    expect(crossYearCib).toBeDefined();
+    expect(crossYearCib?.start_date).toBe('2026-04-01');
+    expect(crossYearCib?.end_date).toBe('2027-03-31');
+    expect(crossYearCib?.status).toBe('active');
+
+    // onlyNew 筛选在有新增或零新增场景下均仅返回有效新活动
     const newOnly = filterActivities(
       index,
       {
@@ -55,8 +87,7 @@ describe('public/data 真实数据契约与每日同步校验', () => {
       },
       'national'
     );
-    expect(newOnly.length).toBeGreaterThan(0);
-    expect(newOnly.every((a) => a.is_new === true)).toBe(true);
+    expect(newOnly.every((a) => a.is_new === true && a.status !== 'ended')).toBe(true);
 
     expect(z.array(ActivitySchema).parse(rawCmbShard).length).toBeGreaterThan(0);
     expect(z.array(ActivitySchema).parse(rawHzbankShard).length).toBeGreaterThan(0);

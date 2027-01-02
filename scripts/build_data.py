@@ -2,11 +2,11 @@
 """Build static JSON datasets from real CSV sources in data/activities/*.csv.
 
 Pipeline:
-1. Read all data/activities/*.csv files
-2. Validate every record with Pydantic
+1. Read all published data/activities/*.csv files (excluding any pending_review*.csv)
+2. Validate every record with Pydantic (including start_date <= end_date)
 3. Deduplicate on (issuer_code, normalize(title), start_date, end_date)
 4. Derive status dynamically against Asia/Shanghai today (auto-offlining expired items)
-5. Derive benefit_score & is_new (newly discovered / added within 3 days)
+5. Derive benefit_score & is_new (newly discovered / added within 3 days, never for ended items)
 6. Write public/data/{manifest.json, index.json, banks.json, dict.json, sync_log.json, activities/*.json}
 """
 
@@ -23,11 +23,12 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Literal, Optional
 
-from pydantic import BaseModel, Field, field_validator
+from pydantic import BaseModel, Field, field_validator, model_validator
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 ACTIVITIES_CSV_DIR = DATA_DIR / "activities"
+PENDING_REVIEW_PATH = DATA_DIR / "pending_review.csv"
 SYNC_LOG_PATH = DATA_DIR / "sync_log.json"
 PUBLIC_DATA_DIR = ROOT / "public" / "data"
 PUBLIC_ACTS_DIR = PUBLIC_DATA_DIR / "activities"
@@ -116,6 +117,14 @@ class ActivityModel(BaseModel):
         date.fromisoformat(v)
         return v
 
+    @model_validator(mode="after")
+    def validate_date_order_and_status(self) -> "ActivityModel":
+        if date.fromisoformat(self.start_date) > date.fromisoformat(self.end_date):
+            raise ValueError(f"start_date ({self.start_date}) > end_date ({self.end_date})")
+        if self.status == "ended" and self.is_new:
+            raise ValueError(f"Ended activity {self.id} cannot have is_new=True")
+        return self
+
 
 CSV_COLUMNS = [
     "id",
@@ -161,15 +170,15 @@ CSV_COLUMNS = [
 
 
 def normalize_title(title: str) -> str:
-    cleaned = re.sub(r"[\s\-—·•!！?？【】\[\]()（）]", "", title)
+    cleaned = re.sub(r"[\s\-—·•!！?？【】\[\]()（）\"“”'‘’]", "", title)
     for noise in ("限时", "火爆", "重磅", "独家"):
         cleaned = cleaned.replace(noise, "")
     return cleaned.lower()
 
 
-def derive_status(start_str: str, end_str: str, today: date) -> ActivityStatus:
+def derive_status(start_str: str, end_str: str, today: date, is_long_term: bool = False) -> ActivityStatus:
     start = date.fromisoformat(start_str)
-    end = date.fromisoformat(end_str)
+    end = date.fromisoformat("2099-12-31") if is_long_term else date.fromisoformat(end_str)
     if start > today:
         return "upcoming"
     if end < today:
@@ -293,18 +302,49 @@ def is_recent_new(created_at: str, status: ActivityStatus, today: date) -> bool:
     return 0 <= (today - created_day).days <= NEW_WINDOW_DAYS
 
 
-def build(sync_summary: Optional[dict[str, Any]] = None) -> dict[str, Any]:
-    today = datetime.now(TZ_CN).date()
-    now_iso = datetime.now(TZ_CN).isoformat(timespec="seconds")
+def count_pending_review(pending_path: Path) -> int:
+    if not pending_path.exists():
+        return 0
+    count = 0
+    with pending_path.open("r", encoding="utf-8-sig", newline="") as f:
+        for row in csv.DictReader(f):
+            status = (row.get("review_status") or "pending").strip().lower()
+            if status == "pending":
+                count += 1
+    return count
 
-    banks_raw = json.loads((DATA_DIR / "banks.json").read_text(encoding="utf-8"))
-    dict_raw = json.loads((DATA_DIR / "dict.json").read_text(encoding="utf-8"))
+
+def build(
+    sync_summary: Optional[dict[str, Any]] = None,
+    *,
+    now: Optional[datetime] = None,
+    data_dir: Path = DATA_DIR,
+    public_data_dir: Path = PUBLIC_DATA_DIR,
+    quiet: bool = False,
+) -> dict[str, Any]:
+    current_now = now or datetime.now(TZ_CN)
+    if current_now.tzinfo is None:
+        current_now = current_now.replace(tzinfo=TZ_CN)
+    today = current_now.date()
+    now_iso = current_now.isoformat(timespec="seconds")
+
+    activities_csv_dir = data_dir / "activities"
+    pending_review_path = data_dir / "pending_review.csv"
+    sync_log_path = data_dir / "sync_log.json"
+    public_acts_dir = public_data_dir / "activities"
+
+    banks_raw = json.loads((data_dir / "banks.json").read_text(encoding="utf-8"))
+    dict_raw = json.loads((data_dir / "dict.json").read_text(encoding="utf-8"))
     bank_map = {b["code"]: b for b in banks_raw}
 
-    ACTIVITIES_CSV_DIR.mkdir(parents=True, exist_ok=True)
-    csv_files = sorted(ACTIVITIES_CSV_DIR.glob("*.csv"))
+    activities_csv_dir.mkdir(parents=True, exist_ok=True)
+    csv_files = [
+        p
+        for p in sorted(activities_csv_dir.glob("*.csv"))
+        if not p.name.lower().startswith("pending_review")
+    ]
     if not csv_files:
-        raise SystemExit("ERROR: No CSV files found in data/activities/*.csv")
+        raise SystemExit(f"ERROR: No CSV files found in {activities_csv_dir}/*.csv")
 
     is_mock = all("mock" in p.name.lower() for p in csv_files)
 
@@ -325,8 +365,14 @@ def build(sync_summary: Optional[dict[str, Any]] = None) -> dict[str, Any]:
                     is_long_term = row.get("is_long_term", "").strip().lower() == "true"
                     start_str = row["start_date"].strip()
                     end_str = row["end_date"].strip()
-                    status = derive_status(start_str, end_str, today)
+                    status = derive_status(start_str, end_str, today, is_long_term=is_long_term)
                     created_str = row["created_at"].strip()
+
+                    tags = parse_list(row.get("tags", ""))
+                    if "日期未核实" in tags:
+                        raise ValueError(
+                            f"Activity {row.get('id', '?')} has unverified date tag; must stay in pending_review.csv"
+                        )
 
                     threshold_obj = None
                     if row.get("threshold_json", "").strip():
@@ -395,7 +441,7 @@ def build(sync_summary: Optional[dict[str, Any]] = None) -> dict[str, Any]:
                             verified=row.get("verified", "").strip().lower() == "true",
                             verified_at=row.get("verified_at", "").strip() or None,
                         ),
-                        tags=parse_list(row.get("tags", "")),
+                        tags=tags,
                         raw_text=row.get("raw_text", "").strip() or None,
                         created_at=created_str,
                         updated_at=row["updated_at"].strip(),
@@ -427,14 +473,15 @@ def build(sync_summary: Optional[dict[str, Any]] = None) -> dict[str, Any]:
 
     activities = sorted(dedup_map.values(), key=lambda a: (a.issuer_code, a.id))
 
-    if PUBLIC_ACTS_DIR.exists():
-        shutil.rmtree(PUBLIC_ACTS_DIR)
-    PUBLIC_ACTS_DIR.mkdir(parents=True, exist_ok=True)
+    if public_acts_dir.exists():
+        shutil.rmtree(public_acts_dir)
+    public_acts_dir.mkdir(parents=True, exist_ok=True)
+    public_data_dir.mkdir(parents=True, exist_ok=True)
 
-    (PUBLIC_DATA_DIR / "banks.json").write_text(
+    (public_data_dir / "banks.json").write_text(
         json.dumps(banks_raw, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
-    (PUBLIC_DATA_DIR / "dict.json").write_text(
+    (public_data_dir / "dict.json").write_text(
         json.dumps(dict_raw, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
@@ -477,10 +524,10 @@ def build(sync_summary: Optional[dict[str, Any]] = None) -> dict[str, Any]:
         )
 
     for code, shard in sorted(by_issuer.items()):
-        shard_path = PUBLIC_ACTS_DIR / f"{code}.json"
+        shard_path = public_acts_dir / f"{code}.json"
         shard_path.write_text(json.dumps(shard, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    (PUBLIC_DATA_DIR / "index.json").write_text(
+    (public_data_dir / "index.json").write_text(
         json.dumps(index_items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
@@ -494,12 +541,13 @@ def build(sync_summary: Optional[dict[str, Any]] = None) -> dict[str, Any]:
 
     recent_new_ids = [a.id for a in activities if a.is_new]
     ended_ids = [a.id for a in activities if a.status == "ended"]
+    pending_count = count_pending_review(pending_review_path)
 
     # Load sync log if exists
     sync_history: list[dict[str, Any]] = []
-    if SYNC_LOG_PATH.exists():
+    if sync_log_path.exists():
         try:
-            sync_history = json.loads(SYNC_LOG_PATH.read_text(encoding="utf-8"))
+            sync_history = json.loads(sync_log_path.read_text(encoding="utf-8"))
         except Exception:  # noqa: BLE001
             sync_history = []
 
@@ -508,15 +556,19 @@ def build(sync_summary: Optional[dict[str, Any]] = None) -> dict[str, Any]:
         if sync_history
         else {
             "last_run_at": now_iso,
-            "newly_added_ids": recent_new_ids,
+            "newly_added_ids": [],
             "newly_offline_ids": [],
             "total_offline_count": len(ended_ids),
             "checked_sources": 0,
             "reachable_sources": 0,
+            "auto_discovered_count": 0,
+            "pending_review_added_count": 0,
+            "pending_review_count": pending_count,
+            "expired_skipped_count": 0,
         }
     )
 
-    (PUBLIC_DATA_DIR / "sync_log.json").write_text(
+    (public_data_dir / "sync_log.json").write_text(
         json.dumps(sync_history[:30], ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
@@ -530,6 +582,7 @@ def build(sync_summary: Optional[dict[str, Any]] = None) -> dict[str, Any]:
         "active_activities": sum(1 for a in activities if a.status != "ended"),
         "new_activities_count": len(recent_new_ids),
         "offline_activities_count": len(ended_ids),
+        "pending_review_count": pending_count,
         "duplicates_merged": duplicate_count,
         "shards": sorted(by_issuer.keys()),
         "coverage": {
@@ -547,16 +600,17 @@ def build(sync_summary: Optional[dict[str, Any]] = None) -> dict[str, Any]:
         "daily_sync": latest_sync,
     }
 
-    (PUBLIC_DATA_DIR / "manifest.json").write_text(
+    (public_data_dir / "manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
-    print(
-        f"Built {len(activities)} real activities across {len(by_issuer)} shards "
-        f"(active={manifest['active_activities']}, new={len(recent_new_ids)}, ended={len(ended_ids)}, "
-        f"T1={len(covered_t1)}/{total_t1}, T2={len(covered_t2)}/{total_t2}, T3={len(covered_t3)}/{total_t3}, "
-        f"mock={is_mock})."
-    )
+    if not quiet:
+        print(
+            f"Built {len(activities)} real activities across {len(by_issuer)} shards "
+            f"(active={manifest['active_activities']}, new={len(recent_new_ids)}, ended={len(ended_ids)}, "
+            f"pending_review={pending_count}, T1={len(covered_t1)}/{total_t1}, "
+            f"T2={len(covered_t2)}/{total_t2}, T3={len(covered_t3)}/{total_t3}, mock={is_mock})."
+        )
     return manifest
 
 

@@ -318,7 +318,7 @@
       "threshold_reduction"
     ],
     "card_products": [
-      "指定信用卡（详见官方公告）"
+      "本行个人信用卡（详见官方公告）"
     ],
     "card_brands": [
       "银联"
@@ -329,12 +329,12 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-25",
-    "end_date": "2027-01-24",
+    "start_date": "2026-10-01",
+    "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "active",
+    "status": "ended",
     "is_new": false,
-    "summary": "官网公开频道新发现活动：2026年兴业银行信用卡抖音支付多笔立减活动（10-12月）（具体细则与名额请以官方页面为准）",
+    "summary": "2026年10-12月兴业银行信用卡抖音支付多笔立减活动（活动已于2026-12-31截止，归档保留）",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -345,14 +345,14 @@
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 30
+      "benefit_score": 32
     },
     "threshold": null,
     "participate_steps": [
       "点击下方官方来源链接查阅完整规则",
       "按银行要求在官方 App 报名参与"
     ],
-    "limit_note": "自动巡检发现，详细名额及规则以银行官方公告为准",
+    "limit_note": "经核对兴业银行官方细则，活动时间为2026年10月1日至2026年12月31日（已结束）",
     "channel": [
       "official_site",
       "app"
@@ -361,24 +361,24 @@
       {
         "name": "兴业银行信用卡活动页",
         "url": "https://creditcard.cib.com.cn/promotion/national/20260930.html",
-        "published_at": "2026-12-25",
+        "published_at": "2026-09-30",
         "snapshot_path": null,
         "is_primary": true
       }
     ],
     "confidence": {
-      "level": "B",
-      "verified": false,
-      "verified_at": null
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
     },
     "tags": [
       "每日自动发现",
-      "待人工复核"
+      "官方期限已核实"
     ],
-    "raw_text": "[每日自动巡检抓取] 来源页面：兴业银行信用卡活动页，标题：2026年兴业银行信用卡抖音支付多笔立减活动（10-12月），链接：https://creditcard.cib.com.cn/promotion/national/20260930.html",
+    "raw_text": "[期限已核实] 2026年10月1日至2026年12月31日；来源：兴业银行信用卡活动页，链接：https://creditcard.cib.com.cn/promotion/national/20260930.html",
     "created_at": "2026-12-25T12:16:05+08:00",
-    "updated_at": "2026-12-25T12:16:05+08:00",
-    "version": 1
+    "updated_at": "2027-01-02T20:35:00+08:00",
+    "version": 2
   },
   {
     "id": "CIB-AUTO-20261225-E8E796",
@@ -391,7 +391,7 @@
       "points_multiplier"
     ],
     "card_products": [
-      "指定信用卡（详见官方公告）"
+      "本行个人信用卡（详见官方公告）"
     ],
     "card_brands": [
       "银联"
@@ -402,12 +402,12 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-25",
-    "end_date": "2027-01-24",
+    "start_date": "2026-10-01",
+    "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "active",
+    "status": "ended",
     "is_new": false,
-    "summary": "官网公开频道新发现活动：6积分月刷月有礼【常规活动】（具体细则与名额请以官方页面为准）",
+    "summary": "兴业银行2026年Q4“6积分月刷月有礼【常规活动】”（活动已于2026-12-31截止，归档保留）",
     "benefit": {
       "type": "points",
       "cashback_rate": null,
@@ -418,14 +418,14 @@
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 30
+      "benefit_score": 32
     },
     "threshold": null,
     "participate_steps": [
       "点击下方官方来源链接查阅完整规则",
       "按银行要求在官方 App 报名参与"
     ],
-    "limit_note": "自动巡检发现，详细名额及规则以银行官方公告为准",
+    "limit_note": "经核对兴业银行官方细则，本期活动开展时间为2026年10月1日至2026年12月31日（已结束）",
     "channel": [
       "official_site",
       "app"
@@ -434,24 +434,24 @@
       {
         "name": "兴业银行信用卡活动页",
         "url": "https://creditcard.cib.com.cn/promotion/national/20261008.html",
-        "published_at": "2026-12-25",
+        "published_at": "2026-10-08",
         "snapshot_path": null,
         "is_primary": true
       }
     ],
     "confidence": {
-      "level": "B",
-      "verified": false,
-      "verified_at": null
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
     },
     "tags": [
       "每日自动发现",
-      "待人工复核"
+      "官方期限已核实"
     ],
-    "raw_text": "[每日自动巡检抓取] 来源页面：兴业银行信用卡活动页，标题：6积分月刷月有礼【常规活动】，链接：https://creditcard.cib.com.cn/promotion/national/20261008.html",
+    "raw_text": "[期限已核实] 2026年10月1日至2026年12月31日；来源：兴业银行信用卡活动页，链接：https://creditcard.cib.com.cn/promotion/national/20261008.html",
     "created_at": "2026-12-25T12:16:05+08:00",
-    "updated_at": "2026-12-25T12:16:05+08:00",
-    "version": 1
+    "updated_at": "2027-01-02T20:35:00+08:00",
+    "version": 2
   },
   {
     "id": "CIB-AUTO-20261226-0316B8",
@@ -464,7 +464,7 @@
       "threshold_reduction"
     ],
     "card_products": [
-      "指定信用卡（详见官方公告）"
+      "本行个人信用卡（详见官方公告）"
     ],
     "card_brands": [
       "银联"
@@ -475,12 +475,12 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-26",
-    "end_date": "2027-01-25",
+    "start_date": "2026-08-18",
+    "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "active",
+    "status": "ended",
     "is_new": false,
-    "summary": "官网公开频道新发现活动：2026年兴业银行信用卡多多支付-满49.9元随机立减1-10元活动（具体细则与名额请以官方页面为准）",
+    "summary": "2026年兴业银行信用卡多多支付满49.9元随机立减1-10元活动（活动已于2026-12-31截止，归档保留）",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -491,14 +491,14 @@
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 30
+      "benefit_score": 32
     },
     "threshold": null,
     "participate_steps": [
       "点击下方官方来源链接查阅完整规则",
       "按银行要求在官方 App 报名参与"
     ],
-    "limit_note": "自动巡检发现，详细名额及规则以银行官方公告为准",
+    "limit_note": "经核对兴业银行官方细则，活动时间为2026年8月18日至2026年12月31日（已结束）",
     "channel": [
       "official_site",
       "app"
@@ -507,24 +507,24 @@
       {
         "name": "兴业银行信用卡活动页",
         "url": "https://creditcard.cib.com.cn/promotion/national/20260819_2.html",
-        "published_at": "2026-12-26",
+        "published_at": "2026-08-19",
         "snapshot_path": null,
         "is_primary": true
       }
     ],
     "confidence": {
-      "level": "B",
-      "verified": false,
-      "verified_at": null
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
     },
     "tags": [
       "每日自动发现",
-      "待人工复核"
+      "官方期限已核实"
     ],
-    "raw_text": "[每日自动巡检抓取] 来源页面：兴业银行信用卡活动页，标题：2026年兴业银行信用卡多多支付-满49.9元随机立减1-10元活动，链接：https://creditcard.cib.com.cn/promotion/national/20260819_2.html",
+    "raw_text": "[期限已核实] 2026年8月18日至2026年12月31日；来源：兴业银行信用卡活动页，链接：https://creditcard.cib.com.cn/promotion/national/20260819_2.html",
     "created_at": "2026-12-26T12:13:58+08:00",
-    "updated_at": "2026-12-26T12:13:58+08:00",
-    "version": 1
+    "updated_at": "2027-01-02T20:35:00+08:00",
+    "version": 2
   },
   {
     "id": "CIB-AUTO-20261226-59F0CD",
@@ -538,23 +538,23 @@
       "first_spend"
     ],
     "card_products": [
-      "指定信用卡（详见官方公告）"
+      "本行个人信用卡（详见官方公告）"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
-      "持卡人"
+      "新户"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-26",
-    "end_date": "2027-01-25",
+    "start_date": "2026-10-01",
+    "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "active",
+    "status": "ended",
     "is_new": false,
-    "summary": "官网公开频道新发现活动：6积分月刷月有礼【新户活动】（具体细则与名额请以官方页面为准）",
+    "summary": "兴业银行2026年Q4“6积分月刷月有礼【新户活动】”（活动已于2026-12-31截止，归档保留）",
     "benefit": {
       "type": "gift",
       "cashback_rate": null,
@@ -572,7 +572,7 @@
       "点击下方官方来源链接查阅完整规则",
       "按银行要求在官方 App 报名参与"
     ],
-    "limit_note": "自动巡检发现，详细名额及规则以银行官方公告为准",
+    "limit_note": "经核对兴业银行官方细则，本期活动开展时间为2026年10月1日至2026年12月31日（已结束）",
     "channel": [
       "official_site",
       "app"
@@ -581,24 +581,24 @@
       {
         "name": "兴业银行信用卡活动页",
         "url": "https://creditcard.cib.com.cn/promotion/national/20260928.html",
-        "published_at": "2026-12-26",
+        "published_at": "2026-09-28",
         "snapshot_path": null,
         "is_primary": true
       }
     ],
     "confidence": {
-      "level": "B",
-      "verified": false,
-      "verified_at": null
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
     },
     "tags": [
       "每日自动发现",
-      "待人工复核"
+      "官方期限已核实"
     ],
-    "raw_text": "[每日自动巡检抓取] 来源页面：兴业银行信用卡活动页，标题：6积分月刷月有礼【新户活动】，链接：https://creditcard.cib.com.cn/promotion/national/20260928.html",
+    "raw_text": "[期限已核实] 2026年10月1日至2026年12月31日；来源：兴业银行信用卡活动页，链接：https://creditcard.cib.com.cn/promotion/national/20260928.html",
     "created_at": "2026-12-26T12:13:58+08:00",
-    "updated_at": "2026-12-26T12:13:58+08:00",
-    "version": 1
+    "updated_at": "2027-01-02T20:35:00+08:00",
+    "version": 2
   },
   {
     "id": "CIB-AUTO-20261227-D1844F",
@@ -611,7 +611,7 @@
       "threshold_reduction"
     ],
     "card_products": [
-      "指定信用卡（详见官方公告）"
+      "本行个人信用卡（详见官方公告）"
     ],
     "card_brands": [
       "银联"
@@ -622,12 +622,12 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-27",
-    "end_date": "2027-01-26",
+    "start_date": "2026-08-01",
+    "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "active",
+    "status": "ended",
     "is_new": false,
-    "summary": "官网公开频道新发现活动：兴业银行信用卡首绑滴滴支付随机立减活动（8-12月）（具体细则与名额请以官方页面为准）",
+    "summary": "2026年8-12月兴业银行信用卡首绑滴滴支付随机立减活动（活动已于2026-12-31截止，归档保留）",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -638,14 +638,14 @@
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 30
+      "benefit_score": 32
     },
     "threshold": null,
     "participate_steps": [
       "点击下方官方来源链接查阅完整规则",
       "按银行要求在官方 App 报名参与"
     ],
-    "limit_note": "自动巡检发现，详细名额及规则以银行官方公告为准",
+    "limit_note": "经核对兴业银行官方细则，活动时间为2026年8月至2026年12月31日（已结束）",
     "channel": [
       "official_site",
       "app"
@@ -654,24 +654,24 @@
       {
         "name": "兴业银行信用卡活动页",
         "url": "https://creditcard.cib.com.cn/promotion/national/20260819.html",
-        "published_at": "2026-12-27",
+        "published_at": "2026-08-19",
         "snapshot_path": null,
         "is_primary": true
       }
     ],
     "confidence": {
-      "level": "B",
-      "verified": false,
-      "verified_at": null
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
     },
     "tags": [
       "每日自动发现",
-      "待人工复核"
+      "官方期限已核实"
     ],
-    "raw_text": "[每日自动巡检抓取] 来源页面：兴业银行信用卡活动页，标题：兴业银行信用卡首绑滴滴支付随机立减活动（8-12月），链接：https://creditcard.cib.com.cn/promotion/national/20260819.html",
+    "raw_text": "[期限已核实] 2026年8月1日至2026年12月31日；来源：兴业银行信用卡活动页，链接：https://creditcard.cib.com.cn/promotion/national/20260819.html",
     "created_at": "2026-12-27T11:54:15+08:00",
-    "updated_at": "2026-12-27T11:54:15+08:00",
-    "version": 1
+    "updated_at": "2027-01-02T20:35:00+08:00",
+    "version": 2
   },
   {
     "id": "CIB-AUTO-20261227-F9FC77",
@@ -684,7 +684,7 @@
       "threshold_reduction"
     ],
     "card_products": [
-      "指定信用卡（详见官方公告）"
+      "本行个人信用卡（详见官方公告）"
     ],
     "card_brands": [
       "银联"
@@ -695,12 +695,12 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2026-12-27",
-    "end_date": "2027-01-26",
+    "start_date": "2026-08-18",
+    "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "active",
+    "status": "ended",
     "is_new": false,
-    "summary": "官网公开频道新发现活动：2026年兴业银行信用卡多多支付首绑立减6.8元活动（具体细则与名额请以官方页面为准）",
+    "summary": "2026年兴业银行信用卡多多支付首绑立减6.8元活动（活动已于2026-12-31截止，归档保留）",
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -711,14 +711,14 @@
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 30
+      "benefit_score": 32
     },
     "threshold": null,
     "participate_steps": [
       "点击下方官方来源链接查阅完整规则",
       "按银行要求在官方 App 报名参与"
     ],
-    "limit_note": "自动巡检发现，详细名额及规则以银行官方公告为准",
+    "limit_note": "经核对兴业银行官方细则，活动时间为2026年8月18日至2026年12月31日（已结束）",
     "channel": [
       "official_site",
       "app"
@@ -727,24 +727,24 @@
       {
         "name": "兴业银行信用卡活动页",
         "url": "https://creditcard.cib.com.cn/promotion/national/20260819_1.html",
-        "published_at": "2026-12-27",
+        "published_at": "2026-08-19",
         "snapshot_path": null,
         "is_primary": true
       }
     ],
     "confidence": {
-      "level": "B",
-      "verified": false,
-      "verified_at": null
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
     },
     "tags": [
       "每日自动发现",
-      "待人工复核"
+      "官方期限已核实"
     ],
-    "raw_text": "[每日自动巡检抓取] 来源页面：兴业银行信用卡活动页，标题：2026年兴业银行信用卡多多支付首绑立减6.8元活动，链接：https://creditcard.cib.com.cn/promotion/national/20260819_1.html",
+    "raw_text": "[期限已核实] 2026年8月18日至2026年12月31日；来源：兴业银行信用卡活动页，链接：https://creditcard.cib.com.cn/promotion/national/20260819_1.html",
     "created_at": "2026-12-27T11:54:15+08:00",
-    "updated_at": "2026-12-27T11:54:15+08:00",
-    "version": 1
+    "updated_at": "2027-01-02T20:35:00+08:00",
+    "version": 2
   },
   {
     "id": "CIB-AUTO-20270101-CB21F4",
@@ -757,7 +757,7 @@
       "cashback"
     ],
     "card_products": [
-      "指定信用卡（详见官方公告）"
+      "本行个人信用卡（详见官方公告）"
     ],
     "card_brands": [
       "银联"
@@ -768,12 +768,12 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2027-01-01",
-    "end_date": "2027-01-31",
+    "start_date": "2025-09-01",
+    "end_date": "2026-06-30",
     "is_long_term": false,
-    "status": "active",
-    "is_new": true,
-    "summary": "官网公开频道新发现活动：6积分消费返现（月刷月有礼）（具体细则与名额请以官方页面为准）",
+    "status": "ended",
+    "is_new": false,
+    "summary": "兴业银行信用卡6积分消费返现（月刷月有礼）（活动已于2026-06-30截止，归档保留）",
     "benefit": {
       "type": "cashback",
       "cashback_rate": null,
@@ -784,14 +784,14 @@
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 30
+      "benefit_score": 32
     },
     "threshold": null,
     "participate_steps": [
       "点击下方官方来源链接查阅完整规则",
       "按银行要求在官方 App 报名参与"
     ],
-    "limit_note": "自动巡检发现，详细名额及规则以银行官方公告为准",
+    "limit_note": "经核对兴业银行官方细则，活动时间为2025年9月1日至2026年6月30日（已结束）",
     "channel": [
       "official_site",
       "app"
@@ -800,24 +800,24 @@
       {
         "name": "兴业银行信用卡活动页",
         "url": "https://creditcard.cib.com.cn/promotion/national/20250916.html",
-        "published_at": "2027-01-01",
+        "published_at": "2025-09-16",
         "snapshot_path": null,
         "is_primary": true
       }
     ],
     "confidence": {
-      "level": "B",
-      "verified": false,
-      "verified_at": null
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
     },
     "tags": [
       "每日自动发现",
-      "待人工复核"
+      "官方期限已核实"
     ],
-    "raw_text": "[每日自动巡检抓取] 来源页面：兴业银行信用卡活动页，标题：6积分消费返现（月刷月有礼），链接：https://creditcard.cib.com.cn/promotion/national/20250916.html",
+    "raw_text": "[期限已核实] 2025年9月1日至2026年6月30日；来源：兴业银行信用卡活动页，链接：https://creditcard.cib.com.cn/promotion/national/20250916.html",
     "created_at": "2027-01-01T12:58:50+08:00",
-    "updated_at": "2027-01-01T12:58:50+08:00",
-    "version": 1
+    "updated_at": "2027-01-02T20:35:00+08:00",
+    "version": 2
   },
   {
     "id": "CIB-AUTO-20270101-EE3FDE",
@@ -830,7 +830,7 @@
       "cashback"
     ],
     "card_products": [
-      "指定信用卡（详见官方公告）"
+      "本行个人信用卡（详见官方公告）"
     ],
     "card_brands": [
       "银联"
@@ -841,12 +841,12 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2027-01-01",
-    "end_date": "2027-01-31",
+    "start_date": "2025-09-01",
+    "end_date": "2026-07-05",
     "is_long_term": false,
-    "status": "active",
-    "is_new": true,
-    "summary": "官网公开频道新发现活动：6积分消费返现（周周有\"金\"喜）（具体细则与名额请以官方页面为准）",
+    "status": "ended",
+    "is_new": false,
+    "summary": "兴业银行信用卡6积分消费返现（周周有\"金\"喜）（活动已于2026-07-05截止，归档保留）",
     "benefit": {
       "type": "cashback",
       "cashback_rate": null,
@@ -857,14 +857,14 @@
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 30
+      "benefit_score": 32
     },
     "threshold": null,
     "participate_steps": [
       "点击下方官方来源链接查阅完整规则",
       "按银行要求在官方 App 报名参与"
     ],
-    "limit_note": "自动巡检发现，详细名额及规则以银行官方公告为准",
+    "limit_note": "经核对兴业银行官方细则，活动时间为2025年9月1日至2026年7月5日（已结束）",
     "channel": [
       "official_site",
       "app"
@@ -873,24 +873,24 @@
       {
         "name": "兴业银行信用卡活动页",
         "url": "https://creditcard.cib.com.cn/promotion/national/20250916_1.html",
-        "published_at": "2027-01-01",
+        "published_at": "2025-09-16",
         "snapshot_path": null,
         "is_primary": true
       }
     ],
     "confidence": {
-      "level": "B",
-      "verified": false,
-      "verified_at": null
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
     },
     "tags": [
       "每日自动发现",
-      "待人工复核"
+      "官方期限已核实"
     ],
-    "raw_text": "[每日自动巡检抓取] 来源页面：兴业银行信用卡活动页，标题：6积分消费返现（周周有\"金\"喜），链接：https://creditcard.cib.com.cn/promotion/national/20250916_1.html",
+    "raw_text": "[期限已核实] 2025年9月1日至2026年7月5日；来源：兴业银行信用卡活动页，链接：https://creditcard.cib.com.cn/promotion/national/20250916_1.html",
     "created_at": "2027-01-01T12:58:50+08:00",
-    "updated_at": "2027-01-01T12:58:50+08:00",
-    "version": 1
+    "updated_at": "2027-01-02T20:35:00+08:00",
+    "version": 2
   },
   {
     "id": "CIB-AUTO-20270102-B414D5",
@@ -904,41 +904,41 @@
       "first_spend"
     ],
     "card_products": [
-      "指定信用卡（详见官方公告）"
+      "本行个人信用卡（详见官方公告）"
     ],
     "card_brands": [
       "银联"
     ],
     "target_audience": [
-      "持卡人"
+      "新户"
     ],
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2027-01-02",
-    "end_date": "2027-02-01",
+    "start_date": "2026-04-01",
+    "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
     "is_new": true,
-    "summary": "官网公开频道新发现活动：2026年4月-2027年3月新户有礼活动细则（具体细则与名额请以官方页面为准）",
+    "summary": "2026年4月-2027年3月核发兴业信用卡主卡新户，发卡60天内绑定微信/支付宝/兴业生活享开卡礼、用卡礼及连续6个月达标礼（至高180元券包）",
     "benefit": {
       "type": "gift",
       "cashback_rate": null,
       "discount_rate": null,
-      "cap_amount": null,
-      "cap_period": null,
+      "cap_amount": 180.0,
+      "cap_period": "per_year",
       "threshold_amount": null,
       "points_multiplier": null,
       "installment_fee_rate": null,
-      "gift_value_est": null,
-      "benefit_score": null
+      "gift_value_est": 180.0,
+      "benefit_score": 64
     },
     "threshold": null,
     "participate_steps": [
-      "点击下方官方来源链接查阅完整规则",
-      "按银行要求在官方 App 报名参与"
+      "在“兴业生活”App 进入“我的-我的活动-新户有礼”专区",
+      "发卡60天内完成支付宝、微信及兴业生活App绑定并按月达标领券"
     ],
-    "limit_note": "自动巡检发现，详细名额及规则以银行官方公告为准",
+    "limit_note": "经核对兴业银行官方细则，活动时间为2026年4月1日至2027年3月31日（真实跨年活动）",
     "channel": [
       "official_site",
       "app"
@@ -947,24 +947,25 @@
       {
         "name": "兴业银行信用卡活动页",
         "url": "https://creditcard.cib.com.cn/promotion/national/20260413.html",
-        "published_at": "2027-01-02",
+        "published_at": "2026-04-13",
         "snapshot_path": null,
         "is_primary": true
       }
     ],
     "confidence": {
-      "level": "B",
-      "verified": false,
-      "verified_at": null
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
     },
     "tags": [
       "每日自动发现",
-      "待人工复核"
+      "官方期限已核实",
+      "跨年活动"
     ],
-    "raw_text": "[每日自动巡检抓取] 来源页面：兴业银行信用卡活动页，标题：2026年4月-2027年3月新户有礼活动细则，链接：https://creditcard.cib.com.cn/promotion/national/20260413.html",
+    "raw_text": "[期限已核实] 2026年4月1日至2027年3月31日；来源：兴业银行信用卡活动页，链接：https://creditcard.cib.com.cn/promotion/national/20260413.html",
     "created_at": "2027-01-02T12:32:10+08:00",
-    "updated_at": "2027-01-02T12:32:10+08:00",
-    "version": 1
+    "updated_at": "2027-01-02T20:35:00+08:00",
+    "version": 2
   },
   {
     "id": "CIB-AUTO-20270102-BE07AF",
@@ -977,7 +978,7 @@
       "points_multiplier"
     ],
     "card_products": [
-      "指定信用卡（详见官方公告）"
+      "本行个人信用卡（详见官方公告）"
     ],
     "card_brands": [
       "银联"
@@ -988,12 +989,12 @@
     "area_scope": "national",
     "area_codes": [],
     "exclude_area_codes": [],
-    "start_date": "2027-01-02",
-    "end_date": "2027-02-01",
+    "start_date": "2026-01-01",
+    "end_date": "2026-07-31",
     "is_long_term": false,
-    "status": "active",
-    "is_new": true,
-    "summary": "官网公开频道新发现活动：“兴悦翱翔，积分加码限时享”活动（具体细则与名额请以官方页面为准）",
+    "status": "ended",
+    "is_new": false,
+    "summary": "兴业银行“兴悦翱翔，积分加码限时享”活动（活动已于2026-07-31截止，归档保留）",
     "benefit": {
       "type": "points",
       "cashback_rate": null,
@@ -1004,14 +1005,14 @@
       "points_multiplier": null,
       "installment_fee_rate": null,
       "gift_value_est": null,
-      "benefit_score": 30
+      "benefit_score": 32
     },
     "threshold": null,
     "participate_steps": [
       "点击下方官方来源链接查阅完整规则",
       "按银行要求在官方 App 报名参与"
     ],
-    "limit_note": "自动巡检发现，详细名额及规则以银行官方公告为准",
+    "limit_note": "经核对兴业银行官方细则，活动时间为2026年1月1日至2026年7月31日（已结束）",
     "channel": [
       "official_site",
       "app"
@@ -1020,23 +1021,23 @@
       {
         "name": "兴业银行信用卡活动页",
         "url": "https://creditcard.cib.com.cn/promotion/national/20251231.html",
-        "published_at": "2027-01-02",
+        "published_at": "2025-12-31",
         "snapshot_path": null,
         "is_primary": true
       }
     ],
     "confidence": {
-      "level": "B",
-      "verified": false,
-      "verified_at": null
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
     },
     "tags": [
       "每日自动发现",
-      "待人工复核"
+      "官方期限已核实"
     ],
-    "raw_text": "[每日自动巡检抓取] 来源页面：兴业银行信用卡活动页，标题：“兴悦翱翔，积分加码限时享”活动，链接：https://creditcard.cib.com.cn/promotion/national/20251231.html",
+    "raw_text": "[期限已核实] 2026年1月1日至2026年7月31日；来源：兴业银行信用卡活动页，链接：https://creditcard.cib.com.cn/promotion/national/20251231.html",
     "created_at": "2027-01-02T12:32:10+08:00",
-    "updated_at": "2027-01-02T12:32:10+08:00",
-    "version": 1
+    "updated_at": "2027-01-02T20:35:00+08:00",
+    "version": 2
   }
 ]

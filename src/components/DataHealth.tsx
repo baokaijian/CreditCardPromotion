@@ -198,10 +198,10 @@ export const DataHealth: React.FC<DataHealthProps> = ({
       <section className="rounded-[18px] bg-bg dark:bg-[#1C1C1E] border border-black/[0.06] dark:border-white/10 shadow-apple dark:shadow-apple-dark p-5">
         <div className="mb-4">
           <h2 className="text-sm font-semibold text-ink dark:text-[#F5F5F7]">
-            每日定时任务执行记录（自动更新新活动 · 下线过期活动）
+            每日定时任务执行记录（自动更新新活动 · 核验真实期限 · 下线过期活动）
           </h2>
           <p className="text-xs text-faint mt-0.5">
-            GitHub Actions 每日北京时间 08:00 自动执行 scripts/daily_sync.py，巡检官网公开活动并将已过期活动自动切换为下线状态
+            GitHub Actions 每日北京时间 08:00 自动执行 scripts/daily_sync.py：抓取详情页提取真实活动期限，过期活动直接跳过/自动下线，日期未核实的活动隔离至待复核区（当前待复核 {manifest?.pending_review_count ?? 0} 条），不进入有效推荐
           </p>
         </div>
 
@@ -214,7 +214,9 @@ export const DataHealth: React.FC<DataHealthProps> = ({
                 <tr className="border-b border-black/[0.06] dark:border-white/10 text-[11px] text-faint">
                   <th className="py-2.5 pr-4">执行时间（北京时间）</th>
                   <th className="py-2.5 px-3 text-right">巡检来源（可达/总数）</th>
-                  <th className="py-2.5 px-3 text-right">新增活动数</th>
+                  <th className="py-2.5 px-3 text-right">新增有效活动</th>
+                  <th className="py-2.5 px-3 text-right">转入待复核</th>
+                  <th className="py-2.5 px-3 text-right">拦截过期</th>
                   <th className="py-2.5 px-3 text-right">本次下线过期</th>
                   <th className="py-2.5 pl-3 text-right">累计已下线归档</th>
                 </tr>
@@ -230,6 +232,12 @@ export const DataHealth: React.FC<DataHealthProps> = ({
                     </td>
                     <td className="py-2.5 px-3 text-right num font-semibold text-accent">
                       +{log.newly_added_ids.length}
+                    </td>
+                    <td className="py-2.5 px-3 text-right num text-muted">
+                      {log.pending_review_added_count ?? 0}
+                    </td>
+                    <td className="py-2.5 px-3 text-right num text-muted">
+                      {log.expired_skipped_count ?? 0}
                     </td>
                     <td className="py-2.5 px-3 text-right num text-muted">
                       {log.newly_offline_ids.length}

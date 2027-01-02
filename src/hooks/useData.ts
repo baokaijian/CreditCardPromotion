@@ -33,12 +33,14 @@ async function fetchJson<T>(url: string): Promise<T> {
   return (await res.json()) as T;
 }
 
-function refreshLiveStatus<T extends { start_date: string; end_date: string; is_long_term: boolean; status: Activity['status'] }>(
-  item: T
-): T {
+function refreshLiveStatus<
+  T extends { start_date: string; end_date: string; is_long_term: boolean; status: Activity['status']; is_new?: boolean },
+>(item: T): T {
   const effectiveEnd = item.is_long_term ? '2099-12-31' : item.end_date;
   const liveStatus = deriveStatus(item.start_date, effectiveEnd);
-  return liveStatus === item.status ? item : { ...item, status: liveStatus };
+  const liveIsNew = liveStatus === 'ended' ? false : item.is_new;
+  if (liveStatus === item.status && liveIsNew === item.is_new) return item;
+  return { ...item, status: liveStatus, is_new: liveIsNew };
 }
 
 export async function loadBankShard(issuerCode: string): Promise<Activity[]> {

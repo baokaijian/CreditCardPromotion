@@ -161,6 +161,9 @@ export interface DailySyncRecord {
   checked_sources: number;
   reachable_sources: number;
   auto_discovered_count?: number;
+  pending_review_added_count?: number;
+  pending_review_count?: number;
+  expired_skipped_count?: number;
 }
 
 export interface DataManifest {
@@ -172,6 +175,7 @@ export interface DataManifest {
   active_activities: number;
   new_activities_count?: number;
   offline_activities_count?: number;
+  pending_review_count?: number;
   duplicates_merged: number;
   shards: string[];
   coverage: {
@@ -537,6 +541,9 @@ export const DailySyncRecordSchema = z.object({
   checked_sources: z.number(),
   reachable_sources: z.number(),
   auto_discovered_count: z.number().optional(),
+  pending_review_added_count: z.number().optional(),
+  pending_review_count: z.number().optional(),
+  expired_skipped_count: z.number().optional(),
 });
 
 export const ManifestSchema = z.object({
@@ -548,6 +555,7 @@ export const ManifestSchema = z.object({
   active_activities: z.number(),
   new_activities_count: z.number().optional(),
   offline_activities_count: z.number().optional(),
+  pending_review_count: z.number().optional(),
   duplicates_merged: z.number(),
   shards: z.array(z.string()),
   coverage: z.object({

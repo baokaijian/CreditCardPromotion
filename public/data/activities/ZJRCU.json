@@ -109,7 +109,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "绑定云闪付享中国银联浙江分公司红火计划商户满减及跨年/年货节消费券叠加立减",
     "benefit": {
       "type": "discount",

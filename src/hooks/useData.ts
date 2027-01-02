@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { z } from 'zod';
+import { deriveStatus } from '../lib/status';
 import {
   Activity,
   ActivityIndexItem,
@@ -32,12 +33,20 @@ async function fetchJson<T>(url: string): Promise<T> {
   return (await res.json()) as T;
 }
 
+function refreshLiveStatus<T extends { start_date: string; end_date: string; is_long_term: boolean; status: Activity['status'] }>(
+  item: T
+): T {
+  const effectiveEnd = item.is_long_term ? '2099-12-31' : item.end_date;
+  const liveStatus = deriveStatus(item.start_date, effectiveEnd);
+  return liveStatus === item.status ? item : { ...item, status: liveStatus };
+}
+
 export async function loadBankShard(issuerCode: string): Promise<Activity[]> {
   const cached = shardCache.get(issuerCode);
   if (cached) return cached;
 
   const raw = await fetchJson<unknown>(`./data/activities/${encodeURIComponent(issuerCode)}.json`);
-  const parsed = z.array(ActivitySchema).parse(raw);
+  const parsed = z.array(ActivitySchema).parse(raw).map(refreshLiveStatus);
   shardCache.set(issuerCode, parsed);
   return parsed;
 }
@@ -90,7 +99,7 @@ export function useData(): UseDataResult {
         ]);
 
         const parsedManifest = ManifestSchema.parse(rawManifest);
-        const parsedIndex = z.array(ActivityIndexItemSchema).parse(rawIndex);
+        const parsedIndex = z.array(ActivityIndexItemSchema).parse(rawIndex).map(refreshLiveStatus);
         const parsedBanks = z.array(BankSchema).parse(rawBanks);
         const parsedSyncLog = z.array(DailySyncRecordSchema).catch([]).parse(rawSyncLog);
 
@@ -120,7 +129,7 @@ export function useData(): UseDataResult {
           if (rawCached) {
             const cached = JSON.parse(rawCached) as CachedPayload;
             setManifest(ManifestSchema.parse(cached.manifest));
-            setActivities(z.array(ActivityIndexItemSchema).parse(cached.index));
+            setActivities(z.array(ActivityIndexItemSchema).parse(cached.index).map(refreshLiveStatus));
             setBanks(z.array(BankSchema).parse(cached.banks));
             setSyncLog(z.array(DailySyncRecordSchema).catch([]).parse(cached.syncLog ?? []));
             setFromCache(true);

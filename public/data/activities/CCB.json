@@ -30,8 +30,8 @@
     "start_date": "2026-07-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
-    "is_new": true,
+    "status": "ended",
+    "is_new": false,
     "summary": "建行手机银行报名后境外线下超额消费享至高8%返现，指定银联卡叠加1%~2%返现",
     "benefit": {
       "type": "cashback",
@@ -233,6 +233,87 @@
     "raw_text": "建行北京分行推出龙卡信用卡消费达标享至高366元立减金及新客一元购微信立减金活动。",
     "created_at": "2026-11-05T10:00:00+08:00",
     "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "CCB-2027-001",
+    "issuer_code": "CCB",
+    "issuer_name": "中国建设银行",
+    "issuer_tier": "T1",
+    "title": "2027年Q1龙卡信用卡境外消费至高8%返现",
+    "title_raw": "中国建设银行2027年第一季度境外消费返现活动",
+    "activity_types": [
+      "cashback",
+      "overseas"
+    ],
+    "card_products": [
+      "龙卡银联/Visa/万事达信用卡",
+      "家庭挚爱",
+      "正青春"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard"
+    ],
+    "target_audience": [
+      "跨境",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "建行手机银行报名后境外线下消费超额部分享至高8%返现，指定银联卡叠加1%~2%返现",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 8.0,
+      "discount_rate": null,
+      "cap_amount": 600.0,
+      "cap_period": "per_month",
+      "threshold_amount": 500.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 80
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录中国建设银行手机银行App搜索境外返现完成2027年Q1报名",
+      "持指定卡组织龙卡在境外线下消费",
+      "超额部分享至高8%返现"
+    ],
+    "limit_note": "活动按月度奖池先到先得，具体参与卡种与达标额以建行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "建设银行信用卡官网",
+        "url": "https://creditcard.ccb.com/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "2027新上线",
+      "境外返现",
+      "高返现"
+    ],
+    "raw_text": "2027年第一季度持卡人通过建行手机银行APP报名，指定卡组织境外线下消费享至高8%返现。",
+    "created_at": "2027-01-02T09:10:00+08:00",
+    "updated_at": "2027-01-02T10:00:00+08:00",
     "version": 1
   }
 ]

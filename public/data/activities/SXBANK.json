@@ -29,7 +29,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "配合绍兴越城区“越惠暖冬”消费季，绑卡消费可叠加地方汽车与通用惠民满减补贴",
     "benefit": {
       "type": "discount",

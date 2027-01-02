@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ColumnDef,
   VisibilityState,
@@ -66,6 +66,25 @@ export const ActivityTable: React.FC<ActivityTableProps> = ({
 
   const [columnVisibility, setColumnVisibility] = useState<VisibilityState>({});
   const [colMenuOpen, setColMenuOpen] = useState(false);
+  const colMenuRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!colMenuOpen) return;
+    const onMouseDown = (e: MouseEvent) => {
+      if (colMenuRef.current && !colMenuRef.current.contains(e.target as Node)) {
+        setColMenuOpen(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setColMenuOpen(false);
+    };
+    document.addEventListener('mousedown', onMouseDown);
+    document.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.removeEventListener('mousedown', onMouseDown);
+      document.removeEventListener('keydown', onKeyDown);
+    };
+  }, [colMenuOpen]);
 
   const bankMap = useMemo(() => new Map(banks.map((b) => [b.code, b])), [banks]);
 
@@ -295,7 +314,7 @@ export const ActivityTable: React.FC<ActivityTableProps> = ({
           </label>
 
           {/* Column Visibility Config */}
-          <div className="relative hidden md:block">
+          <div ref={colMenuRef} className="relative hidden md:block">
             <button
               type="button"
               onClick={() => setColMenuOpen((v) => !v)}

@@ -1,5 +1,29 @@
 [
   {
+    "last_run_at": "2027-01-02T12:51:19+08:00",
+    "newly_added_ids": [
+      "ABC-2027-001",
+      "CCB-2027-001",
+      "CIB-2027-001",
+      "HFBANK-2027-001",
+      "HXBBANK-2027-001",
+      "ICBC-2027-001"
+    ],
+    "newly_offline_ids": [
+      "ABC-2026-002",
+      "CCB-2026-001",
+      "CIB-2026-001",
+      "HFBANK-2026-001",
+      "HXBBANK-2026-001",
+      "HXBBANK-2026-002",
+      "ICBC-2026-001"
+    ],
+    "total_offline_count": 10,
+    "checked_sources": 0,
+    "reachable_sources": 0,
+    "auto_discovered_count": 0
+  },
+  {
     "last_run_at": "2026-12-24T16:26:22+08:00",
     "newly_added_ids": [
       "ABC-2026-001",

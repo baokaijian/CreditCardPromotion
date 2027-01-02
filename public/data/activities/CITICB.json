@@ -28,7 +28,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "覆盖笔笔返、高额返、机酒返、留学返四大场景，最高30%返现，每户月封顶300美元",
     "benefit": {
       "type": "cashback",

@@ -1,411 +1,21 @@
+import { BankCardCatalogItem, CURATED_BANK_CARDS } from '../data/bankCardsCatalog';
 import {
   ActivityIndexItem,
   USER_CARD_LEVEL_LABELS,
+  USER_CARD_LEVEL_ORDER,
   UserCard,
   UserCardLevel,
 } from '../types/activity';
 
-export interface BankCardCatalogItem {
-  id: string;
-  bankCode: string;
-  name: string;
-  level: UserCardLevel;
-  brands: string[];
-  aliases?: string[];
-}
+export type { BankCardCatalogItem };
 
-/**
- * 主流银行旗舰与常见信用卡标准目录（用于精准下拉选择与活动匹配）
- * 未在静态目录中列出的银行卡片，会自动从该行真实活动中的 card_products 合并补齐。
- */
-const CURATED_BANK_CARDS: BankCardCatalogItem[] = [
-  // 招商银行 CMB
-  {
-    id: 'CMB-CENTURION-BLACK',
-    bankCode: 'CMB',
-    name: '百夫长黑金卡',
-    level: 'diamond',
-    brands: ['AMEX'],
-    aliases: ['百夫长', '美国运通百夫长黑金', '黑金卡'],
-  },
-  {
-    id: 'CMB-CENTURION-PLAT',
-    bankCode: 'CMB',
-    name: '百夫长白金卡',
-    level: 'platinum',
-    brands: ['AMEX'],
-    aliases: ['百夫长', '美国运通百夫长白金', '招行百夫长'],
-  },
-  {
-    id: 'CMB-CLASSIC-PLAT',
-    bankCode: 'CMB',
-    name: '经典白金卡',
-    level: 'platinum',
-    brands: ['银联', 'Visa'],
-    aliases: ['经典白'],
-  },
-  {
-    id: 'CMB-DIAMOND',
-    bankCode: 'CMB',
-    name: '钻石信用卡',
-    level: 'diamond',
-    brands: ['银联'],
-    aliases: ['钻石卡'],
-  },
-  {
-    id: 'CMB-INFINITE',
-    bankCode: 'CMB',
-    name: '无限卡',
-    level: 'diamond',
-    brands: ['Visa'],
-  },
-  {
-    id: 'CMB-FREE-LIFE-PLAT',
-    bankCode: 'CMB',
-    name: '自由人生白金卡',
-    level: 'platinum',
-    brands: ['银联'],
-  },
-  {
-    id: 'CMB-ALL-CURRENCY-PLAT',
-    bankCode: 'CMB',
-    name: '全币种国际白金卡',
-    level: 'platinum',
-    brands: ['Visa', 'Mastercard'],
-  },
-  {
-    id: 'CMB-STANDARD',
-    bankCode: 'CMB',
-    name: '招商银行标准/普金信用卡',
-    level: 'standard',
-    brands: ['银联'],
-    aliases: ['招商银行个人信用卡'],
-  },
-
-  // 中国工商银行 ICBC
-  {
-    id: 'ICBC-GLOBAL-PLUS',
-    bankCode: 'ICBC',
-    name: '工银环球旅行Plus信用卡',
-    level: 'platinum',
-    brands: ['Visa', 'Mastercard'],
-  },
-  {
-    id: 'ICBC-STUDY',
-    bankCode: 'ICBC',
-    name: '工银留学信用卡',
-    level: 'cobrand',
-    brands: ['Visa', 'Mastercard'],
-  },
-  {
-    id: 'ICBC-STANDARD',
-    bankCode: 'ICBC',
-    name: '工行个人标准/普金信用卡',
-    level: 'standard',
-    brands: ['银联'],
-    aliases: ['工行个人信用卡'],
-  },
-
-  // 中国农业银行 ABC
-  {
-    id: 'ABC-JINGCUI-PLAT',
-    bankCode: 'ABC',
-    name: '农行精粹白金卡',
-    level: 'platinum',
-    brands: ['银联'],
-  },
-  {
-    id: 'ABC-STANDARD',
-    bankCode: 'ABC',
-    name: '农行个人标准/普金信用卡',
-    level: 'standard',
-    brands: ['银联'],
-    aliases: ['农行个人信用卡'],
-  },
-
-  // 中国银行 BOC
-  {
-    id: 'BOC-MULTI-CURRENCY',
-    bankCode: 'BOC',
-    name: '中行多币种/全币种国际芯片卡',
-    level: 'platinum',
-    brands: ['Visa', 'Mastercard', '银联'],
-  },
-  {
-    id: 'BOC-STANDARD',
-    bankCode: 'BOC',
-    name: '中行个人标准/普金信用卡',
-    level: 'standard',
-    brands: ['银联'],
-  },
-
-  // 中国建设银行 CCB
-  {
-    id: 'CCB-FAMILY-PLAT',
-    bankCode: 'CCB',
-    name: '龙卡家庭挚爱白金卡',
-    level: 'platinum',
-    brands: ['银联'],
-    aliases: ['家庭挚爱'],
-  },
-  {
-    id: 'CCB-MUSE-GLOBAL',
-    bankCode: 'CCB',
-    name: '龙卡Visa/万事达境外信用卡',
-    level: 'platinum',
-    brands: ['Visa', 'Mastercard'],
-  },
-  {
-    id: 'CCB-STANDARD',
-    bankCode: 'CCB',
-    name: '建行龙卡标准信用卡',
-    level: 'standard',
-    brands: ['银联'],
-    aliases: ['建行龙卡信用卡'],
-  },
-
-  // 交通银行 BANKCOMM
-  {
-    id: 'BCM-PLAT',
-    bankCode: 'BANKCOMM',
-    name: '交行银联白金卡（白麒麟等）',
-    level: 'platinum',
-    brands: ['银联'],
-  },
-  {
-    id: 'BCM-STANDARD',
-    bankCode: 'BANKCOMM',
-    name: '交通银行个人标准信用卡',
-    level: 'standard',
-    brands: ['银联'],
-  },
-
-  // 浦发银行 SPDB
-  {
-    id: 'SPDB-CAR-UP',
-    bankCode: 'SPDB',
-    name: '浦发银联车主信用卡',
-    level: 'car_owner',
-    brands: ['银联'],
-  },
-  {
-    id: 'SPDB-MC',
-    bankCode: 'SPDB',
-    name: '浦发万事达信用卡',
-    level: 'platinum',
-    brands: ['Mastercard'],
-  },
-  {
-    id: 'SPDB-AE-PLAT',
-    bankCode: 'SPDB',
-    name: '浦发美国运通白金卡（AE白）',
-    level: 'platinum',
-    brands: ['AMEX'],
-  },
-
-  // 中信银行 CITICB
-  {
-    id: 'CITIC-VISA',
-    bankCode: 'CITICB',
-    name: '中信银行Visa信用卡',
-    level: 'platinum',
-    brands: ['Visa'],
-  },
-  {
-    id: 'CITIC-STANDARD',
-    bankCode: 'CITICB',
-    name: '中信银行个人标准信用卡',
-    level: 'standard',
-    brands: ['银联'],
-  },
-
-  // 光大银行 CEBBANK
-  {
-    id: 'CEB-VISA-FU',
-    bankCode: 'CEBBANK',
-    name: '光大Visa福主题信用卡',
-    level: 'cobrand',
-    brands: ['Visa'],
-  },
-  {
-    id: 'CEB-STANDARD',
-    bankCode: 'CEBBANK',
-    name: '光大银行个人信用卡',
-    level: 'standard',
-    brands: ['银联'],
-  },
-
-  // 华夏银行 HXBBANK
-  {
-    id: 'HXB-SAFARI',
-    bankCode: 'HXBBANK',
-    name: '华夏美国运通Safari卡',
-    level: 'platinum',
-    brands: ['AMEX', '银联'],
-  },
-  {
-    id: 'HXB-STANDARD',
-    bankCode: 'HXBBANK',
-    name: '华夏银行个人信用卡',
-    level: 'standard',
-    brands: ['银联'],
-  },
-
-  // 民生银行 CMBC
-  {
-    id: 'CMBC-SAMS',
-    bankCode: 'CMBC',
-    name: '民生山姆联名信用卡',
-    level: 'cobrand',
-    brands: ['银联'],
-  },
-  {
-    id: 'CMBC-MC-VISA',
-    bankCode: 'CMBC',
-    name: '民生万事达/Visa跨境信用卡',
-    level: 'platinum',
-    brands: ['Mastercard', 'Visa'],
-  },
-  {
-    id: 'CMBC-STANDARD',
-    bankCode: 'CMBC',
-    name: '民生银行个人标准信用卡',
-    level: 'standard',
-    brands: ['银联'],
-  },
-
-  // 广发银行 CGB
-  {
-    id: 'CGB-HUAWEI',
-    bankCode: 'CGB',
-    name: '广发Huawei Card信用卡',
-    level: 'cobrand',
-    brands: ['银联'],
-  },
-  {
-    id: 'CGB-U-PLAT',
-    bankCode: 'CGB',
-    name: '广发U选白金畅享版 / 金卡',
-    level: 'platinum',
-    brands: ['银联'],
-  },
-
-  // 平安银行 PAB
-  {
-    id: 'PAB-CENTURION',
-    bankCode: 'PAB',
-    name: '平安美国运通百夫长白金卡',
-    level: 'platinum',
-    brands: ['AMEX'],
-    aliases: ['百夫长', '平安百夫长'],
-  },
-  {
-    id: 'PAB-YUEXIANG-AI',
-    bankCode: 'PAB',
-    name: '平安悦享白金卡AI生活版',
-    level: 'platinum',
-    brands: ['银联'],
-  },
-  {
-    id: 'PAB-CAR',
-    bankCode: 'PAB',
-    name: '平安好车主信用卡',
-    level: 'car_owner',
-    brands: ['银联'],
-  },
-  {
-    id: 'PAB-STANDARD',
-    bankCode: 'PAB',
-    name: '平安银行个人标准信用卡',
-    level: 'standard',
-    brands: ['银联'],
-  },
-
-  // 兴业银行 CIB
-  {
-    id: 'CIB-XINGYOU-PLAT',
-    bankCode: 'CIB',
-    name: '兴业行悠白金卡 / 银联双标卡',
-    level: 'platinum',
-    brands: ['银联'],
-  },
-  {
-    id: 'CIB-STANDARD',
-    bankCode: 'CIB',
-    name: '兴业银行个人信用卡主卡',
-    level: 'standard',
-    brands: ['银联'],
-  },
-
-  // 浙商银行 CZBANK
-  {
-    id: 'CZB-HONGLI',
-    bankCode: 'CZBANK',
-    name: '浙商红利信用卡',
-    level: 'cobrand',
-    brands: ['银联'],
-    aliases: ['红利卡'],
-  },
-  {
-    id: 'CZB-ZJ-TOURISM',
-    bankCode: 'CZBANK',
-    name: '诗画浙江文旅联名信用卡',
-    level: 'cobrand',
-    brands: ['银联'],
-  },
-  {
-    id: 'CZB-STANDARD',
-    bankCode: 'CZBANK',
-    name: '浙商银行个人标准/白金信用卡',
-    level: 'standard',
-    brands: ['银联'],
-  },
-
-  // 浙江农商联合银行 ZJRCU
-  {
-    id: 'ZJRCU-FENGSHOU',
-    bankCode: 'ZJRCU',
-    name: '丰收信用卡',
-    level: 'standard',
-    brands: ['银联'],
-  },
-
-  // 杭州银行 HZBANK
-  {
-    id: 'HZB-CAR-AMEX',
-    bankCode: 'HZBANK',
-    name: '杭州银行车主卡 / 美国运通联名卡',
-    level: 'car_owner',
-    brands: ['银联', 'AMEX'],
-  },
-  {
-    id: 'HZB-STANDARD',
-    bankCode: 'HZBANK',
-    name: '杭州银行个人标准/白金信用卡',
-    level: 'standard',
-    brands: ['银联'],
-  },
-
-  // 宁波银行 NBCB
-  {
-    id: 'NBCB-AMEX-RED',
-    bankCode: 'NBCB',
-    name: '美国运通耀红卡 / 悦蓝卡',
-    level: 'cobrand',
-    brands: ['AMEX', '银联'],
-  },
-  {
-    id: 'NBCB-ELITE-PLAT',
-    bankCode: 'NBCB',
-    name: '宁波银行菁英白金卡',
-    level: 'platinum',
-    brands: ['银联', 'Visa'],
-  },
-];
-
-const VIP_HIGH_KEYWORDS = ['钻石', '无限', '黑金', '百夫长', '私行', '卓越理财'];
-const PLATINUM_KEYWORDS = ['白金', '经典白', '自由人生', '行悠白', '悦享白', '菁英白', 'Safari', '臻程'];
-const CAR_KEYWORDS = ['车主', '乐驾', '汽车卡', '好车主'];
+const VIP_HIGH_KEYWORDS = ['钻石', '无限', '黑金', '百夫长', '私行', '卓越理财', '超白金', '大山白'];
+const PLATINUM_KEYWORDS = ['白金', '经典白', '自由人生', '行悠白', '悦享白', '菁英白', 'Safari', '臻程', '精粹白', '白麒麟', 'AE白', '鼎致'];
+const CAR_KEYWORDS = ['车主', '乐驾', '汽车卡', '好车主', '爱车', '车车', '奕驾', '爱驾'];
+const TRAVEL_KEYWORDS = ['国航', '东航', '南航', '海航', '厦航', '航司', '酒店', '万豪', 'IHG', '香格里拉', '携程', '商旅', '文旅'];
+const OVERSEAS_KEYWORDS = ['全币种', '多币种', '留学', '环球', '跨境', '卓隽', 'MUSE', '海淘'];
+const YOUTH_KEYWORDS = ['青春', '年轻', '校园', 'YOUNG', '女性', '女人花', '真情', '妈妈', '蜜卡', '颜卡', '星座'];
+const OFFICIAL_KEYWORDS = ['公务卡'];
 const COBRAND_SPECIFIC_KEYWORDS = [
   '山姆',
   'Huawei Card',
@@ -451,24 +61,45 @@ export interface ActivityCardMatch {
 }
 
 function inferLevelFromProduct(product: string): UserCardLevel {
+  if (OFFICIAL_KEYWORDS.some((k) => product.includes(k))) return 'official';
   if (CAR_KEYWORDS.some((k) => product.includes(k))) return 'car_owner';
   if (VIP_HIGH_KEYWORDS.some((k) => product.includes(k))) return 'diamond';
+  if (OVERSEAS_KEYWORDS.some((k) => product.includes(k))) return 'overseas';
+  if (TRAVEL_KEYWORDS.some((k) => product.includes(k))) return 'travel';
   if (PLATINUM_KEYWORDS.some((k) => product.includes(k))) return 'platinum';
+  if (YOUTH_KEYWORDS.some((k) => product.includes(k))) return 'youth';
   if (COBRAND_SPECIFIC_KEYWORDS.some((k) => product.includes(k))) return 'cobrand';
   return 'standard';
 }
 
+const DEFAULT_FALLBACK_CARDS_BY_LEVEL: Record<UserCardLevel, { suffix: string; brands: string[] }> = {
+  diamond: { suffix: '钻石 / 无限 / 黑金高端卡', brands: ['银联', 'Visa'] },
+  platinum: { suffix: '白金信用卡', brands: ['银联'] },
+  travel: { suffix: '商旅 / 航司 / 酒店联名卡', brands: ['银联'] },
+  overseas: { suffix: '境外 / 全币种 / 留学卡', brands: ['Visa', 'Mastercard'] },
+  car_owner: { suffix: '车主信用卡', brands: ['银联'] },
+  cobrand: { suffix: '电商 / 商超 / 文旅联名卡', brands: ['银联'] },
+  youth: { suffix: '年轻 / 校园 / 女性主题卡', brands: ['银联'] },
+  standard: { suffix: '标准 / 普金信用卡', brands: ['银联'] },
+  official: { suffix: '公务卡', brands: ['银联'] },
+  new_user: { suffix: '新户首卡 / 拟申办信用卡', brands: ['银联'] },
+};
+
 /**
- * 获取某家银行的完整可选卡种列表（合并标准旗舰卡目录 + 该行真实活动中的具体卡种），
- * 供「添加银行卡」下拉选择，确保所选卡片与活动精准匹配。
+ * 获取某家银行的完整可选卡种列表：
+ * 1. 包含该行所有精选旗舰卡（CURATED_BANK_CARDS）
+ * 2. 动态合并该行真实活动中出现的具体卡种
+ * 3. 自动补齐全部 10 类标准卡型（确保每家银行下拉菜单都覆盖全部卡类型，不再需要用户手动输入！）
  */
 export function getBankCardCatalog(
   bankCode: string,
   activities: ActivityIndexItem[],
+  bankShortName?: string,
   filterLevel?: UserCardLevel | 'all'
 ): BankCardCatalogItem[] {
   const result: BankCardCatalogItem[] = [];
   const seenNames = new Set<string>();
+  const prefix = bankShortName ? `${bankShortName}` : '本行';
 
   for (const item of CURATED_BANK_CARDS) {
     if (item.bankCode !== bankCode) continue;
@@ -476,7 +107,7 @@ export function getBankCardCatalog(
     seenNames.add(item.name.toLowerCase());
   }
 
-  // Dynamically merge any card products found in this bank's real activities
+  // Merge card products appearing in real activities
   for (const act of activities) {
     if (act.issuer_code !== bankCode) continue;
     for (const rawProduct of act.card_products) {
@@ -505,28 +136,32 @@ export function getBankCardCatalog(
     }
   }
 
-  // Always guarantee at least a bank-wide general card option
-  if (result.length === 0) {
-    result.push({
-      id: `${bankCode}-GENERAL`,
-      bankCode,
-      name: '本行个人标准信用卡（通用）',
-      level: 'standard',
-      brands: ['银联'],
-    });
+  // Ensure EVERY bank dropdown covers ALL 10 card types!
+  for (const lvl of USER_CARD_LEVEL_ORDER) {
+    if (!result.some((item) => item.level === lvl)) {
+      const def = DEFAULT_FALLBACK_CARDS_BY_LEVEL[lvl];
+      result.push({
+        id: `${bankCode}-GEN-${lvl.toUpperCase()}`,
+        bankCode,
+        name: `${prefix}${def.suffix}`,
+        level: lvl,
+        brands: def.brands,
+      });
+    }
   }
 
+  // Sort by standard level order
+  result.sort(
+    (a, b) => USER_CARD_LEVEL_ORDER.indexOf(a.level) - USER_CARD_LEVEL_ORDER.indexOf(b.level)
+  );
+
   if (filterLevel && filterLevel !== 'all') {
-    const filtered = result.filter((item) => item.level === filterLevel);
-    return filtered.length > 0 ? filtered : result;
+    return result.filter((item) => item.level === filterLevel);
   }
 
   return result;
 }
 
-/**
- * 判断活动是否显式限定了特定卡组织（例如“仅限Visa境外”“62开头银联”“万事达境外”）
- */
 function isBrandStrictlyRestricted(
   activity: Pick<ActivityIndexItem, 'title' | 'card_products' | 'card_brands'>
 ): boolean {
@@ -534,7 +169,6 @@ function isBrandStrictlyRestricted(
   if (BRAND_RESTRICTED_TITLE_PATTERNS.some(({ pattern }) => pattern.test(combined))) {
     return true;
   }
-  // 如果仅标注单一卡组织且非通用全行活动，则按卡组织严格匹配
   const hasGeneric = activity.card_products.some((p) =>
     GENERIC_PRODUCT_KEYWORDS.some((kw) => p.includes(kw))
   );
@@ -556,12 +190,11 @@ function isSingleCardEligible(
   const productsJoined = activity.card_products.join(' ');
   const userCardName = (card.cardName ?? '').trim().toLowerCase();
 
-  // 判断活动是否为“全行通用个人信用卡活动”（如周三5折、鲤迎新年、天天返现等）
   const hasGenericProduct =
     activity.card_products.length === 0 ||
     activity.card_products.some((p) => GENERIC_PRODUCT_KEYWORDS.some((kw) => p.includes(kw)));
 
-  // 2. 新户专属活动判定：若活动仅限新户，仅当用户标记“新户 / 拟申办”时匹配
+  // 2. 新户专属活动判定
   const isNewUserOnly =
     activity.target_audience.length > 0 &&
     activity.target_audience.every((t) => t === '新户');
@@ -569,10 +202,7 @@ function isSingleCardEligible(
     return { eligible: false };
   }
 
-  // 3. 卡组织匹配规则：
-  //    - 若活动属于「全行通用个人信用卡活动」且未显式限定单一卡组织（如招行周三5折、鲤迎新年），
-  //      则本行任意卡组织（含 AMEX 百夫长 / Visa / 银联 / Mastercard）均适配！
-  //    - 若活动显式限定了卡组织（如 Visa 境外返现、万事达境外、62 开头银联），须卡组织存在交集。
+  // 3. 卡组织匹配规则（全行通用活动向下兼容全部卡组织；显式限定卡组织时严格交集）
   const strictBrand = isBrandStrictlyRestricted(activity);
   if (activity.card_brands.length > 0 && card.cardBrands.length > 0) {
     const brandOverlap = activity.card_brands.some((b) => card.cardBrands.includes(b));
@@ -581,7 +211,7 @@ function isSingleCardEligible(
     }
   }
 
-  // 4. 用户标记“新户 / 拟申办”：适配新户礼及全行通用活动
+  // 4. 新户/拟申办
   if (card.cardLevel === 'new_user') {
     return {
       eligible: true,
@@ -589,12 +219,16 @@ function isSingleCardEligible(
     };
   }
 
-  // 5. 具体卡名精准命中（支持“百夫长”命中“百夫长黑金卡 / 平安美国运通百夫长白金卡”等）
+  // 5. 具体卡名精准命中（含百夫长等别名）
   const userIsCenturion = userCardName.includes('百夫长');
   if (userCardName.length >= 2) {
     const exactHit = activity.card_products.some((p) => {
       const lp = p.toLowerCase();
-      return lp.includes(userCardName) || userCardName.includes(lp) || (userIsCenturion && lp.includes('百夫长'));
+      return (
+        lp.includes(userCardName) ||
+        userCardName.includes(lp) ||
+        (userIsCenturion && lp.includes('百夫长'))
+      );
     });
     if (exactHit) {
       return {
@@ -604,7 +238,7 @@ function isSingleCardEligible(
     }
   }
 
-  // 6. 全行通用个人信用卡活动：该行普金/白金/钻石/黑金/百夫长/车主/联名卡全部向下兼容适配！
+  // 6. 全行通用个人信用卡活动：本行全部持卡类型向下兼容适配
   if (hasGenericProduct) {
     return {
       eligible: true,
@@ -612,12 +246,12 @@ function isSingleCardEligible(
     };
   }
 
-  // 7. 专属卡种 / 高端卡等级向下兼容匹配：
-  //    - 钻石/无限/黑金/百夫长 -> 兼容高端卡、白金卡及通用活动
-  //    - 白金卡（含百夫长白金） -> 兼容白金/高端礼遇活动及通用活动
+  // 7. 专属卡种 / 等级匹配（高端卡向下兼容白金与通用活动）
   const requiresTopVip = VIP_HIGH_KEYWORDS.some((kw) => productsJoined.includes(kw));
   const requiresPlatinum = PLATINUM_KEYWORDS.some((kw) => productsJoined.includes(kw));
   const requiresCar = CAR_KEYWORDS.some((kw) => productsJoined.includes(kw));
+  const requiresOverseas = OVERSEAS_KEYWORDS.some((kw) => productsJoined.includes(kw));
+  const requiresTravel = TRAVEL_KEYWORDS.some((kw) => productsJoined.includes(kw));
   const requiresCobrand = COBRAND_SPECIFIC_KEYWORDS.some((kw) => productsJoined.includes(kw));
 
   const userIsHighTier =
@@ -636,6 +270,20 @@ function isSingleCardEligible(
     return { eligible: false };
   }
 
+  if (requiresOverseas) {
+    if (card.cardLevel === 'overseas' || userIsHighTier) {
+      return { eligible: true, reason: '境外 / 跨境卡适配' };
+    }
+    return { eligible: false };
+  }
+
+  if (requiresTravel && !requiresTopVip && !requiresPlatinum) {
+    if (card.cardLevel === 'travel' || card.cardLevel === 'cobrand' || userIsHighTier) {
+      return { eligible: true, reason: '商旅 / 联名卡适配' };
+    }
+    return { eligible: false };
+  }
+
   if (requiresTopVip || requiresPlatinum) {
     if (userIsHighTier) {
       return {
@@ -647,7 +295,7 @@ function isSingleCardEligible(
   }
 
   if (requiresCobrand) {
-    if (card.cardLevel === 'cobrand') {
+    if (card.cardLevel === 'cobrand' || card.cardLevel === 'travel') {
       return { eligible: true, reason: '联名 / 主题卡适配' };
     }
     return { eligible: false };
@@ -659,9 +307,6 @@ function isSingleCardEligible(
   };
 }
 
-/**
- * 判断某活动是否适配用户的持卡清单
- */
 export function matchActivityToCards(
   activity: Pick<
     ActivityIndexItem,
@@ -687,9 +332,6 @@ export function matchActivityToCards(
   };
 }
 
-/**
- * 根据用户银行卡清单筛选出适合参加的活动列表
- */
 export function filterActivitiesByMyCards(
   list: ActivityIndexItem[],
   myCards: UserCard[]
@@ -705,9 +347,6 @@ export function filterActivitiesByMyCards(
   return results;
 }
 
-/**
- * 保留兼容函数：返回某家银行的推荐卡种名称列表
- */
 export function getSuggestedCardNames(
   bankCode: string,
   activities: ActivityIndexItem[]

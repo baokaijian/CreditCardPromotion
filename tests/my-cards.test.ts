@@ -1,10 +1,15 @@
 import { describe, expect, it } from 'vitest';
+import rawBanks from '../public/data/banks.json';
 import {
   filterActivitiesByMyCards,
   getBankCardCatalog,
   matchActivityToCards,
 } from '../src/lib/myCards';
-import { ActivityIndexItem, UserCard } from '../src/types/activity';
+import {
+  ActivityIndexItem,
+  USER_CARD_LEVEL_ORDER,
+  UserCard,
+} from '../src/types/activity';
 
 function makeAct(overrides: Partial<ActivityIndexItem>): ActivityIndexItem {
   return {
@@ -175,13 +180,25 @@ describe('myCards.ts 我的银行卡清单智能匹配与按卡目录', () => {
     expect(matched.map((m) => m.activity.id)).toEqual(['SPDB-CAR', 'ICBC-NEW']);
   });
 
-  it('getBankCardCatalog 按银行返回结构化卡种下拉列表（含招行百夫长与浙商红利卡）', () => {
-    const cmbCards = getBankCardCatalog('CMB', []);
+  it('getBankCardCatalog 按银行返回结构化卡种下拉列表，且全部 38 家活跃银行均覆盖所有 10 类卡型', () => {
+    const cmbCards = getBankCardCatalog('CMB', [], '招商银行');
     expect(cmbCards.some((c) => c.name.includes('百夫长黑金卡'))).toBe(true);
     expect(cmbCards.some((c) => c.name.includes('百夫长白金卡'))).toBe(true);
     expect(cmbCards.some((c) => c.name.includes('经典白金卡'))).toBe(true);
 
-    const czbCards = getBankCardCatalog('CZBANK', []);
+    const czbCards = getBankCardCatalog('CZBANK', [], '浙商银行');
     expect(czbCards.some((c) => c.name.includes('浙商红利信用卡'))).toBe(true);
+
+    const activeBanks = rawBanks.filter((b) => b.active);
+    expect(activeBanks.length).toBeGreaterThanOrEqual(38);
+    for (const bank of activeBanks) {
+      const catalog = getBankCardCatalog(bank.code, [], bank.short_name);
+      for (const lvl of USER_CARD_LEVEL_ORDER) {
+        expect(
+          catalog.some((c) => c.level === lvl),
+          `${bank.name} 缺少卡类型 ${lvl}`
+        ).toBe(true);
+      }
+    }
   });
 });

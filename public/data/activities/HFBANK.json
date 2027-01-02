@@ -26,7 +26,7 @@
     "start_date": "2026-01-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "summary": "2026年底前享终身免年费、微信支付宝1.5倍积分（额外月上限2000分）及循环利率9折",
     "benefit": {
@@ -153,6 +153,84 @@
     "raw_text": "恒丰官方持续推出周二1分钱骑行、周四电车充电满减、视频观影5折、加油满减及瑞幸咖啡立减。",
     "created_at": "2026-12-08T10:00:00+08:00",
     "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "HFBANK-2027-001",
+    "issuer_code": "HFBANK",
+    "issuer_name": "恒丰银行",
+    "issuer_tier": "T1",
+    "title": "2027年恒星金卡微信支付宝1.5倍积分及免年费续期",
+    "title_raw": "恒丰银行2027年恒星金卡积分加赠与年费优惠",
+    "activity_types": [
+      "points_multiplier",
+      "online",
+      "other_benefit"
+    ],
+    "card_products": [
+      "恒丰恒星金卡",
+      "恒丰银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "2027年恒星金卡续期享终身免年费与微信支付宝1.5倍积分（额外月上限2000分）",
+    "benefit": {
+      "type": "points",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": 0.0,
+      "points_multiplier": 1.5,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 42
+    },
+    "threshold": null,
+    "participate_steps": [
+      "持有恒丰恒星金卡绑定微信或支付宝支付",
+      "消费1元积1分并额外加赠0.5分（月额外上限2000分）",
+      "同步享免年费政策"
+    ],
+    "limit_note": "具体计积分商户范围以恒丰银行官网2027年最新公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "恒丰银行官网",
+        "url": "https://www.hfbank.com.cn/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "2027新上线",
+      "1.5倍积分",
+      "免年费"
+    ],
+    "raw_text": "2027年恒丰银行恒星金卡续期享免年费及微信/支付宝1.5倍积分奖励。",
+    "created_at": "2027-01-02T09:25:00+08:00",
+    "updated_at": "2027-01-02T10:00:00+08:00",
     "version": 1
   }
 ]

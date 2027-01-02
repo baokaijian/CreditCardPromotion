@@ -26,8 +26,8 @@
     "start_date": "2026-01-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
-    "is_new": true,
+    "status": "ended",
+    "is_new": false,
     "summary": "单笔消费满18元即可在兴业生活App刮0.18元~2026元随机刷卡金/满减券，月限30次",
     "benefit": {
       "type": "cashback",
@@ -228,6 +228,83 @@
     "raw_text": "针对境外（含港澳台）线下银联实体商户，月累计超15000元部分享15%返现，每卡每月封顶900元。",
     "created_at": "2026-12-10T10:00:00+08:00",
     "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "CIB-2027-001",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "2027年兴业达标笔笔返（单笔满18元随机刮刷卡金）",
+    "title_raw": "兴业银行信用卡2027年达标笔笔返随机刷卡金活动",
+    "activity_types": [
+      "cashback",
+      "lottery",
+      "online"
+    ],
+    "card_products": [
+      "兴业银行个人信用卡主卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "2027年单笔消费满18元即可在兴业生活App刮随机刷卡金/满减券，月限30次",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 4.0,
+      "discount_rate": null,
+      "cap_amount": 150.0,
+      "cap_period": "per_month",
+      "threshold_amount": 18.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 60
+    },
+    "threshold": null,
+    "participate_steps": [
+      "使用兴业信用卡主卡完成单笔满18元人民币消费",
+      "打开兴业生活App进入2027年达标笔笔返刮奖",
+      "获得微信/支付宝渠道随机刷卡金或满减券"
+    ],
+    "limit_note": "每人每月上限30次，奖券限微信或支付宝渠道使用，以兴业生活App细则为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "兴业银行信用卡官网",
+        "url": "https://creditcard.cib.com.cn/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "2027新上线",
+      "笔笔返",
+      "刷卡金"
+    ],
+    "raw_text": "2027年主卡持卡人单笔满18元即可在兴业生活App参与笔笔返随机刮刷卡金，每人每月上限30次。",
+    "created_at": "2027-01-02T09:20:00+08:00",
+    "updated_at": "2027-01-02T10:00:00+08:00",
     "version": 1
   }
 ]

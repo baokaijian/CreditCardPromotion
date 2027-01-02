@@ -30,7 +30,7 @@
     "end_date": "2027-01-27",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "消费满额及天天消费集“锦鲤喵”，限时竞拍666元酒店券/500元机票金及满30喵抽奖",
     "benefit": {
       "type": "gift",
@@ -112,7 +112,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "掌上生活报名后境外线下刷/拍卡（含Apple Pay）笔笔1%返现，每自然月最高返1000元",
     "benefit": {
       "type": "cashback",

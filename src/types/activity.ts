@@ -188,11 +188,15 @@ export interface DataManifest {
 }
 
 export type UserCardLevel =
-  | 'standard'
-  | 'platinum'
   | 'diamond'
+  | 'platinum'
+  | 'standard'
   | 'car_owner'
+  | 'travel'
+  | 'overseas'
   | 'cobrand'
+  | 'youth'
+  | 'official'
   | 'new_user';
 
 export interface UserCard {
@@ -205,13 +209,30 @@ export interface UserCard {
 }
 
 export const USER_CARD_LEVEL_LABELS: Record<UserCardLevel, string> = {
-  standard: '标准 / 普金卡',
+  diamond: '钻石 / 无限 / 黑金',
   platinum: '白金卡',
-  diamond: '钻石 / 无限 / 黑金卡',
+  standard: '标准 / 普金卡',
   car_owner: '车主卡',
-  cobrand: '联名 / 主题卡',
+  travel: '商旅 / 航司 / 酒店卡',
+  overseas: '境外 / 全币种 / 留学卡',
+  cobrand: '电商 / 商超 / 文旅联名卡',
+  youth: '年轻 / 校园 / 女性主题卡',
+  official: '公务卡',
   new_user: '新户 / 拟申办',
 };
+
+export const USER_CARD_LEVEL_ORDER: UserCardLevel[] = [
+  'diamond',
+  'platinum',
+  'travel',
+  'overseas',
+  'car_owner',
+  'cobrand',
+  'youth',
+  'standard',
+  'official',
+  'new_user',
+];
 
 export const CARD_BRAND_OPTIONS = ['银联', 'Visa', 'Mastercard', 'AMEX', 'JCB', '大来'] as const;
 

@@ -27,7 +27,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 3.0,
@@ -85,7 +85,7 @@
     "start_date": "2026-10-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "benefit": {
       "type": "cashback",
@@ -146,7 +146,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -176,6 +176,67 @@
     ],
     "created_at": "2026-12-24T08:40:00+08:00",
     "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "ABC-2027-001",
+    "issuer_code": "ABC",
+    "issuer_name": "中国农业银行",
+    "issuer_tier": "T1",
+    "title": "2027年第一季度银联手机Pay境内1%返现",
+    "summary": "掌银报名后使用绑定农行62银联卡的Apple Pay/华为Pay等手机Pay境内消费享1%返现",
+    "activity_types": [
+      "cashback",
+      "online"
+    ],
+    "card_products": [
+      "农行62开头银联信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 1.0,
+      "discount_rate": null,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 44
+    },
+    "channel": [
+      "official_site",
+      "app",
+      "unionpay"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.abchina.com/cn/CreditCard/",
+    "tags": [
+      "2027新上线",
+      "手机Pay",
+      "返现"
+    ],
+    "created_at": "2027-01-02T09:05:00+08:00",
+    "updated_at": "2027-01-02T10:00:00+08:00",
     "version": 1
   },
   {
@@ -703,8 +764,8 @@
     "start_date": "2026-07-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
-    "is_new": true,
+    "status": "ended",
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 8.0,
@@ -858,6 +919,71 @@
     ],
     "created_at": "2026-11-05T10:00:00+08:00",
     "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "CCB-2027-001",
+    "issuer_code": "CCB",
+    "issuer_name": "中国建设银行",
+    "issuer_tier": "T1",
+    "title": "2027年Q1龙卡信用卡境外消费至高8%返现",
+    "summary": "建行手机银行报名后境外线下消费超额部分享至高8%返现，指定银联卡叠加1%~2%返现",
+    "activity_types": [
+      "cashback",
+      "overseas"
+    ],
+    "card_products": [
+      "龙卡银联/Visa/万事达信用卡",
+      "家庭挚爱",
+      "正青春"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard"
+    ],
+    "target_audience": [
+      "跨境",
+      "商旅"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 8.0,
+      "discount_rate": null,
+      "cap_amount": 600.0,
+      "cap_period": "per_month",
+      "threshold_amount": 500.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 80
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.ccb.com/",
+    "tags": [
+      "2027新上线",
+      "境外返现",
+      "高返现"
+    ],
+    "created_at": "2027-01-02T09:10:00+08:00",
+    "updated_at": "2027-01-02T10:00:00+08:00",
     "version": 1
   },
   {
@@ -1195,8 +1321,8 @@
     "start_date": "2026-01-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
-    "is_new": true,
+    "status": "ended",
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 4.0,
@@ -1352,6 +1478,67 @@
     "version": 1
   },
   {
+    "id": "CIB-2027-001",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "2027年兴业达标笔笔返（单笔满18元随机刮刷卡金）",
+    "summary": "2027年单笔消费满18元即可在兴业生活App刮随机刷卡金/满减券，月限30次",
+    "activity_types": [
+      "cashback",
+      "lottery",
+      "online"
+    ],
+    "card_products": [
+      "兴业银行个人信用卡主卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 4.0,
+      "discount_rate": null,
+      "cap_amount": 150.0,
+      "cap_period": "per_month",
+      "threshold_amount": 18.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 60
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.cib.com.cn/",
+    "tags": [
+      "2027新上线",
+      "笔笔返",
+      "刷卡金"
+    ],
+    "created_at": "2027-01-02T09:20:00+08:00",
+    "updated_at": "2027-01-02T10:00:00+08:00",
+    "version": 1
+  },
+  {
     "id": "CITICB-2026-001",
     "issuer_code": "CITICB",
     "issuer_name": "中信银行",
@@ -1380,7 +1567,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 10.0,
@@ -1506,7 +1693,7 @@
     "end_date": "2027-01-27",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "gift",
       "cashback_rate": null,
@@ -1572,7 +1759,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 1.0,
@@ -1767,7 +1954,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 10.0,
@@ -1889,7 +2076,7 @@
     "end_date": "2027-06-30",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 1.0,
@@ -2080,7 +2267,7 @@
     "start_date": "2026-01-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "benefit": {
       "type": "points",
@@ -2175,6 +2362,68 @@
     ],
     "created_at": "2026-12-08T10:00:00+08:00",
     "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "HFBANK-2027-001",
+    "issuer_code": "HFBANK",
+    "issuer_name": "恒丰银行",
+    "issuer_tier": "T1",
+    "title": "2027年恒星金卡微信支付宝1.5倍积分及免年费续期",
+    "summary": "2027年恒星金卡续期享终身免年费与微信支付宝1.5倍积分（额外月上限2000分）",
+    "activity_types": [
+      "points_multiplier",
+      "online",
+      "other_benefit"
+    ],
+    "card_products": [
+      "恒丰恒星金卡",
+      "恒丰银行个人信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "points",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": 0.0,
+      "points_multiplier": 1.5,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 42
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.hfbank.com.cn/",
+    "tags": [
+      "2027新上线",
+      "1.5倍积分",
+      "免年费"
+    ],
+    "created_at": "2027-01-02T09:25:00+08:00",
+    "updated_at": "2027-01-02T10:00:00+08:00",
     "version": 1
   },
   {
@@ -2394,7 +2643,7 @@
     "start_date": "2026-01-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "benefit": {
       "type": "gift",
@@ -2457,7 +2706,7 @@
     "start_date": "2026-01-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "benefit": {
       "type": "service",
@@ -2492,6 +2741,70 @@
     "version": 1
   },
   {
+    "id": "HXBBANK-2027-001",
+    "issuer_code": "HXBBANK",
+    "issuer_name": "华夏银行",
+    "issuer_tier": "T1",
+    "title": "2027年华夏“月刷越有礼”与Safari白金卡礼遇续期",
+    "summary": "2027年延续月刷越有礼与绑卡有礼促活，Safari卡延续积分抵年费及商旅接送机礼遇",
+    "activity_types": [
+      "cashback",
+      "online",
+      "travel"
+    ],
+    "card_products": [
+      "华夏银行个人信用卡",
+      "华夏美国运通Safari白金卡"
+    ],
+    "card_brands": [
+      "银联",
+      "AMEX"
+    ],
+    "target_audience": [
+      "存量",
+      "高端"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 120.0,
+      "cap_period": "per_month",
+      "threshold_amount": 200.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 120.0,
+      "benefit_score": 51
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://creditcard.hxb.com.cn/",
+    "tags": [
+      "2027新上线",
+      "月刷越有礼",
+      "Safari"
+    ],
+    "created_at": "2027-01-02T09:15:00+08:00",
+    "updated_at": "2027-01-02T10:00:00+08:00",
+    "version": 1
+  },
+  {
     "id": "HZBANK-2026-001",
     "issuer_code": "HZBANK",
     "issuer_name": "杭州银行",
@@ -2521,7 +2834,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -2651,7 +2964,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -2715,7 +3028,7 @@
     "start_date": "2026-02-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "benefit": {
       "type": "gift",
@@ -2839,7 +3152,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -2927,6 +3240,70 @@
     ],
     "created_at": "2026-10-20T10:00:00+08:00",
     "updated_at": "2026-11-16T10:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "ICBC-2027-001",
+    "issuer_code": "ICBC",
+    "issuer_name": "中国工商银行",
+    "issuer_tier": "T1",
+    "title": "2027年爱购新客礼（新户首刷立享福利）",
+    "summary": "2027年新客成功核发工行信用卡并完成首笔消费即可领取爱购新客礼遇",
+    "activity_types": [
+      "new_card",
+      "first_spend"
+    ],
+    "card_products": [
+      "工银万事达/Visa/银联/运通/JCB信用卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard",
+      "AMEX",
+      "JCB"
+    ],
+    "target_audience": [
+      "新户"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 150.0,
+      "cap_period": "per_year",
+      "threshold_amount": 1.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 150.0,
+      "benefit_score": 59
+    },
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "sources_count": 1,
+    "primary_source_url": "https://www.icbc.com.cn/column/1438058341816746003.html",
+    "tags": [
+      "2027新上线",
+      "新户礼",
+      "爱购"
+    ],
+    "created_at": "2027-01-02T09:00:00+08:00",
+    "updated_at": "2027-01-02T10:00:00+08:00",
     "version": 1
   },
   {
@@ -3528,7 +3905,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -3902,7 +4279,7 @@
     "end_date": "2027-01-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 5.0,
@@ -4086,7 +4463,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "cashback",
       "cashback_rate": 15.0,
@@ -4149,7 +4526,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,
@@ -4472,7 +4849,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "benefit": {
       "type": "discount",
       "cashback_rate": null,

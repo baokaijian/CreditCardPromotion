@@ -27,7 +27,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "掌银报名后微信/支付宝/京东单笔满18元享随机刷卡金返现，达标抽至高666元",
     "benefit": {
       "type": "cashback",
@@ -101,7 +101,7 @@
     "start_date": "2026-10-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "summary": "使用绑定农行信用卡的银联手机Pay（含Apple Pay）境内NFC消费享1%返现",
     "benefit": {
@@ -178,7 +178,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "联动淘宝、京东、抖音、美团开展满减及银联渠道单笔满5000元返20元",
     "benefit": {
       "type": "discount",
@@ -224,6 +224,83 @@
     "raw_text": "联动淘宝、京东、抖音、美团推出单笔满额返现或支付满减及银联渠道满5000返20。",
     "created_at": "2026-12-24T08:40:00+08:00",
     "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "ABC-2027-001",
+    "issuer_code": "ABC",
+    "issuer_name": "中国农业银行",
+    "issuer_tier": "T1",
+    "title": "2027年第一季度银联手机Pay境内1%返现",
+    "title_raw": "农行信用卡2027年Q1银联手机Pay境内消费返现",
+    "activity_types": [
+      "cashback",
+      "online"
+    ],
+    "card_products": [
+      "农行62开头银联信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "存量"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "掌银报名后使用绑定农行62银联卡的Apple Pay/华为Pay等手机Pay境内消费享1%返现",
+    "benefit": {
+      "type": "cashback",
+      "cashback_rate": 1.0,
+      "discount_rate": null,
+      "cap_amount": 50.0,
+      "cap_period": "per_month",
+      "threshold_amount": 0.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 44
+    },
+    "threshold": null,
+    "participate_steps": [
+      "在农行掌银App确认2027年Q1手机Pay活动报名",
+      "绑定农行62开头银联信用卡至手机Pay",
+      "境内NFC及线上支付享1%返现"
+    ],
+    "limit_note": "单月返现上限及总奖池以农行官网与掌银App活动细则为准",
+    "channel": [
+      "official_site",
+      "app",
+      "unionpay"
+    ],
+    "sources": [
+      {
+        "name": "农业银行信用卡专区",
+        "url": "https://www.abchina.com/cn/CreditCard/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "2027新上线",
+      "手机Pay",
+      "返现"
+    ],
+    "raw_text": "2027年第一季度农行银联信用卡手机Pay境内消费享1%返现。",
+    "created_at": "2027-01-02T09:05:00+08:00",
+    "updated_at": "2027-01-02T10:00:00+08:00",
     "version": 1
   }
 ]

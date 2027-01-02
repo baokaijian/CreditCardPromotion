@@ -27,7 +27,7 @@
     "start_date": "2026-01-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "summary": "全年持续开展月刷越有礼、首次绑卡有礼及新户消费达标领好礼促活活动",
     "benefit": {
@@ -106,7 +106,7 @@
     "start_date": "2026-01-01",
     "end_date": "2026-12-31",
     "is_long_term": false,
-    "status": "ending_soon",
+    "status": "ended",
     "is_new": false,
     "summary": "Safari卡年费优惠延长至2026年底，支持积分抵扣年费并配商旅接送机及医疗保障",
     "benefit": {
@@ -154,6 +154,86 @@
     "raw_text": "华夏美国运通Safari卡年费优惠政策延长至2026年底，支持积分兑换或抵扣年费，配套商旅接送机服务。",
     "created_at": "2026-10-20T10:00:00+08:00",
     "updated_at": "2026-12-24T09:00:00+08:00",
+    "version": 1
+  },
+  {
+    "id": "HXBBANK-2027-001",
+    "issuer_code": "HXBBANK",
+    "issuer_name": "华夏银行",
+    "issuer_tier": "T1",
+    "title": "2027年华夏“月刷越有礼”与Safari白金卡礼遇续期",
+    "title_raw": "华夏银行信用卡2027年月刷越有礼及高端卡权益延续",
+    "activity_types": [
+      "cashback",
+      "online",
+      "travel"
+    ],
+    "card_products": [
+      "华夏银行个人信用卡",
+      "华夏美国运通Safari白金卡"
+    ],
+    "card_brands": [
+      "银联",
+      "AMEX"
+    ],
+    "target_audience": [
+      "存量",
+      "高端"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "2027年延续月刷越有礼与绑卡有礼促活，Safari卡延续积分抵年费及商旅接送机礼遇",
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": 120.0,
+      "cap_period": "per_month",
+      "threshold_amount": 200.0,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": 120.0,
+      "benefit_score": 51
+    },
+    "threshold": null,
+    "participate_steps": [
+      "登录华彩生活App进入2027年活动专区报名月刷越有礼",
+      "通过快捷支付完成月度消费达标",
+      "达标领取刷卡金或核销Safari卡商旅礼遇"
+    ],
+    "limit_note": "奖品库存与Safari卡积分抵扣标准以华夏银行信用卡官网最新公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "华夏银行信用卡官网",
+        "url": "https://creditcard.hxb.com.cn/",
+        "published_at": "2027-01-01",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "A",
+      "verified": true,
+      "verified_at": "2027-01-02"
+    },
+    "tags": [
+      "2027新上线",
+      "月刷越有礼",
+      "Safari"
+    ],
+    "raw_text": "华夏银行2027年延续月刷越有礼及美国运通Safari白金卡年费积分抵扣与商旅接送机礼遇。",
+    "created_at": "2027-01-02T09:15:00+08:00",
+    "updated_at": "2027-01-02T10:00:00+08:00",
     "version": 1
   }
 ]

@@ -46,6 +46,7 @@ export const DetailDrawer: React.FC<DetailDrawerProps> = ({ banks }) => {
   const selected = useFilters((s) => s.selectedActivity);
   const closeDetail = useFilters((s) => s.closeDetail);
   const myCards = useMyCards((s) => s.cards);
+  const setWalletOpen = useMyCards((s) => s.setWalletOpen);
 
   const [detail, setDetail] = useState<Activity | null>(null);
   const [loading, setLoading] = useState(false);
@@ -469,7 +470,7 @@ export const DetailDrawer: React.FC<DetailDrawerProps> = ({ banks }) => {
                   </div>
                 </div>
 
-                {myCardMatch?.matched && (
+                {myCardMatch?.matched ? (
                   <div className="rounded-[10px] bg-ok/12 text-[#167934] dark:text-[#5EE07F] px-3 py-2 text-xs flex items-center gap-2">
                     <CheckIcon className="w-3.5 h-3.5 shrink-0" />
                     <span>
@@ -481,7 +482,18 @@ export const DetailDrawer: React.FC<DetailDrawerProps> = ({ banks }) => {
                       </strong>
                     </span>
                   </div>
-                )}
+                ) : myCards.length === 0 ? (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      closeDetail();
+                      setWalletOpen(true);
+                    }}
+                    className="w-full text-left rounded-[10px] bg-panel dark:bg-white/5 hover:bg-accent/10 px-3 py-2 text-xs text-accent font-medium transition"
+                  >
+                    添加我的银行卡清单，自动筛选适配我持卡的活动 →
+                  </button>
+                ) : null}
               </section>
 
               {/* Benefit Card */}

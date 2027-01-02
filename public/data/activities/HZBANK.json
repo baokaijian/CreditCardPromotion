@@ -29,7 +29,7 @@
     "end_date": "2027-03-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "杭州核心商圈餐饮、影院及茶饮品牌周三满100减30，绑微信/支付宝/京东享立减金",
     "benefit": {
       "type": "discount",

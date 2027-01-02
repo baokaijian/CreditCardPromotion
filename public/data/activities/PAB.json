@@ -31,7 +31,7 @@
     "end_date": "2027-02-28",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "覆盖通用消费、旅行度假、数码电子、本地生活六大场景，口袋银行App领券享满减或立返",
     "benefit": {
       "type": "discount",

@@ -228,11 +228,22 @@ export const BankSummaryView: React.FC<BankSummaryViewProps> = ({
         </div>
 
         {/* Full Interactive Activity Table for this Bank */}
-        <ActivityTable
-          activities={bankActs}
-          banks={banks}
-          excludedNingboCount={0}
-        />
+        {bankActs.length === 0 ? (
+          <EmptyState
+            title={`当前口径与筛选下，${bank?.short_name ?? selectedBankCode} 暂无匹配活动`}
+            description="该银行活动可能属于宁波专属或已被当前筛选条件过滤，您可以放宽筛选或返回银行汇总查看其他银行。"
+            onReset={() => {
+              resetFilters();
+              closeBankDetail();
+            }}
+          />
+        ) : (
+          <ActivityTable
+            activities={bankActs}
+            banks={banks}
+            excludedNingboCount={0}
+          />
+        )}
       </div>
     );
   }

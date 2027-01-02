@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import clsx from 'clsx';
 import { useFilters } from '../hooks/useFilters';
 import { useMyCards } from '../hooks/useMyCards';
@@ -12,6 +12,7 @@ import {
   Bank,
   CARD_BRAND_OPTIONS,
   USER_CARD_LEVEL_LABELS,
+  USER_CARD_LEVEL_ORDER,
   UserCard,
   UserCardLevel,
 } from '../types/activity';
@@ -22,15 +23,6 @@ interface MyCardsModalProps {
   banks: Bank[];
   activities: ActivityIndexItem[];
 }
-
-const LEVELS: UserCardLevel[] = [
-  'standard',
-  'platinum',
-  'diamond',
-  'car_owner',
-  'cobrand',
-  'new_user',
-];
 
 const CUSTOM_CARD_VALUE = '__custom__';
 
@@ -48,10 +40,12 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
   const [bankFilter, setBankFilter] = useState<string>('');
   const [bankCode, setBankCode] = useState<string>('CMB');
   const [selectedCatalogId, setSelectedCatalogId] = useState<string>('');
-  const [cardLevel, setCardLevel] = useState<UserCardLevel>('platinum');
-  const [cardBrands, setCardBrands] = useState<string[]>(['银联']);
+  const [cardLevel, setCardLevel] = useState<UserCardLevel>('diamond');
+  const [cardBrands, setCardBrands] = useState<string[]>(['AMEX']);
   const [customCardName, setCustomCardName] = useState<string>('');
   const [feedbackMsg, setFeedbackMsg] = useState<{ text: string; tone: 'ok' | 'warn' } | null>(null);
+
+  const lastInitializedBankRef = useRef<string>('');
 
   useEffect(() => {
     if (!walletOpen) return;
@@ -78,23 +72,23 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
     );
   }, [activeBanks, bankFilter]);
 
-  // BUG FIX #1: 当搜索框过滤银行列表后，如果当前 bankCode 不在过滤结果中，自动同步为第一个匹配的银行，
-  // 防止下拉框视觉显示新银行但实际状态仍停留在之前银行导致重复添加！
   useEffect(() => {
     if (filteredBanks.length > 0 && !filteredBanks.some((b) => b.code === bankCode)) {
       setBankCode(filteredBanks[0].code);
     }
   }, [filteredBanks, bankCode]);
 
-  // 当前所选银行的标准卡种下拉目录
+  const selectedBank = bankMap.get(bankCode);
+
   const bankCardCatalog = useMemo<BankCardCatalogItem[]>(
-    () => getBankCardCatalog(bankCode, activities),
-    [bankCode, activities]
+    () => getBankCardCatalog(bankCode, activities, selectedBank?.short_name),
+    [bankCode, activities, selectedBank?.short_name]
   );
 
-  // 切换银行时，自动选中该行第一张默认卡并同步其卡等级与卡组织
+  // 仅当 bankCode 切换时自动初始化该行第一张默认卡，避免用户微调等级/自定义输入后被意外重置
   useEffect(() => {
-    if (bankCardCatalog.length > 0) {
+    if (bankCode && lastInitializedBankRef.current !== bankCode && bankCardCatalog.length > 0) {
+      lastInitializedBankRef.current = bankCode;
       const first = bankCardCatalog[0];
       setSelectedCatalogId(first.id);
       setCardLevel(first.level);
@@ -102,6 +96,14 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
       setCustomCardName('');
     }
   }, [bankCode, bankCardCatalog]);
+
+  const groupedCatalog = useMemo(() => {
+    return USER_CARD_LEVEL_ORDER.map((lvl) => ({
+      level: lvl,
+      label: USER_CARD_LEVEL_LABELS[lvl],
+      items: bankCardCatalog.filter((c) => c.level === lvl),
+    })).filter((g) => g.items.length > 0);
+  }, [bankCardCatalog]);
 
   const selectedCatalogItem = useMemo(
     () => bankCardCatalog.find((c) => c.id === selectedCatalogId) ?? null,
@@ -113,7 +115,6 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
       ? customCardName.trim()
       : selectedCatalogItem?.name ?? '';
 
-  // 实时预览当前所选卡片可匹配的活动数（仅统计未结束活动）
   const previewMatchCount = useMemo(() => {
     const draftCard: UserCard = {
       id: 'preview',
@@ -146,13 +147,23 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
 
   const handleSelectCatalogCard = (id: string) => {
     setSelectedCatalogId(id);
-    if (id === CUSTOM_CARD_VALUE) {
-      return;
-    }
+    if (id === CUSTOM_CARD_VALUE) return;
     const found = bankCardCatalog.find((c) => c.id === id);
     if (found) {
       setCardLevel(found.level);
       setCardBrands(found.brands.length > 0 ? found.brands : ['银联']);
+    }
+  };
+
+  // 点击卡类型标签时，自动联动选中该类型下的第一张标准卡，免去反复翻找
+  const handleSelectLevel = (lvl: UserCardLevel) => {
+    setCardLevel(lvl);
+    if (selectedCatalogId !== CUSTOM_CARD_VALUE) {
+      const matchInLevel = bankCardCatalog.find((c) => c.level === lvl);
+      if (matchInLevel) {
+        setSelectedCatalogId(matchInLevel.id);
+        setCardBrands(matchInLevel.brands.length > 0 ? matchInLevel.brands : ['银联']);
+      }
     }
   };
 
@@ -164,8 +175,6 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
       return [...prev, brand];
     });
   };
-
-  const selectedBank = bankMap.get(bankCode);
 
   const handleAdd = (e: React.FormEvent) => {
     e.preventDefault();
@@ -182,7 +191,6 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
     const displayCard = effectiveCardName || USER_CARD_LEVEL_LABELS[cardLevel];
     if (added) {
       setFeedbackMsg({ text: `已保存：${bName} · ${displayCard}`, tone: 'ok' });
-      // 清空搜索词便于继续顺畅添加下一家银行
       setBankFilter('');
       if (selectedCatalogId === CUSTOM_CARD_VALUE) {
         setCustomCardName('');
@@ -222,7 +230,7 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
                 我的银行卡清单
               </h2>
               <p className="text-[11px] text-faint">
-                先选银行，再按该行具体卡种下拉选择，确保精准匹配全行通用及专属活动
+                每家银行已内置全 10 类卡种下拉菜单，无需手动输入即可精准匹配活动
               </p>
             </div>
           </div>
@@ -324,10 +332,34 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
               )}
             </div>
 
-            {/* 2. Per-Bank Specific Card Dropdown (auto-fills cardLevel & cardBrands) */}
+            {/* 2. Card Type Quick Selector (All 10 Types, linked to Card Dropdown) */}
+            <div className="space-y-2">
+              <div className="text-[11px] font-medium text-muted">
+                2. 卡类型 / 等级（全 10 类覆盖，点击自动定位下方卡种）
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {USER_CARD_LEVEL_ORDER.map((lvl) => (
+                  <button
+                    key={lvl}
+                    type="button"
+                    onClick={() => handleSelectLevel(lvl)}
+                    className={clsx(
+                      'px-2.5 py-1 rounded-full text-xs font-medium border transition',
+                      cardLevel === lvl
+                        ? 'bg-ink text-white border-ink dark:bg-[#F5F5F7] dark:text-black dark:border-[#F5F5F7]'
+                        : 'bg-bg dark:bg-[#1C1C1E] border-black/[0.08] dark:border-white/12 text-muted hover:text-ink dark:hover:text-white'
+                    )}
+                  >
+                    {USER_CARD_LEVEL_LABELS[lvl]}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {/* 3. Per-Bank Grouped Card Dropdown covering ALL 10 Card Types */}
             <div className="space-y-2">
               <label className="block text-[11px] font-medium text-muted">
-                2. 选择「{selectedBank?.short_name ?? bankCode}」具体银行卡（下拉精准选择）
+                3. 选择「{selectedBank?.short_name ?? bankCode}」具体银行卡（共 {bankCardCatalog.length} 个标准选项）
               </label>
               <select
                 value={selectedCatalogId}
@@ -335,12 +367,18 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
                 aria-label="具体银行卡种"
                 className="w-full h-10 px-3 rounded-[10px] bg-bg dark:bg-[#1C1C1E] text-ink dark:text-[#F5F5F7] border border-black/[0.08] dark:border-white/12 focus:outline-none focus:ring-2 focus:ring-accent"
               >
-                {bankCardCatalog.map((item) => (
-                  <option key={item.id} value={item.id}>
-                    {item.name} — {USER_CARD_LEVEL_LABELS[item.level]}（{item.brands.join('/')}）
-                  </option>
+                {groupedCatalog.map((group) => (
+                  <optgroup key={group.level} label={group.label}>
+                    {group.items.map((item) => (
+                      <option key={item.id} value={item.id}>
+                        {item.name}（{item.brands.join('/')}）
+                      </option>
+                    ))}
+                  </optgroup>
                 ))}
-                <option value={CUSTOM_CARD_VALUE}>+ 自定义输入其他卡种名称…</option>
+                <optgroup label="其他">
+                  <option value={CUSTOM_CARD_VALUE}>+ 自定义输入未列出的卡种名称…</option>
+                </optgroup>
               </select>
 
               {selectedCatalogId === CUSTOM_CARD_VALUE && (
@@ -352,30 +390,6 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
                   className="w-full h-10 px-3 rounded-[10px] bg-bg dark:bg-[#1C1C1E] text-ink dark:text-[#F5F5F7] placeholder:text-faint border border-black/[0.08] dark:border-white/12 focus:outline-none focus:ring-2 focus:ring-accent"
                 />
               )}
-            </div>
-
-            {/* 3. Card Type / Level (auto-filled by card dropdown, still customizable e.g. for 新户) */}
-            <div className="space-y-2">
-              <div className="text-[11px] font-medium text-muted">
-                3. 卡类型 / 等级（已随所选卡自动匹配，可按需微调，如标记“新户/拟申办”）
-              </div>
-              <div className="flex flex-wrap gap-1.5">
-                {LEVELS.map((lvl) => (
-                  <button
-                    key={lvl}
-                    type="button"
-                    onClick={() => setCardLevel(lvl)}
-                    className={clsx(
-                      'px-3 py-1.5 rounded-full text-xs font-medium border transition',
-                      cardLevel === lvl
-                        ? 'bg-ink text-white border-ink dark:bg-[#F5F5F7] dark:text-black dark:border-[#F5F5F7]'
-                        : 'bg-bg dark:bg-[#1C1C1E] border-black/[0.08] dark:border-white/12 text-muted hover:text-ink dark:hover:text-white'
-                    )}
-                  >
-                    {USER_CARD_LEVEL_LABELS[lvl]}
-                  </button>
-                ))}
-              </div>
             </div>
 
             {/* 4. Card Brands */}
@@ -407,7 +421,7 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
 
             {/* Live Match Preview + Explicit Submit Button */}
             <div className="rounded-[10px] bg-bg dark:bg-[#1C1C1E] border border-black/[0.06] dark:border-white/10 px-3 py-2 text-xs flex items-center justify-between gap-2">
-              <span className="text-muted">当前配置预计匹配可参加活动</span>
+              <span className="text-muted">当前配置预计匹配进行中活动</span>
               <span className="num font-semibold text-accent">{previewMatchCount} 条</span>
             </div>
 

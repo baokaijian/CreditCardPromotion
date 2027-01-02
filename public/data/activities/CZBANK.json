@@ -27,7 +27,7 @@
     "end_date": "2027-06-30",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "微信、支付宝渠道消费享1%立减金返现，月封顶100元（办理指定分期达标提至200元）",
     "benefit": {
       "type": "cashback",

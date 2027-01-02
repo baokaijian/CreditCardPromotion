@@ -30,7 +30,7 @@
     "end_date": "2027-01-31",
     "is_long_term": false,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "summary": "燃情岁末多级消费达标任选多重券包，叠加Visa卡境外消费返现及海淘双重优惠",
     "benefit": {
       "type": "cashback",

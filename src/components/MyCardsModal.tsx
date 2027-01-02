@@ -6,6 +6,8 @@ import {
   BankCardCatalogItem,
   filterActivitiesByMyCards,
   getBankCardCatalog,
+  INTERNATIONAL_BRANDS,
+  sanitizeCardBrands,
 } from '../lib/myCards';
 import {
   ActivityIndexItem,
@@ -177,7 +179,12 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
       if (prev.includes(brand)) {
         return prev.length > 1 ? prev.filter((b) => b !== brand) : prev;
       }
-      return [...prev, brand];
+      // 国际卡组织（Visa/Mastercard/AMEX/JCB/大来）严格互斥，单张卡不可同时选两个国际卡组织
+      if (INTERNATIONAL_BRANDS.has(brand)) {
+        const nonIntl = prev.filter((b) => !INTERNATIONAL_BRANDS.has(b));
+        return sanitizeCardBrands([...nonIntl, brand]);
+      }
+      return sanitizeCardBrands([...prev, brand]);
     });
   };
 
@@ -400,7 +407,7 @@ export const MyCardsModal: React.FC<MyCardsModalProps> = ({ banks, activities })
             {/* 4. Card Brands */}
             <div className="space-y-2">
               <div className="text-[11px] font-medium text-muted">
-                4. 卡组织（已自动匹配，双标卡可多选）
+                4. 卡组织（单标卡选 1 个；双标卡仅限「银联 + 1 个国际卡组织」，国际卡组织互斥）
               </div>
               <div className="flex flex-wrap gap-1.5">
                 {CARD_BRAND_OPTIONS.map((brand) => {

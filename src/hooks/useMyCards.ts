@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { sanitizeCardBrands } from '../lib/myCards';
 import { UserCard, UserCardLevel } from '../types/activity';
 
 const STORAGE_KEY = 'cc_dashboard_my_cards_v1';
@@ -10,14 +11,34 @@ function loadStoredCards(): UserCard[] {
     if (!raw) return [];
     const parsed = JSON.parse(raw);
     if (!Array.isArray(parsed)) return [];
-    return parsed.filter(
-      (item): item is UserCard =>
-        Boolean(item) &&
-        typeof item.id === 'string' &&
-        typeof item.bankCode === 'string' &&
-        typeof item.cardLevel === 'string' &&
-        Array.isArray(item.cardBrands)
-    );
+    let changed = false;
+    const sanitized = parsed
+      .filter(
+        (item): item is UserCard =>
+          Boolean(item) &&
+          typeof item.id === 'string' &&
+          typeof item.bankCode === 'string' &&
+          typeof item.cardLevel === 'string' &&
+          Array.isArray(item.cardBrands)
+      )
+      .map((item) => {
+        const cleaned = sanitizeCardBrands(item.cardBrands);
+        const finalBrands = cleaned.length > 0 ? cleaned : ['银联'];
+        if (
+          finalBrands.length !== item.cardBrands.length ||
+          finalBrands.some((b, idx) => b !== item.cardBrands[idx])
+        ) {
+          changed = true;
+        }
+        return {
+          ...item,
+          cardBrands: finalBrands,
+        };
+      });
+    if (changed) {
+      persistCards(sanitized);
+    }
+    return sanitized;
   } catch {
     return [];
   }
@@ -68,7 +89,8 @@ export const useMyCards = create<MyCardsStore>((set, get) => ({
   setActiveCardFilterId: (activeCardFilterId) => set({ activeCardFilterId }),
 
   addCard: ({ bankCode, cardLevel, cardBrands, cardName }) => {
-    const normalizedBrands = cardBrands.length > 0 ? cardBrands : ['银联'];
+    const cleaned = sanitizeCardBrands(cardBrands);
+    const normalizedBrands = cleaned.length > 0 ? cleaned : ['银联'];
     const trimmedName = cardName?.trim() || undefined;
     const sig = cardSignature({
       bankCode,

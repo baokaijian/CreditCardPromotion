@@ -1,12 +1,20 @@
 import { describe, expect, it } from 'vitest';
 import rawBanks from '../public/data/banks.json';
+import rawCommunity from '../public/data/community.json';
+import rawIndex from '../public/data/index.json';
+import { CURATED_BANK_CARDS } from '../src/data/bankCardsCatalog';
+import { filterCommunityActivities } from '../src/lib/communityQuery';
 import {
   filterActivitiesByMyCards,
   getBankCardCatalog,
+  getEffectiveCardBrands,
+  INTERNATIONAL_BRANDS,
   matchActivityToCards,
+  sanitizeCardBrands,
 } from '../src/lib/myCards';
 import {
   ActivityIndexItem,
+  CommunityActivity,
   USER_CARD_LEVEL_ORDER,
   UserCard,
 } from '../src/types/activity';
@@ -21,7 +29,7 @@ function makeAct(overrides: Partial<ActivityIndexItem>): ActivityIndexItem {
     summary: '周三5折',
     activity_types: ['threshold_reduction', 'dining'],
     card_products: ['招商银行个人信用卡'],
-    card_brands: ['银联', 'Visa', 'Mastercard'],
+    card_brands: ['银联', 'Visa', 'Mastercard', 'AMEX'],
     target_audience: ['存量'],
     area_scope: 'national',
     area_codes: [],
@@ -87,12 +95,12 @@ describe('myCards.ts 我的银行卡清单智能匹配与按卡目录', () => {
     createdAt: '2026-12-24T10:00:00Z',
   };
 
-  it('招商银行百夫长（AMEX）同时适配招行高端卡活动与招行普通/通用卡活动', () => {
+  it('招商银行百夫长（AMEX）适配招行支持AMEX的通用与高端活动，且严格排除不含AMEX的活动', () => {
     const cmbGeneral = makeAct({
       id: 'CMB-GEN',
       title: '掌上生活周三5折美食饭票',
       card_products: ['招商银行个人信用卡'],
-      card_brands: ['银联', 'Visa', 'Mastercard'], // 即使仅列常见卡组织，全行通用活动仍适配百夫长
+      card_brands: ['银联', 'Visa', 'Mastercard', 'AMEX'],
     });
     const cmbHighTier = makeAct({
       id: 'CMB-VIP',
@@ -109,7 +117,7 @@ describe('myCards.ts 我的银行卡清单智能匹配与按卡目录', () => {
 
     expect(matchActivityToCards(cmbGeneral, [cmbCenturionAmex]).matched).toBe(true);
     expect(matchActivityToCards(cmbHighTier, [cmbCenturionAmex]).matched).toBe(true);
-    // 明确限定银联/Visa/Mastercard 境外返现的活动不会误匹配纯 AMEX 百夫长
+    // 严格卡组织交集：不含 AMEX 的活动绝不误匹配纯 AMEX 百夫长
     expect(matchActivityToCards(cmbUnionPayOnly, [cmbCenturionAmex]).matched).toBe(false);
   });
 
@@ -516,5 +524,114 @@ describe('myCards.ts 我的银行卡清单智能匹配与按卡目录', () => {
     expect(matchActivityToCards(mcAll, [mcStandard]).matched).toBe(true);
     expect(matchActivityToCards(mcWorldPlus, [mcStandard]).matched).toBe(false);
     expect(matchActivityToCards(mcEliteOnly, [mcStandard]).matched).toBe(false);
+  });
+
+  it('严格精确匹配红线：纯 Visa 卡绝不匹配建行万事达/银联专属活动，且全量卡目录禁止互斥国际卡组织并存', () => {
+    // 1. 国际卡组织严格互斥清洗
+    expect(sanitizeCardBrands(['Visa', 'Mastercard'])).toEqual(['Visa']);
+    expect(sanitizeCardBrands(['AMEX', 'Visa', 'Mastercard'])).toEqual(['AMEX']);
+    expect(sanitizeCardBrands(['银联', 'Visa'])).toEqual(['银联', 'Visa']);
+
+    // 2. 用户显式选择 Visa 时，即便卡名含斜杠历史文案，也绝不强制注入 Mastercard 或 银联
+    const legacyNamedVisaCard: UserCard = {
+      id: 'ccb-visa-legacy',
+      bankCode: 'CCB',
+      cardLevel: 'overseas',
+      cardBrands: ['Visa'],
+      cardName: '龙卡MUSE / 全球支付全币种信用卡（Visa / 万事达）',
+      createdAt: '2027-01-02T00:00:00Z',
+    };
+    expect(getEffectiveCardBrands(legacyNamedVisaCard)).toEqual(['Visa']);
+
+    // 3. 建行纯 Visa 卡绝不匹配建行万事达卡活动、建行仅限银联的活动或万事达卡组织活动
+    const ccbMastercardAct = makeAct({
+      id: 'CCB-MC-ONLY',
+      issuer_code: 'CCB',
+      issuer_name: '中国建设银行',
+      title: '建行万事达双应用芯片卡境外笔笔返现',
+      card_products: ['建行龙卡信用卡'],
+      card_brands: ['Mastercard'],
+    });
+    const ccbUnionPayOnlyAct = makeAct({
+      id: 'CCB-UP-ONLY',
+      issuer_code: 'CCB',
+      issuer_name: '中国建设银行',
+      title: 'Apple/小米/vivo至高24期0息分期',
+      card_products: ['建行龙卡信用卡'],
+      card_brands: ['银联'],
+    });
+    const mcNetworkAct = makeAct({
+      id: 'MC-NET',
+      issuer_code: 'MASTERCARD',
+      issuer_tier: 'NETWORK',
+      title: '万事达环球赏返现',
+      card_products: ['万事达个人信用卡'],
+      card_brands: ['Mastercard'],
+    });
+
+    expect(matchActivityToCards(ccbMastercardAct, [legacyNamedVisaCard]).matched).toBe(false);
+    expect(matchActivityToCards(ccbUnionPayOnlyAct, [legacyNamedVisaCard]).matched).toBe(false);
+    expect(matchActivityToCards(mcNetworkAct, [legacyNamedVisaCard]).matched).toBe(false);
+
+    // 4. 在真实全量数据（public/data/index.json）中端到端验证：纯 Visa 卡命中的每条活动都必须包含 Visa
+    const realIndex = rawIndex as ActivityIndexItem[];
+    const ccbVisaCard: UserCard = {
+      id: 'real-ccb-visa',
+      bankCode: 'CCB',
+      cardLevel: 'overseas',
+      cardBrands: ['Visa'],
+      cardName: '龙卡MUSE / 全球支付信用卡（Visa单标）',
+      createdAt: '2027-01-02T00:00:00Z',
+    };
+    const realVisaMatches = filterActivitiesByMyCards(realIndex, [ccbVisaCard]);
+    expect(realVisaMatches.length).toBeGreaterThan(0);
+    for (const { activity } of realVisaMatches) {
+      expect(
+        activity.card_brands.includes('Visa'),
+        `纯 Visa 卡误匹配了不含 Visa 的活动 ${activity.id} (${activity.title})`
+      ).toBe(true);
+      expect(activity.issuer_code).not.toBe('MASTERCARD');
+      expect(activity.issuer_code).not.toBe('UNIONPAY');
+      expect(activity.issuer_code).not.toBe('AMEX');
+      expect(activity.issuer_code).not.toBe('JCB');
+    }
+
+    // 5. 社区参考精准校验：工行纯 Visa 卡在「仅看适合我持卡」下不命中工行万事达专属攻略
+    const icbcVisaCard: UserCard = {
+      id: 'real-icbc-visa',
+      bankCode: 'ICBC',
+      cardLevel: 'overseas',
+      cardBrands: ['Visa'],
+      cardName: '工银环球旅行Plus信用卡（Visa）',
+      createdAt: '2027-01-02T00:00:00Z',
+    };
+    const commHits = filterCommunityActivities(rawCommunity as CommunityActivity[], {
+      search: '',
+      banks: [],
+      platform: 'all',
+      category: 'all',
+      onlyMyBanks: true,
+      myBankCodes: new Set(['ICBC']),
+      myCards: [icbcVisaCard],
+      showEnded: false,
+    });
+    expect(commHits.some((c) => c.id === 'COMM-FLYERT-ICBC-001')).toBe(false);
+
+    // 6. 目录红线：CURATED_BANK_CARDS 及全部 38 家银行动态目录中，任何单张卡片均不得同时包含 ≥2 个国际卡组织
+    for (const item of CURATED_BANK_CARDS) {
+      const intlCount = item.brands.filter((b) => INTERNATIONAL_BRANDS.has(b)).length;
+      expect(intlCount, `目录卡 ${item.id} (${item.name}) 含多个互斥国际卡组织`).toBeLessThanOrEqual(1);
+    }
+    const activeBanks = rawBanks.filter((b) => b.active && b.tier !== 'NETWORK');
+    for (const bank of activeBanks) {
+      const catalog = getBankCardCatalog(bank.code, realIndex, bank.short_name);
+      for (const item of catalog) {
+        const intlCount = item.brands.filter((b) => INTERNATIONAL_BRANDS.has(b)).length;
+        expect(
+          intlCount,
+          `${bank.name} 动态目录卡 ${item.name} 含多个互斥国际卡组织: ${item.brands.join(',')}`
+        ).toBeLessThanOrEqual(1);
+      }
+    }
   });
 });

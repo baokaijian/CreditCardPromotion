@@ -4,7 +4,16 @@ export type IssuerTier = 'T1' | 'T2' | 'T3' | 'T4';
 export type AreaScope = 'national' | 'province' | 'city' | 'branch' | 'online';
 export type ActivityStatus = 'upcoming' | 'active' | 'ending_soon' | 'ended';
 export type RegionView = 'national' | 'national_only' | 'zj_excl_nb' | 'zj_all';
-export type ViewMode = 'banks' | 'my_cards' | 'list' | 'matrix' | 'charts' | 'timeline';
+export type ViewMode = 'banks' | 'my_cards' | 'list' | 'matrix' | 'charts' | 'timeline' | 'community';
+export type CommunityPlatform = 'flyert' | 'smzdm' | '51credit' | 'cardholder';
+export type CommunityCategory =
+  | 'targeted'
+  | 'stacking'
+  | 'points_mileage'
+  | 'overseas_pay'
+  | 'retention_benefit'
+  | 'alert';
+export type CommunityHeatLevel = 'hot' | 'verified_tip' | 'targeted_only';
 export type SortKey = 'default' | 'score_desc' | 'score_asc' | 'end_asc' | 'start_desc' | 'updated_desc';
 export type TimePreset = 'all' | 'today' | 'week' | 'month' | 'quarter' | 'custom';
 
@@ -166,6 +175,54 @@ export interface DailySyncRecord {
   expired_skipped_count?: number;
 }
 
+export interface CommunityActivity {
+  id: string;
+  issuer_code: string;
+  issuer_name: string;
+  issuer_tier: IssuerTier;
+  title: string;
+  source_platform: CommunityPlatform;
+  source_board: string;
+  source_url: string;
+  category: CommunityCategory;
+  heat_level: CommunityHeatLevel;
+  card_products: string[];
+  card_brands: string[];
+  start_date: string;
+  end_date: string;
+  is_long_term: boolean;
+  status: ActivityStatus;
+  summary: string;
+  entry_path: string;
+  community_feedback: string;
+  tags: string[];
+  reported_at: string;
+  updated_at: string;
+  is_local_user_note?: boolean;
+}
+
+export const COMMUNITY_PLATFORM_LABELS: Record<CommunityPlatform, string> = {
+  flyert: '飞客茶馆',
+  smzdm: '什么值得买',
+  '51credit': '我爱卡社区',
+  cardholder: '卡友实测',
+};
+
+export const COMMUNITY_CATEGORY_LABELS: Record<CommunityCategory, string> = {
+  targeted: '特邀 / 受邀活动',
+  stacking: '隐藏 / 叠加玩法',
+  points_mileage: '积分 / 里程攻略',
+  overseas_pay: '境外 / 支付实测',
+  retention_benefit: '挽留 / 权益实测',
+  alert: '规则变动 / 避坑',
+};
+
+export const COMMUNITY_HEAT_LABELS: Record<CommunityHeatLevel, string> = {
+  hot: '社区高热',
+  verified_tip: '肉测稳定',
+  targeted_only: '限特邀 / 部分人可见',
+};
+
 export interface DataManifest {
   version: string;
   generated_at: string;
@@ -176,6 +233,8 @@ export interface DataManifest {
   new_activities_count?: number;
   offline_activities_count?: number;
   pending_review_count?: number;
+  community_activities_count?: number;
+  community_total_count?: number;
   duplicates_merged: number;
   shards: string[];
   coverage: {
@@ -546,6 +605,38 @@ export const DailySyncRecordSchema = z.object({
   expired_skipped_count: z.number().optional(),
 });
 
+export const CommunityActivitySchema = z.object({
+  id: z.string(),
+  issuer_code: z.string(),
+  issuer_name: z.string(),
+  issuer_tier: z.enum(['T1', 'T2', 'T3', 'T4']),
+  title: z.string(),
+  source_platform: z.enum(['flyert', 'smzdm', '51credit', 'cardholder']),
+  source_board: z.string(),
+  source_url: z.string(),
+  category: z.enum([
+    'targeted',
+    'stacking',
+    'points_mileage',
+    'overseas_pay',
+    'retention_benefit',
+    'alert',
+  ]),
+  heat_level: z.enum(['hot', 'verified_tip', 'targeted_only']),
+  card_products: z.array(z.string()),
+  card_brands: z.array(z.string()),
+  start_date: z.string(),
+  end_date: z.string(),
+  is_long_term: z.boolean(),
+  status: z.enum(['upcoming', 'active', 'ending_soon', 'ended']),
+  summary: z.string(),
+  entry_path: z.string(),
+  community_feedback: z.string(),
+  tags: z.array(z.string()),
+  reported_at: z.string(),
+  updated_at: z.string(),
+});
+
 export const ManifestSchema = z.object({
   version: z.string(),
   generated_at: z.string(),
@@ -556,6 +647,8 @@ export const ManifestSchema = z.object({
   new_activities_count: z.number().optional(),
   offline_activities_count: z.number().optional(),
   pending_review_count: z.number().optional(),
+  community_activities_count: z.number().optional(),
+  community_total_count: z.number().optional(),
   duplicates_merged: z.number(),
   shards: z.array(z.string()),
   coverage: z.object({

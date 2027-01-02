@@ -1,0 +1,634 @@
+[
+  {
+    "id": "COMM-51CREDIT-CMB-001",
+    "issuer_code": "CMB",
+    "issuer_name": "招商银行",
+    "issuer_tier": "T1",
+    "title": "特邀短信「隐藏消费挑战/掌上生活定向返刷卡金」自查入口汇总",
+    "source_platform": "51credit",
+    "source_board": "我爱卡社区 · 热门活动",
+    "source_url": "https://bbs.51credit.com/",
+    "category": "targeted",
+    "heat_level": "targeted_only",
+    "card_products": [
+      "各行受邀持卡人（招行/中信/广发/兴业/交行）"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard",
+      "AMEX"
+    ],
+    "start_date": "2026-10-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "社区卡友整理：银行常通过短信或App私信推送“本月消费满X元返Y元刷卡金”等隐藏特邀挑战（官网公开列表不展示），月初主动在App消息中心/我的活动自查往往有惊喜。",
+    "entry_path": "各行信用卡 App -> 我的 -> 我的活动 / 消息中心，或搜索“特邀”/“专属”",
+    "community_feedback": "切勿轻信非官方短信链接，收到特邀短信后一律手动打开银行官方App核实活动是否存在并报名，谨防钓鱼链接。",
+    "tags": [
+      "隐藏特邀",
+      "自查入口",
+      "防骗提示"
+    ],
+    "reported_at": "2027-01-02",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-FLYERT-ABC-001",
+    "issuer_code": "ABC",
+    "issuer_name": "中国农业银行",
+    "issuer_tier": "T1",
+    "title": "农行2027境外消费笔笔3%返现「跨年重报名」与Visa航旅通兑攻略",
+    "source_platform": "flyert",
+    "source_board": "飞客茶馆 · 农业银行信用卡",
+    "source_url": "https://www.flyert.com.cn/",
+    "category": "overseas_pay",
+    "heat_level": "hot",
+    "card_products": [
+      "Visa全球支付白金卡",
+      "留学生卡",
+      "尊然白金卡（精粹白）"
+    ],
+    "card_brands": [
+      "Visa",
+      "Mastercard"
+    ],
+    "start_date": "2027-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "飞客卡友提醒：跨入2027年后农行境外消费笔笔返现及Visa航旅积点通兑活动不会自动延续，需在1月重新报名，报名后境外消费可同步累积航旅积点换航司里程/酒店积分。",
+    "entry_path": "农行掌银 App -> 信用卡 -> 境外返现 / 航旅通兑专区",
+    "community_feedback": "务必先报名再消费，未重新报名的1月交易不计入达标；V/M双线卡片同时持有时可分别报名放大返现上限。",
+    "tags": [
+      "飞客提醒",
+      "跨年重报名",
+      "境外返现"
+    ],
+    "reported_at": "2027-01-02",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-FLYERT-BCM-001",
+    "issuer_code": "BANKCOMM",
+    "issuer_name": "交通银行",
+    "issuer_tier": "T1",
+    "title": "交行2027「王者之战」消费达标回归实测与最红星期五避坑",
+    "source_platform": "flyert",
+    "source_board": "飞客茶馆 · 交通银行信用卡",
+    "source_url": "https://www.flyert.com.cn/",
+    "category": "stacking",
+    "heat_level": "hot",
+    "card_products": [
+      "交行白麒麟",
+      "优逸白金卡",
+      "标准金普卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard"
+    ],
+    "start_date": "2027-01-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "飞客卡友反馈2027年初交行经典“王者之战”达标挑战回归，结合买单吧“最红星期五”加油/商超立减，可做日常高频刚需回血。",
+    "entry_path": "买单吧 App -> 首页搜“王者之战” / “最红星期五”",
+    "community_feedback": "2027年部分奖池与达标档位有所微调，最红星期五需提前达标上月消费门槛且周五整点抢券，手慢易秒空。",
+    "tags": [
+      "2027回归",
+      "达标挑战",
+      "最红星期五"
+    ],
+    "reported_at": "2027-01-02",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-FLYERT-CITIC-001",
+    "issuer_code": "CITICB",
+    "issuer_name": "中信银行",
+    "issuer_tier": "T1",
+    "title": "中信万事达i白金2027续期10%境外/线上返现与「福贵双卡」免年费攻略",
+    "source_platform": "flyert",
+    "source_board": "飞客茶馆 · 中信银行信用卡",
+    "source_url": "https://www.flyert.com.cn/",
+    "category": "overseas_pay",
+    "heat_level": "hot",
+    "card_products": [
+      "万事达i白金卡",
+      "悦卡",
+      "标准白金卡",
+      "万豪联名卡"
+    ],
+    "card_brands": [
+      "Mastercard",
+      "银联"
+    ],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "飞客热帖实测：中信万事达i白金卡10%境外/指定线上返现权益在2027年初延续；另结合20万理财资产配置“福贵双卡”可实现免480元年费并叠加悦卡多倍积分与36+1生活权益。",
+    "entry_path": "动卡空间 App -> 搜“万事达i白金” / “36+1新生活”",
+    "community_feedback": "返现有名额池及月度封顶，建议月初尽早达标；36+1权益兑换盒马卡、代驾、龙腾等在2027年细则有微调，以动卡空间实时规则为准。",
+    "tags": [
+      "飞客高热",
+      "10%返现",
+      "福贵双卡"
+    ],
+    "reported_at": "2027-01-02",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-FLYERT-PAB-001",
+    "issuer_code": "PAB",
+    "issuer_name": "平安银行",
+    "issuer_tier": "T1",
+    "title": "平安2027新一轮5%积分返利与Safari/精英白权益包大促分期回血实测",
+    "source_platform": "flyert",
+    "source_board": "飞客茶馆 · 平安银行信用卡",
+    "source_url": "https://www.flyert.com.cn/",
+    "category": "stacking",
+    "heat_level": "hot",
+    "card_products": [
+      "平安Safari卡",
+      "精英白金卡",
+      "万事达外币卡"
+    ],
+    "card_brands": [
+      "银联",
+      "AMEX",
+      "Mastercard"
+    ],
+    "start_date": "2027-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "飞客卡友反馈平安推出新一轮5%积分活动，配合淘宝/京东大促分期立减与超级红包可有效冲抵高端卡权益包成本；万事达外卡绑定Apple Pay及境外线上返现也热度较高。",
+    "entry_path": "平安口袋银行 App -> 信用卡 -> 搜“5%积分”或“权益包”",
+    "community_feedback": "分期返现需核算实际分期息费与提前还款违约金，确保净收益为正再参与；境外刷卡注意避开DCC动态货币转换。",
+    "tags": [
+      "飞客热议",
+      "5%积分",
+      "权益包回血"
+    ],
+    "reported_at": "2027-01-02",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-CARDHOLDER-UP-001",
+    "issuer_code": "NBCB",
+    "issuer_name": "宁波银行",
+    "issuer_tier": "T3",
+    "title": "云闪付「有礼乐开花」+ 银联无界卡跨行叠加立减实测攻略",
+    "source_platform": "cardholder",
+    "source_board": "卡友实测 · 云闪付叠加",
+    "source_url": "https://www.flyert.com.cn/",
+    "category": "stacking",
+    "heat_level": "verified_tip",
+    "card_products": [
+      "银联无界卡",
+      "宁波银行/各大行银联信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "start_date": "2026-08-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "卡友长期实测：将宁波银行、工行、建行、邮储等支持银联无界卡的卡片绑定云闪付，一笔日常消费可同时触发“发卡行自身达标活动 + 云闪付有礼乐开花/无界卡季度礼”，实现一鱼两吃。",
+    "entry_path": "云闪付 App -> 搜“有礼乐开花” / “无界卡权益”",
+    "community_feedback": "云闪付侧名额独立于发卡行侧，消费满额后需在云闪付页面手动领券，券包通常有7-30天有效期，过期作废。",
+    "tags": [
+      "一鱼两吃",
+      "云闪付叠加",
+      "无界卡"
+    ],
+    "reported_at": "2027-01-01",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-FLYERT-BOC-001",
+    "issuer_code": "BOC",
+    "issuer_name": "中国银行",
+    "issuer_tier": "T1",
+    "title": "中行长城财富/私行卡「登峰集福」季度消费进阶与跨境叠加实测",
+    "source_platform": "flyert",
+    "source_board": "飞客茶馆 · 中国银行信用卡",
+    "source_url": "https://www.flyert.com.cn/",
+    "category": "points_mileage",
+    "heat_level": "verified_tip",
+    "card_products": [
+      "长城财富卡",
+      "长城私人银行卡",
+      "长城卓越白金卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard"
+    ],
+    "start_date": "2026-10-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "飞友分享中行高端卡按自然季度消费达标可解锁高额“中国银行福气值”兑换权益，叠加中行跨境通/桌秀等笔笔返现活动可显著拉高综合回血率。",
+    "entry_path": "缤纷生活 App -> 首页搜“登峰集福” / “跨境返现”",
+    "community_feedback": "不同卡等级门槛差异较大，且部分快捷支付商户不计入福气值统计，参与前建议核对最新季度达标细则。",
+    "tags": [
+      "飞客实测",
+      "高端进阶",
+      "福气值"
+    ],
+    "reported_at": "2027-01-01",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-FLYERT-CMB-001",
+    "issuer_code": "CMB",
+    "issuer_name": "招商银行",
+    "issuer_tier": "T1",
+    "title": "招行掌上生活「砸金蛋/支付有优惠」特邀返现券与300精选酒店实测",
+    "source_platform": "flyert",
+    "source_board": "飞客茶馆 · 招商银行信用卡",
+    "source_url": "https://www.flyert.com.cn/",
+    "category": "targeted",
+    "heat_level": "targeted_only",
+    "card_products": [
+      "招商银行百夫长白金卡",
+      "经典版白金卡",
+      "全币种/普金卡"
+    ],
+    "card_brands": [
+      "银联",
+      "AMEX",
+      "Visa",
+      "Mastercard"
+    ],
+    "start_date": "2026-11-01",
+    "end_date": "2027-03-31",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "飞友实测招行App端不定期向受邀持卡人推送“砸金蛋领红包”、“多级消费达标抽返现券”及快捷支付立减任务；高端卡仍以300精选酒店与经典白里程兑换为主要价值锚点。",
+    "entry_path": "掌上生活 App -> 搜“支付有优惠”或“特邀活动” / “300精选酒店”",
+    "community_feedback": "消费返现券类活动高度依赖系统受邀资格，并非人人可见；部分快捷渠道小额消费无永久积分，攒里程需注意商户MCC与渠道规则。",
+    "tags": [
+      "特邀实测",
+      "百夫长/经典白",
+      "返现券"
+    ],
+    "reported_at": "2027-01-01",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-FLYERT-SPDB-001",
+    "issuer_code": "SPDB",
+    "issuer_name": "上海浦东发展银行",
+    "issuer_tier": "T1",
+    "title": "浦发老AE白2027权益变动应对与新百夫长/红沙宣火种卡实测",
+    "source_platform": "flyert",
+    "source_board": "飞客茶馆 · 浦发银行信用卡",
+    "source_url": "https://www.flyert.com.cn/",
+    "category": "alert",
+    "heat_level": "hot",
+    "card_products": [
+      "浦发美运白金卡（AE白）",
+      "浦发美运百夫长白金卡",
+      "红沙宣卡"
+    ],
+    "card_brands": [
+      "AMEX",
+      "银联"
+    ],
+    "start_date": "2026-10-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "飞客浦发板块高频讨论：老AE白多倍积分渠道收窄、龙腾与酒店权益趋于保守，浦发重心转向6000元年费新百夫长；不少老户实测改留免年费红沙宣作为积分/账户火种卡。",
+    "entry_path": "浦大喜奔 App -> 权益中心查看2027最新权益细则",
+    "community_feedback": "硬刷AE白积分成本显著上升，建议测算自身年刚需接送机与酒店使用次数后再决定续留或降级保火种。",
+    "tags": [
+      "规则预警",
+      "AE白",
+      "火种卡"
+    ],
+    "reported_at": "2027-01-01",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-SMZDM-MULTI-001",
+    "issuer_code": "PSBC",
+    "issuer_name": "中国邮政储蓄银行",
+    "issuer_tier": "T1",
+    "title": "值得买值友实测：邮储/光大/民生月度微信支付宝立减金「短路径」羊毛汇总",
+    "source_platform": "smzdm",
+    "source_board": "什么值得买 · 信用卡优惠",
+    "source_url": "https://www.smzdm.com/fenlei/xinyongka/",
+    "category": "stacking",
+    "heat_level": "verified_tip",
+    "card_products": [
+      "邮储银联标准卡",
+      "光大孝心白/阳光卡",
+      "民生车车卡/标准卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "start_date": "2026-11-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "值友总结“先折现再动手”原则：优先薅邮储信用卡App、光大阳光惠生活、民生全民生活每月固定入口的微信/支付宝立减金和达标刷卡金，耗时短、直接抵现无套路。",
+    "entry_path": "各行官方信用卡 App 首页“立减金/签到/消费达标”固定入口",
+    "community_feedback": "优先拿直接抵扣的微信/支付宝立减金和刷卡金；各类积分“豆”先换算真实面值再决定是否投入精力。",
+    "tags": [
+      "值得买攻略",
+      "短路径立减金",
+      "直接抵现"
+    ],
+    "reported_at": "2027-01-01",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-SMZDM-ZJ-001",
+    "issuer_code": "CZBANK",
+    "issuer_name": "浙商银行",
+    "issuer_tier": "T1",
+    "title": "浙江卡友实测：浙商红利卡/杭州银行/浙江农商本地生活周周立减叠加玩法",
+    "source_platform": "smzdm",
+    "source_board": "什么值得买 · 浙江卡友实测",
+    "source_url": "https://www.smzdm.com/fenlei/xinyongka/",
+    "category": "stacking",
+    "heat_level": "verified_tip",
+    "card_products": [
+      "浙商红利卡",
+      "杭州银行标准信用卡",
+      "浙江农商丰收信用卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "start_date": "2026-09-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "浙江地区值友汇总：浙商红利卡线上支付返现搭配杭州银行/浙江农商丰收卡在本地商超、地铁公交、美团/支付宝民生商户的周周满减，零年费压力即可稳定每月省百元。",
+    "entry_path": "浙商银行 App / 杭州银行 App / 丰收互联 App -> 信用卡优惠专区",
+    "community_feedback": "区域性商户立减名额多按周刷新，杭州、温州、绍兴、嘉兴等地市子活动略有差异，消费前先在云闪付/银行App查剩余名额。",
+    "tags": [
+      "浙江实测",
+      "本地生活",
+      "零年费回血"
+    ],
+    "reported_at": "2027-01-01",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-SMZDM-CEB-001",
+    "issuer_code": "CEBBANK",
+    "issuer_name": "中国光大银行",
+    "issuer_tier": "T1",
+    "title": "光大阳光惠生活大促叠券+约惠星期五餐饮商超立减值友攻略",
+    "source_platform": "smzdm",
+    "source_board": "什么值得买 · 信用卡优惠",
+    "source_url": "https://www.smzdm.com/fenlei/xinyongka/",
+    "category": "stacking",
+    "heat_level": "verified_tip",
+    "card_products": [
+      "光大孝心标准白",
+      "阳光金卡",
+      "抖音/京东联名卡"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "start_date": "2026-10-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "什么值得买高频晒单玩法：电商大促（年货节/618）期间在支付宝/微信/京东收银台叠加光大银行满减券，线下配合周五餐饮商超5折/满减券，适合日常买菜刚需。",
+    "entry_path": "阳光惠生活 App -> 首页“约惠星期五” / 领券中心",
+    "community_feedback": "周五热门餐饮券多为上午10点开抢，建议提前绑定支付宝与云闪付并核对门店可用名单。",
+    "tags": [
+      "值得买实测",
+      "大促叠券",
+      "周五餐饮"
+    ],
+    "reported_at": "2026-12-31",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-FLYERT-ICBC-002",
+    "issuer_code": "ICBC",
+    "issuer_name": "中国工商银行",
+    "issuer_tier": "T1",
+    "title": "工行联名卡「工银i豆（联名版）」新规折算与境外返现叠加攻略",
+    "source_platform": "flyert",
+    "source_board": "飞客茶馆 · 工商银行信用卡",
+    "source_url": "https://www.flyert.com.cn/",
+    "category": "alert",
+    "heat_level": "hot",
+    "card_products": [
+      "航空联名卡",
+      "香格里拉联名卡",
+      "工银多币种卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Mastercard",
+      "Visa"
+    ],
+    "start_date": "2026-01-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "2026年起工行联名积分统一整合为“工银i豆（联名版）”，消费1元计3 i豆，国航/南航约45:1、东航54:1；社区实测搭配多币种卡境外线上返现池回血效率更高。",
+    "entry_path": "工银e生活 App 搜“工银i豆”或“爱购全球”",
+    "community_feedback": "联名卡里程折算比例调整后日常境内刷卡收益下降，飞友普遍建议转向境外返现叠加或保留低年费火种卡。",
+    "tags": [
+      "规则变动",
+      "工银i豆",
+      "里程折算"
+    ],
+    "reported_at": "2026-12-30",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-FLYERT-CIB-001",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "兴业行悠白年费挽留「转商旅白免年费/刷5万返450」卡友肉测汇总",
+    "source_platform": "flyert",
+    "source_board": "飞客茶馆 · 兴业银行信用卡",
+    "source_url": "https://www.flyert.com.cn/",
+    "category": "retention_benefit",
+    "heat_level": "targeted_only",
+    "card_products": [
+      "兴业行悠白金卡",
+      "兴业商旅白金卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard"
+    ],
+    "start_date": "2026-09-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "针对行悠白权益调整与积分消费门槛收紧（每年有积分消费3万），飞客大量卡友肉测致电客服申请销卡时，部分客户获批“转商旅白免1年年费”或“刷5万返450元刷卡金”挽留方案。",
+    "entry_path": "致电兴业信用卡客服热线咨询卡片降级/挽留政策，或在兴业生活App查看个人特邀弹窗",
+    "community_feedback": "属于客服/分行定向挽留政策，非公开普适条款，不同客户资质与用卡记录结果不同；建议先用完当期接送机与贵宾厅权益后再评估去留。",
+    "tags": [
+      "年费挽留",
+      "肉测反馈",
+      "行悠白"
+    ],
+    "reported_at": "2026-12-29",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-FLYERT-ICBC-001",
+    "issuer_code": "ICBC",
+    "issuer_name": "中国工商银行",
+    "issuer_tier": "T1",
+    "title": "工行万事达双应用芯片卡高端酒店「住3付2」及礼遇实测",
+    "source_platform": "flyert",
+    "source_board": "飞客茶馆 · 工商银行信用卡",
+    "source_url": "https://www.flyert.com.cn/",
+    "category": "retention_benefit",
+    "heat_level": "hot",
+    "card_products": [
+      "万事达双应用芯片卡",
+      "宇宙星座白金卡",
+      "牡丹白金卡"
+    ],
+    "card_brands": [
+      "Mastercard"
+    ],
+    "start_date": "2026-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "飞友实测持工行指定万事达双应用芯片卡预订悦榕庄、康得思、朗廷等酒店集团可享住3付2、双人早餐及视房态延迟退房礼遇。",
+    "entry_path": "通过万事达卡专属预订通道或工银e生活万事达专区预订",
+    "community_feedback": "需使用卡号对应万事达双应用芯片卡担保与结算；热门节假日房态紧张建议提前预约，具体参与酒店名单以预订页实时展示为准。",
+    "tags": [
+      "飞客热议",
+      "高端酒店",
+      "住3付2"
+    ],
+    "reported_at": "2026-12-28",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-FLYERT-CGB-001",
+    "issuer_code": "CGB",
+    "issuer_name": "广发银行",
+    "issuer_tier": "T1",
+    "title": "广发东航/亚万联名卡搭配多倍积分「饭卡」专卡专用实测",
+    "source_platform": "flyert",
+    "source_board": "飞客茶馆 · 广发银行信用卡",
+    "source_url": "https://www.flyert.com.cn/",
+    "category": "points_mileage",
+    "heat_level": "verified_tip",
+    "card_products": [
+      "广发东航洲际联名卡",
+      "鼎极白金卡",
+      "多利卡/车主卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard"
+    ],
+    "start_date": "2026-07-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "飞友实测在广发风控与动态积分环境下，精简持卡并采取“专卡专用”策略（航司联名卡定向攒里程 + 鼎极白配合饭卡活动拿基础刚需权益）性价比最高。",
+    "entry_path": "发现精彩 App -> 搜“超级发发发” / “饭卡多倍积分”",
+    "community_feedback": "广发特定商户受限名单较严，大额消费前建议先小额测试是否有积分及是否触发风控，避免盲刷。",
+    "tags": [
+      "专卡专用",
+      "里程攻略",
+      "风控避坑"
+    ],
+    "reported_at": "2026-12-27",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-FLYERT-CCB-001",
+    "issuer_code": "CCB",
+    "issuer_name": "中国建设银行",
+    "issuer_tier": "T1",
+    "title": "建行大山白搭配微信/支付宝5倍积分包叠加实测与年费回血路径",
+    "source_platform": "flyert",
+    "source_board": "飞客茶馆 · 建设银行信用卡",
+    "source_url": "https://www.flyert.com.cn/",
+    "category": "stacking",
+    "heat_level": "verified_tip",
+    "card_products": [
+      "龙卡尊享白金卡（大山白）",
+      "龙卡全球支付卡"
+    ],
+    "card_brands": [
+      "银联",
+      "Visa",
+      "Mastercard"
+    ],
+    "start_date": "2026-06-01",
+    "end_date": "2027-06-30",
+    "is_long_term": false,
+    "status": "active",
+    "summary": "飞客常青攻略：建行微信/支付宝多倍积分包配合龙卡消费达标活动，可将大山白40万积分抵扣年费的压力大幅降低，同时保留高端酒店与接送机核心权益。",
+    "entry_path": "建行手机银行 / 建行生活 App -> 搜“多倍积分包”",
+    "community_feedback": "积分包按月购买且每月积分上限有封顶，建议月初1日抢购并结合当月大额刚需消费使用，避免浪费包月成本。",
+    "tags": [
+      "常青攻略",
+      "积分抵年费",
+      "大山白"
+    ],
+    "reported_at": "2026-12-26",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  },
+  {
+    "id": "COMM-CARDHOLDER-OS-001",
+    "issuer_code": "BOC",
+    "issuer_name": "中国银行",
+    "issuer_tier": "T1",
+    "title": "境外海淘/出游防DCC扣费与外币单标卡防盗刷锁卡实测指南",
+    "source_platform": "cardholder",
+    "source_board": "卡友实测 · 境外用卡避坑",
+    "source_url": "https://www.flyert.com.cn/",
+    "category": "alert",
+    "heat_level": "verified_tip",
+    "card_products": [
+      "Visa/Mastercard/AMEX 外币单标及全币种卡"
+    ],
+    "card_brands": [
+      "Visa",
+      "Mastercard",
+      "AMEX",
+      "JCB"
+    ],
+    "start_date": "2026-01-01",
+    "end_date": "2027-12-31",
+    "is_long_term": true,
+    "status": "active",
+    "summary": "飞客与卡友高频避坑实测：境外线下刷卡或海淘务必选择“当地货币”结算拒绝DCC动态货币转换（可省3%-5%隐形汇损）；外币单标卡闲置时在App开启“境外无卡交易锁”防盗刷。",
+    "entry_path": "各行信用卡 App -> 卡片管理 -> 安全锁 / 境外交易开关",
+    "community_feedback": "部分银行境外返现要求走指定卡组织清算通道（如Visa/Mastercard路线），误走DCC转为人民币记账可能导致无法触发境外返现。",
+    "tags": [
+      "境外避坑",
+      "防DCC",
+      "安全锁卡"
+    ],
+    "reported_at": "2026-12-25",
+    "updated_at": "2027-01-02T20:50:00+08:00"
+  }
+]

@@ -24,14 +24,24 @@ const VALID_SORTS = new Set<SortKey>([
   'start_desc',
   'updated_desc',
 ]);
-const VALID_MODES = new Set<ViewMode>(['banks', 'my_cards', 'list', 'matrix', 'charts', 'timeline']);
+const VALID_MODES = new Set<ViewMode>([
+  'banks',
+  'my_cards',
+  'list',
+  'matrix',
+  'charts',
+  'timeline',
+  'community',
+]);
 const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 export interface FilterStore extends FilterCriteria {
   view: RegionView;
   sort: SortKey;
   viewMode: ViewMode;
+  lastOfficialViewMode: Exclude<ViewMode, 'community'>;
   selectedBankCode: string | null;
+  communityBankCode: string | null;
   onlyNew: boolean;
   compareIds: string[];
   compareOpen: boolean;
@@ -53,6 +63,9 @@ export interface FilterStore extends FilterCriteria {
   toggleOnlyNew: () => void;
   setSort: (sort: SortKey) => void;
   setViewMode: (mode: ViewMode) => void;
+  openCommunity: (bankCode?: string | null) => void;
+  setCommunityBankCode: (code: string | null) => void;
+  returnToOfficial: () => void;
   openBankDetail: (code: string) => void;
   closeBankDetail: () => void;
   drillDownFromMatrix: (bankCode: string, types: ActivityType[]) => void;
@@ -187,6 +200,9 @@ export const useFilters = create<FilterStore>((set, get) => {
     onlyNew: init.onlyNew ?? false,
     sort: init.sort ?? 'default',
     viewMode: init.viewMode ?? 'banks',
+    lastOfficialViewMode:
+      init.viewMode && init.viewMode !== 'community' ? init.viewMode : 'banks',
+    communityBankCode: null,
     compareIds: [],
     compareOpen: false,
     compareLimitNotice: null,
@@ -232,9 +248,22 @@ export const useFilters = create<FilterStore>((set, get) => {
     setViewMode: (viewMode) =>
       update({
         viewMode,
+        ...(viewMode !== 'community' ? { lastOfficialViewMode: viewMode } : {}),
         ...(viewMode !== 'banks' ? { selectedBankCode: null } : {}),
       }),
-    openBankDetail: (code) => update({ viewMode: 'banks', selectedBankCode: code }),
+    openCommunity: (bankCode = null) =>
+      update({
+        viewMode: 'community',
+        selectedBankCode: null,
+        communityBankCode: bankCode,
+      }),
+    setCommunityBankCode: (communityBankCode) => set({ communityBankCode }),
+    returnToOfficial: () => {
+      const target = get().lastOfficialViewMode || 'banks';
+      update({ viewMode: target });
+    },
+    openBankDetail: (code) =>
+      update({ viewMode: 'banks', lastOfficialViewMode: 'banks', selectedBankCode: code }),
     closeBankDetail: () => update({ selectedBankCode: null }),
     drillDownFromMatrix: (bankCode, types) =>
       update({

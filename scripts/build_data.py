@@ -28,6 +28,7 @@ from pydantic import BaseModel, Field, field_validator, model_validator
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 ACTIVITIES_CSV_DIR = DATA_DIR / "activities"
+COMMUNITY_CSV_PATH = DATA_DIR / "community_activities.csv"
 PENDING_REVIEW_PATH = DATA_DIR / "pending_review.csv"
 SYNC_LOG_PATH = DATA_DIR / "sync_log.json"
 PUBLIC_DATA_DIR = ROOT / "public" / "data"
@@ -39,6 +40,16 @@ NEW_WINDOW_DAYS = 3
 IssuerTier = Literal["T1", "T2", "T3", "T4"]
 AreaScope = Literal["national", "province", "city", "branch", "online"]
 ActivityStatus = Literal["upcoming", "active", "ending_soon", "ended"]
+CommunityPlatform = Literal["flyert", "smzdm", "51credit", "cardholder"]
+CommunityCategory = Literal[
+    "targeted",
+    "stacking",
+    "points_mileage",
+    "overseas_pay",
+    "retention_benefit",
+    "alert",
+]
+CommunityHeatLevel = Literal["hot", "verified_tip", "targeted_only"]
 BenefitType = Literal["cashback", "discount", "points", "gift", "fee_waiver", "service"]
 ActivityTypeLiteral = Literal[
     "new_card", "first_spend", "referral",
@@ -123,6 +134,43 @@ class ActivityModel(BaseModel):
             raise ValueError(f"start_date ({self.start_date}) > end_date ({self.end_date})")
         if self.status == "ended" and self.is_new:
             raise ValueError(f"Ended activity {self.id} cannot have is_new=True")
+        return self
+
+
+class CommunityActivityModel(BaseModel):
+    id: str
+    issuer_code: str
+    issuer_name: str
+    issuer_tier: IssuerTier
+    title: str
+    source_platform: CommunityPlatform
+    source_board: str
+    source_url: str
+    category: CommunityCategory
+    heat_level: CommunityHeatLevel
+    card_products: list[str] = Field(default_factory=list)
+    card_brands: list[str] = Field(default_factory=list)
+    start_date: str
+    end_date: str
+    is_long_term: bool = False
+    status: ActivityStatus
+    summary: str
+    entry_path: str
+    community_feedback: str
+    tags: list[str] = Field(default_factory=list)
+    reported_at: str
+    updated_at: str
+
+    @field_validator("start_date", "end_date", "reported_at")
+    @classmethod
+    def validate_iso_date(cls, v: str) -> str:
+        date.fromisoformat(v)
+        return v
+
+    @model_validator(mode="after")
+    def validate_date_order(self) -> "CommunityActivityModel":
+        if date.fromisoformat(self.start_date) > date.fromisoformat(self.end_date):
+            raise ValueError(f"start_date ({self.start_date}) > end_date ({self.end_date})")
         return self
 
 
@@ -531,6 +579,65 @@ def build(
         json.dumps(index_items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
+    # Build strictly separated community/user-feedback reference dataset (public/data/community.json)
+    community_csv_path = data_dir / "community_activities.csv"
+    community_items: list[CommunityActivityModel] = []
+    community_errors: list[str] = []
+    if community_csv_path.exists():
+        with community_csv_path.open("r", encoding="utf-8-sig", newline="") as f:
+            for idx, row in enumerate(csv.DictReader(f), start=2):
+                try:
+                    code = row["issuer_code"].strip()
+                    if code not in bank_map:
+                        raise ValueError(f"Unknown issuer_code: {code}")
+                    bank = bank_map[code]
+                    is_lt = row.get("is_long_term", "").strip().lower() == "true"
+                    s_date = row["start_date"].strip()
+                    e_date = row["end_date"].strip()
+                    c_status = derive_status(s_date, e_date, today, is_long_term=is_lt)
+                    community_items.append(
+                        CommunityActivityModel(
+                            id=row["id"].strip(),
+                            issuer_code=code,
+                            issuer_name=bank["name"],
+                            issuer_tier=bank["tier"],
+                            title=row["title"].strip(),
+                            source_platform=row["source_platform"].strip(),  # type: ignore[arg-type]
+                            source_board=row["source_board"].strip(),
+                            source_url=row["source_url"].strip(),
+                            category=row["category"].strip(),  # type: ignore[arg-type]
+                            heat_level=row["heat_level"].strip(),  # type: ignore[arg-type]
+                            card_products=parse_list(row.get("card_products", "")),
+                            card_brands=parse_list(row.get("card_brands", "")),
+                            start_date=s_date,
+                            end_date=e_date,
+                            is_long_term=is_lt,
+                            status=c_status,
+                            summary=row["summary"].strip(),
+                            entry_path=row["entry_path"].strip(),
+                            community_feedback=row["community_feedback"].strip(),
+                            tags=parse_list(row.get("tags", "")),
+                            reported_at=row["reported_at"].strip(),
+                            updated_at=row["updated_at"].strip(),
+                        )
+                    )
+                except Exception as exc:  # noqa: BLE001
+                    community_errors.append(f"community_activities.csv:{idx}: {exc}")
+
+    if community_errors:
+        print("Community validation errors found:")
+        for e in community_errors:
+            print("  -", e)
+        raise SystemExit(1)
+
+    community_items.sort(key=lambda c: (0 if c.status != "ended" else 1, -int(c.reported_at.replace("-", "")), c.id))
+
+    (public_data_dir / "community.json").write_text(
+        json.dumps([c.model_dump(mode="json") for c in community_items], ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    community_active_count = sum(1 for c in community_items if c.status != "ended")
+
     covered_t1 = {a.issuer_code for a in activities if a.issuer_tier == "T1"}
     covered_t2 = {a.issuer_code for a in activities if a.issuer_tier == "T2"}
     covered_t3 = {a.issuer_code for a in activities if a.issuer_tier == "T3"}
@@ -583,6 +690,8 @@ def build(
         "new_activities_count": len(recent_new_ids),
         "offline_activities_count": len(ended_ids),
         "pending_review_count": pending_count,
+        "community_activities_count": community_active_count,
+        "community_total_count": len(community_items),
         "duplicates_merged": duplicate_count,
         "shards": sorted(by_issuer.keys()),
         "coverage": {
@@ -608,7 +717,8 @@ def build(
         print(
             f"Built {len(activities)} real activities across {len(by_issuer)} shards "
             f"(active={manifest['active_activities']}, new={len(recent_new_ids)}, ended={len(ended_ids)}, "
-            f"pending_review={pending_count}, T1={len(covered_t1)}/{total_t1}, "
+            f"pending_review={pending_count}, community={community_active_count}/{len(community_items)}, "
+            f"T1={len(covered_t1)}/{total_t1}, "
             f"T2={len(covered_t2)}/{total_t2}, T3={len(covered_t3)}/{total_t3}, mock={is_mock})."
         )
     return manifest

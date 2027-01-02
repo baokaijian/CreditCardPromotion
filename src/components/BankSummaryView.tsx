@@ -6,6 +6,7 @@ import {
   ACTIVITY_TYPE_LABELS,
   ActivityIndexItem,
   Bank,
+  CommunityActivity,
   IssuerTier,
 } from '../types/activity';
 import { ActivityTable } from './ActivityTable';
@@ -15,6 +16,7 @@ import { EmptyState } from './States';
 
 interface BankSummaryViewProps {
   activities: ActivityIndexItem[];
+  communityActivities?: CommunityActivity[];
   banks: Bank[];
   excludedNingboCount: number;
 }
@@ -41,6 +43,7 @@ const TIER_META: Array<{ tier: IssuerTier; title: string; subtitle: string }> = 
 
 export const BankSummaryView: React.FC<BankSummaryViewProps> = ({
   activities,
+  communityActivities = [],
   banks,
   excludedNingboCount,
 }) => {
@@ -48,6 +51,7 @@ export const BankSummaryView: React.FC<BankSummaryViewProps> = ({
   const selectedBankCode = useFilters((s) => s.selectedBankCode);
   const openBankDetail = useFilters((s) => s.openBankDetail);
   const closeBankDetail = useFilters((s) => s.closeBankDetail);
+  const openCommunity = useFilters((s) => s.openCommunity);
   const resetFilters = useFilters((s) => s.resetFilters);
 
   const [tierFilter, setTierFilter] = useState<'ALL' | 'T1' | 'T2' | 'T3'>('ALL');
@@ -244,6 +248,34 @@ export const BankSummaryView: React.FC<BankSummaryViewProps> = ({
             excludedNingboCount={0}
           />
         )}
+
+        {/* Separated cross-link to Community Reference for this Bank */}
+        {(() => {
+          const bankCommCount = communityActivities.filter(
+            (c) => c.issuer_code === selectedBankCode && c.status !== 'ended'
+          ).length;
+          if (bankCommCount === 0) return null;
+          return (
+            <div className="rounded-[16px] bg-panel/80 dark:bg-[#1C1C1E] border border-black/[0.06] dark:border-white/10 px-4 py-3.5 flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-2.5 text-xs text-muted dark:text-[#A1A1A6]">
+                <span className="inline-flex items-center rounded-full bg-warn/18 text-[#9E5E00] dark:text-[#FFB340] px-2 py-0.5 text-[11px] font-medium shrink-0">
+                  社区参考
+                </span>
+                <span>
+                  飞客 / 值得买等社区另有 <strong className="num text-ink dark:text-[#F5F5F7]">{bankCommCount}</strong> 条与「{bank?.short_name ?? selectedBankCode}」相关的隐藏玩法或卡友实测（与官方活动分开展示）
+                </span>
+              </div>
+              <button
+                type="button"
+                onClick={() => openCommunity(selectedBankCode)}
+                className="inline-flex items-center gap-1 h-8 px-3 rounded-[10px] bg-bg dark:bg-[#2C2C2E] border border-black/[0.08] dark:border-white/12 text-xs font-medium text-accent hover:opacity-85 transition"
+              >
+                <span>查看该行社区参考</span>
+                <ArrowRightIcon className="w-3.5 h-3.5" />
+              </button>
+            </div>
+          );
+        })()}
       </div>
     );
   }

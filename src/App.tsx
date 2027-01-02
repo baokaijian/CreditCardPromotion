@@ -16,7 +16,8 @@ function getRouteFromHash(): AppRoute {
 }
 
 export const App: React.FC = () => {
-  const { manifest, activities, banks, syncLog, loading, error, fromCache, reload } = useData();
+  const { manifest, activities, communityActivities, banks, syncLog, loading, error, fromCache, reload } =
+    useData();
   const { theme, toggleTheme } = useTheme();
   const openDetail = useFilters((s) => s.openDetail);
   const [route, setRoute] = useState<AppRoute>(getRouteFromHash);
@@ -62,6 +63,7 @@ export const App: React.FC = () => {
           <Dashboard
             manifest={manifest}
             activities={activities}
+            communityActivities={communityActivities}
             banks={banks}
             theme={theme}
             fromCache={fromCache}
@@ -77,7 +79,7 @@ export const App: React.FC = () => {
         <div className="max-w-[1360px] mx-auto safe-px sm:px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-faint">
           <span className="num">
             {manifest
-              ? `已收录银行公开活动 ${manifest.total_activities} 条（进行中 ${manifest.active_activities} 条 · 已自动下线 ${manifest.offline_activities_count ?? 0} 条），最近同步 ${manifest.daily_sync?.last_run_at.slice(0, 16).replace('T', ' ') ?? manifest.last_updated}`
+              ? `银行官方活动 ${manifest.total_activities} 条（进行中 ${manifest.active_activities} 条 · 已下线 ${manifest.offline_activities_count ?? 0} 条）· 社区参考 ${manifest.community_activities_count ?? communityActivities.length} 条，最近同步 ${manifest.daily_sync?.last_run_at.slice(0, 16).replace('T', ' ') ?? manifest.last_updated}`
               : '信用卡活动统计看板'}
           </span>
           <span>不采集个人数据 · 权益分为估算值 · 活动金额、费率与规则以银行官方公告为准</span>

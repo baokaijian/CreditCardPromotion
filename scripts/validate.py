@@ -10,7 +10,7 @@ from datetime import date
 from pathlib import Path
 from typing import Optional
 
-from build_data import ActivityModel, DATA_DIR, PUBLIC_DATA_DIR
+from build_data import ActivityModel, CommunityActivityModel, DATA_DIR, PUBLIC_DATA_DIR
 
 
 def validate_artifacts(
@@ -110,11 +110,36 @@ def validate_artifacts(
                 if purl and purl in active_urls:
                     errors.append(f"Pending review URL leaked into active recommendations: {purl}")
 
+    # Validate separated community reference dataset (public/data/community.json) if present
+    community_path = public_data_dir / "community.json"
+    if community_path.exists():
+        raw_comm = json.loads(community_path.read_text(encoding="utf-8"))
+        seen_comm_ids: set[str] = set()
+        for item in raw_comm:
+            try:
+                comm = CommunityActivityModel.model_validate(item)
+            except Exception as exc:  # noqa: BLE001
+                errors.append(f"Community schema validation failed for {item.get('id', '?')}: {exc}")
+                continue
+            if comm.issuer_code not in bank_codes:
+                errors.append(f"Community item {comm.id} references unknown bank {comm.issuer_code}")
+            if comm.id in seen_comm_ids:
+                errors.append(f"Duplicate community ID {comm.id}")
+            if comm.id in seen_ids:
+                errors.append(f"Community ID {comm.id} collides with official activity ID")
+            if not comm.is_long_term and date.fromisoformat(comm.end_date) < check_date and comm.status != "ended":
+                errors.append(
+                    f"Expired community item {comm.id} (end_date={comm.end_date} < {check_date}) "
+                    f"has invalid status={comm.status}"
+                )
+            seen_comm_ids.add(comm.id)
+
     if not errors and not quiet:
         print(
             f"Validation OK: {len(shard_activities)} activities, {len(manifest['shards'])} shards, "
             f"version={manifest['version']}, mock={manifest['mock']}, "
-            f"pending_review={manifest.get('pending_review_count', 0)}"
+            f"pending_review={manifest.get('pending_review_count', 0)}, "
+            f"community={manifest.get('community_activities_count', 0)}/{manifest.get('community_total_count', 0)}"
         )
     return errors
 

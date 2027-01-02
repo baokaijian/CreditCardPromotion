@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod';
 import rawBanks from '../public/data/banks.json';
+import rawCommunity from '../public/data/community.json';
 import rawIndex from '../public/data/index.json';
 import rawManifest from '../public/data/manifest.json';
 import rawCmbShard from '../public/data/activities/CMB.json';
@@ -11,6 +12,7 @@ import {
   ActivityIndexItemSchema,
   ActivitySchema,
   BankSchema,
+  CommunityActivitySchema,
   ManifestSchema,
 } from '../src/types/activity';
 
@@ -92,5 +94,25 @@ describe('public/data 真实数据契约与每日同步校验', () => {
     expect(z.array(ActivitySchema).parse(rawCmbShard).length).toBeGreaterThan(0);
     expect(z.array(ActivitySchema).parse(rawHzbankShard).length).toBeGreaterThan(0);
     expect(z.array(ActivitySchema).parse(rawNbcbShard).length).toBeGreaterThan(0);
+  });
+
+  it('community.json 通过 CommunityActivitySchema 校验，并与官方活动完全隔离', () => {
+    const manifest = ManifestSchema.parse(rawManifest);
+    const officialIndex = z.array(ActivityIndexItemSchema).parse(rawIndex);
+    const community = z.array(CommunityActivitySchema).parse(rawCommunity);
+    const officialIds = new Set(officialIndex.map((a) => a.id));
+    const buildDate = manifest.generated_at.slice(0, 10);
+
+    expect(community.length).toBeGreaterThanOrEqual(10);
+    // 包含飞客茶馆、什么值得买等主流社区来源
+    expect(community.some((c) => c.source_platform === 'flyert')).toBe(true);
+    expect(community.some((c) => c.source_platform === 'smzdm')).toBe(true);
+    // 与官方活动 ID 完全隔离，互不混用
+    expect(community.every((c) => !officialIds.has(c.id))).toBe(true);
+    // 不允许过期社区条目仍标为进行中
+    const badExpired = community.filter(
+      (c) => !c.is_long_term && c.end_date < buildDate && c.status !== 'ended'
+    );
+    expect(badExpired).toEqual([]);
   });
 });

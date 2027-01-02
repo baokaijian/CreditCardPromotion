@@ -814,5 +814,152 @@
     "created_at": "2027-01-01T12:58:50+08:00",
     "updated_at": "2027-01-01T12:58:50+08:00",
     "version": 1
+  },
+  {
+    "id": "CIB-AUTO-20270102-B414D5",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "2026年4月-2027年3月新户有礼活动细则",
+    "title_raw": "2026年4月-2027年3月新户有礼活动细则",
+    "activity_types": [
+      "new_card",
+      "first_spend"
+    ],
+    "card_products": [
+      "指定信用卡（详见官方公告）"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-02",
+    "end_date": "2027-02-01",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "官网公开频道新发现活动：2026年4月-2027年3月新户有礼活动细则（具体细则与名额请以官方页面为准）",
+    "benefit": {
+      "type": "gift",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": null
+    },
+    "threshold": null,
+    "participate_steps": [
+      "点击下方官方来源链接查阅完整规则",
+      "按银行要求在官方 App 报名参与"
+    ],
+    "limit_note": "自动巡检发现，详细名额及规则以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "兴业银行信用卡活动页",
+        "url": "https://creditcard.cib.com.cn/promotion/national/20260413.html",
+        "published_at": "2027-01-02",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "tags": [
+      "每日自动发现",
+      "待人工复核"
+    ],
+    "raw_text": "[每日自动巡检抓取] 来源页面：兴业银行信用卡活动页，标题：2026年4月-2027年3月新户有礼活动细则，链接：https://creditcard.cib.com.cn/promotion/national/20260413.html",
+    "created_at": "2027-01-02T12:32:10+08:00",
+    "updated_at": "2027-01-02T12:32:10+08:00",
+    "version": 1
+  },
+  {
+    "id": "CIB-AUTO-20270102-BE07AF",
+    "issuer_code": "CIB",
+    "issuer_name": "兴业银行",
+    "issuer_tier": "T1",
+    "title": "“兴悦翱翔，积分加码限时享”活动",
+    "title_raw": "“兴悦翱翔，积分加码限时享”活动",
+    "activity_types": [
+      "points_multiplier"
+    ],
+    "card_products": [
+      "指定信用卡（详见官方公告）"
+    ],
+    "card_brands": [
+      "银联"
+    ],
+    "target_audience": [
+      "持卡人"
+    ],
+    "area_scope": "national",
+    "area_codes": [],
+    "exclude_area_codes": [],
+    "start_date": "2027-01-02",
+    "end_date": "2027-02-01",
+    "is_long_term": false,
+    "status": "active",
+    "is_new": true,
+    "summary": "官网公开频道新发现活动：“兴悦翱翔，积分加码限时享”活动（具体细则与名额请以官方页面为准）",
+    "benefit": {
+      "type": "points",
+      "cashback_rate": null,
+      "discount_rate": null,
+      "cap_amount": null,
+      "cap_period": null,
+      "threshold_amount": null,
+      "points_multiplier": null,
+      "installment_fee_rate": null,
+      "gift_value_est": null,
+      "benefit_score": 30
+    },
+    "threshold": null,
+    "participate_steps": [
+      "点击下方官方来源链接查阅完整规则",
+      "按银行要求在官方 App 报名参与"
+    ],
+    "limit_note": "自动巡检发现，详细名额及规则以银行官方公告为准",
+    "channel": [
+      "official_site",
+      "app"
+    ],
+    "sources": [
+      {
+        "name": "兴业银行信用卡活动页",
+        "url": "https://creditcard.cib.com.cn/promotion/national/20251231.html",
+        "published_at": "2027-01-02",
+        "snapshot_path": null,
+        "is_primary": true
+      }
+    ],
+    "confidence": {
+      "level": "B",
+      "verified": false,
+      "verified_at": null
+    },
+    "tags": [
+      "每日自动发现",
+      "待人工复核"
+    ],
+    "raw_text": "[每日自动巡检抓取] 来源页面：兴业银行信用卡活动页，标题：“兴悦翱翔，积分加码限时享”活动，链接：https://creditcard.cib.com.cn/promotion/national/20251231.html",
+    "created_at": "2027-01-02T12:32:10+08:00",
+    "updated_at": "2027-01-02T12:32:10+08:00",
+    "version": 1
   }
 ]

@@ -36,6 +36,7 @@ const COBRAND_SPECIFIC_KEYWORDS = [
 ];
 const GENERIC_PRODUCT_KEYWORDS = [
   '个人信用卡',
+  '指定信用卡',
   '标准',
   '全币种',
   '龙卡信用卡',

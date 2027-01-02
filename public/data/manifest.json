@@ -1,11 +1,11 @@
 {
   "version": "2026.W53",
-  "generated_at": "2027-01-02T12:51:19+08:00",
+  "generated_at": "2027-01-02T12:52:40+08:00",
   "last_updated": "2027-01-02",
   "mock": false,
-  "total_activities": 79,
-  "active_activities": 69,
-  "new_activities_count": 6,
+  "total_activities": 89,
+  "active_activities": 79,
+  "new_activities_count": 10,
   "offline_activities_count": 10,
   "duplicates_merged": 0,
   "shards": [
@@ -65,27 +65,23 @@
   "validation": {
     "passed": true,
     "errors": 0,
-    "verified_ratio": 0.9367
+    "verified_ratio": 0.8315
   },
   "daily_sync": {
-    "last_run_at": "2027-01-02T12:51:19+08:00",
+    "last_run_at": "2027-01-02T12:52:40+08:00",
     "newly_added_ids": [
       "ABC-2027-001",
       "CCB-2027-001",
       "CIB-2027-001",
+      "CIB-AUTO-20270101-CB21F4",
+      "CIB-AUTO-20270101-EE3FDE",
+      "CIB-AUTO-20270102-B414D5",
+      "CIB-AUTO-20270102-BE07AF",
       "HFBANK-2027-001",
       "HXBBANK-2027-001",
       "ICBC-2027-001"
     ],
-    "newly_offline_ids": [
-      "ABC-2026-002",
-      "CCB-2026-001",
-      "CIB-2026-001",
-      "HFBANK-2026-001",
-      "HXBBANK-2026-001",
-      "HXBBANK-2026-002",
-      "ICBC-2026-001"
-    ],
+    "newly_offline_ids": [],
     "total_offline_count": 10,
     "checked_sources": 0,
     "reachable_sources": 0,

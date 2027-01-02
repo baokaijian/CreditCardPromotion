@@ -1,13 +1,41 @@
 [
   {
-    "last_run_at": "2027-01-02T12:51:19+08:00",
+    "last_run_at": "2027-01-02T12:52:40+08:00",
     "newly_added_ids": [
       "ABC-2027-001",
       "CCB-2027-001",
       "CIB-2027-001",
+      "CIB-AUTO-20270101-CB21F4",
+      "CIB-AUTO-20270101-EE3FDE",
+      "CIB-AUTO-20270102-B414D5",
+      "CIB-AUTO-20270102-BE07AF",
       "HFBANK-2027-001",
       "HXBBANK-2027-001",
       "ICBC-2027-001"
+    ],
+    "newly_offline_ids": [],
+    "total_offline_count": 10,
+    "checked_sources": 0,
+    "reachable_sources": 0,
+    "auto_discovered_count": 0
+  },
+  {
+    "last_run_at": "2027-01-02T12:32:10+08:00",
+    "newly_added_ids": [
+      "CIB-AUTO-20270102-B414D5",
+      "CIB-AUTO-20270102-BE07AF"
+    ],
+    "newly_offline_ids": [],
+    "total_offline_count": 10,
+    "checked_sources": 16,
+    "reachable_sources": 11,
+    "auto_discovered_count": 2
+  },
+  {
+    "last_run_at": "2027-01-01T12:58:50+08:00",
+    "newly_added_ids": [
+      "CIB-AUTO-20270101-CB21F4",
+      "CIB-AUTO-20270101-EE3FDE"
     ],
     "newly_offline_ids": [
       "ABC-2026-002",
@@ -19,9 +47,87 @@
       "ICBC-2026-001"
     ],
     "total_offline_count": 10,
-    "checked_sources": 0,
-    "reachable_sources": 0,
+    "checked_sources": 16,
+    "reachable_sources": 11,
+    "auto_discovered_count": 2
+  },
+  {
+    "last_run_at": "2026-12-30T12:38:54+08:00",
+    "newly_added_ids": [
+      "CIB-AUTO-20261227-D1844F",
+      "CIB-AUTO-20261227-F9FC77"
+    ],
+    "newly_offline_ids": [],
+    "total_offline_count": 3,
+    "checked_sources": 16,
+    "reachable_sources": 12,
     "auto_discovered_count": 0
+  },
+  {
+    "last_run_at": "2026-12-29T13:38:38+08:00",
+    "newly_added_ids": [
+      "CIB-AUTO-20261226-0316B8",
+      "CIB-AUTO-20261226-59F0CD",
+      "CIB-AUTO-20261227-D1844F",
+      "CIB-AUTO-20261227-F9FC77"
+    ],
+    "newly_offline_ids": [],
+    "total_offline_count": 3,
+    "checked_sources": 16,
+    "reachable_sources": 11,
+    "auto_discovered_count": 0
+  },
+  {
+    "last_run_at": "2026-12-28T12:20:34+08:00",
+    "newly_added_ids": [
+      "CIB-AUTO-20261225-27964F",
+      "CIB-AUTO-20261225-E8E796",
+      "CIB-AUTO-20261226-0316B8",
+      "CIB-AUTO-20261226-59F0CD",
+      "CIB-AUTO-20261227-D1844F",
+      "CIB-AUTO-20261227-F9FC77"
+    ],
+    "newly_offline_ids": [],
+    "total_offline_count": 3,
+    "checked_sources": 16,
+    "reachable_sources": 12,
+    "auto_discovered_count": 0
+  },
+  {
+    "last_run_at": "2026-12-27T11:54:15+08:00",
+    "newly_added_ids": [
+      "CIB-AUTO-20261227-D1844F",
+      "CIB-AUTO-20261227-F9FC77"
+    ],
+    "newly_offline_ids": [],
+    "total_offline_count": 3,
+    "checked_sources": 16,
+    "reachable_sources": 10,
+    "auto_discovered_count": 2
+  },
+  {
+    "last_run_at": "2026-12-26T12:13:58+08:00",
+    "newly_added_ids": [
+      "CIB-AUTO-20261226-0316B8",
+      "CIB-AUTO-20261226-59F0CD"
+    ],
+    "newly_offline_ids": [],
+    "total_offline_count": 3,
+    "checked_sources": 16,
+    "reachable_sources": 11,
+    "auto_discovered_count": 2
+  },
+  {
+    "last_run_at": "2026-12-25T12:16:04+08:00",
+    "newly_added_ids": [
+      "CIB-AUTO-20261225-27964F",
+      "CIB-AUTO-20261225-E8E796"
+    ],
+    "newly_offline_ids": [],
+    "total_offline_count": 3,
+    "checked_sources": 16,
+    "reachable_sources": 11,
+    "auto_discovered_count": 2
   },
   {
     "last_run_at": "2026-12-24T16:26:22+08:00",

@@ -221,6 +221,8 @@ def discover_new_promotions(skip_network: bool = False) -> tuple[list[dict[str, 
                 continue
             if any(bad in text for bad in NOISE_KEYWORDS):
                 continue
+            if any(old_yr in text for old_yr in ("2023年", "2024年", "2025年")):
+                continue
             if not any(kw in text for kw in PROMO_KEYWORDS):
                 continue
             norm = normalize_title(text)
@@ -244,7 +246,7 @@ def discover_new_promotions(skip_network: bool = False) -> tuple[list[dict[str, 
                     "title": text,
                     "title_raw": text,
                     "activity_types": "|".join(types),
-                    "card_products": "指定信用卡（详见官方公告）",
+                    "card_products": "本行个人信用卡（详见官方公告）",
                     "card_brands": "银联",
                     "target_audience": "持卡人",
                     "area_scope": src.get("area_scope", "national"),

@@ -7,6 +7,7 @@ import rawManifest from '../public/data/manifest.json';
 import rawCmbShard from '../public/data/activities/CMB.json';
 import rawHzbankShard from '../public/data/activities/HZBANK.json';
 import rawNbcbShard from '../public/data/activities/NBCB.json';
+import { filterCommunityActivities } from '../src/lib/communityQuery';
 import { filterActivities } from '../src/lib/query';
 import {
   ActivityIndexItemSchema,
@@ -114,5 +115,23 @@ describe('public/data 真实数据契约与每日同步校验', () => {
       (c) => !c.is_long_term && c.end_date < buildDate && c.status !== 'ended'
     );
     expect(badExpired).toEqual([]);
+
+    // 统一检索验证：按银行与关键词可准确查找对应社区参考
+    const bankMap = new Map(z.array(BankSchema).parse(rawBanks).map((b) => [b.code, b]));
+    const cmbComm = filterCommunityActivities(
+      community,
+      {
+        search: '招行',
+        banks: [],
+        platform: 'all',
+        category: 'all',
+        onlyMyBanks: false,
+        myBankCodes: new Set(),
+        showEnded: false,
+      },
+      bankMap
+    );
+    expect(cmbComm.length).toBeGreaterThan(0);
+    expect(cmbComm.every((c) => c.issuer_code === 'CMB')).toBe(true);
   });
 });

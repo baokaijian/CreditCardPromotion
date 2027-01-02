@@ -4,6 +4,7 @@ export type IssuerTier = 'T1' | 'T2' | 'T3' | 'T4';
 export type AreaScope = 'national' | 'province' | 'city' | 'branch' | 'online';
 export type ActivityStatus = 'upcoming' | 'active' | 'ending_soon' | 'ended';
 export type RegionView = 'national' | 'national_only' | 'zj_excl_nb' | 'zj_all';
+export type SourceChannel = 'official' | 'community' | 'split';
 export type ViewMode = 'banks' | 'my_cards' | 'list' | 'matrix' | 'charts' | 'timeline' | 'community';
 export type CommunityPlatform = 'flyert' | 'smzdm' | '51credit' | 'cardholder';
 export type CommunityCategory =

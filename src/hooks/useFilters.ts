@@ -6,6 +6,7 @@ import {
   FilterCriteria,
   RegionView,
   SortKey,
+  SourceChannel,
   TimePreset,
   ViewMode,
 } from '../types/activity';
@@ -13,6 +14,7 @@ import {
 export const DEFAULT_STATUSES: ActivityStatus[] = ['active', 'ending_soon', 'upcoming'];
 
 const VALID_VIEWS = new Set<RegionView>(['national', 'national_only', 'zj_excl_nb', 'zj_all']);
+const VALID_CHANNELS = new Set<SourceChannel>(['official', 'community', 'split']);
 const VALID_STATUSES = new Set<ActivityStatus>(['active', 'ending_soon', 'upcoming', 'ended']);
 const VALID_TYPES = new Set<string>(Object.keys(ACTIVITY_TYPE_LABELS));
 const VALID_PRESETS = new Set<TimePreset>(['all', 'today', 'week', 'month', 'quarter', 'custom']);
@@ -37,6 +39,7 @@ const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 export interface FilterStore extends FilterCriteria {
   view: RegionView;
+  channel: SourceChannel;
   sort: SortKey;
   viewMode: ViewMode;
   lastOfficialViewMode: Exclude<ViewMode, 'community'>;
@@ -49,6 +52,7 @@ export interface FilterStore extends FilterCriteria {
   selectedActivity: { id: string; issuer_code: string } | null;
 
   setView: (view: RegionView) => void;
+  setChannel: (channel: SourceChannel) => void;
   setBanks: (banks: string[]) => void;
   toggleBank: (code: string) => void;
   setTypes: (types: ActivityType[]) => void;
@@ -130,10 +134,24 @@ function readInitialFromUrl(): Partial<FilterStore> {
   const sort: SortKey = rawSort && VALID_SORTS.has(rawSort) ? rawSort : 'default';
 
   const rawMode = params.get('mode') as ViewMode | null;
-  const viewMode: ViewMode = rawMode && VALID_MODES.has(rawMode) ? rawMode : 'banks';
+  const rawChannel = params.get('channel') as SourceChannel | null;
+
+  let channel: SourceChannel =
+    rawChannel && VALID_CHANNELS.has(rawChannel) ? rawChannel : 'official';
+  let viewMode: ViewMode = rawMode && VALID_MODES.has(rawMode) ? rawMode : 'list';
+
+  // Backward compatibility with ?mode=community
+  if (viewMode === 'community') {
+    channel = 'community';
+    viewMode = 'list';
+  }
+  if (selectedBankCode && !rawMode) {
+    viewMode = 'banks';
+  }
 
   return {
     view,
+    channel,
     banks,
     selectedBankCode,
     types,
@@ -154,6 +172,7 @@ function syncToUrl(state: FilterStore): void {
   const params = new URLSearchParams();
 
   if (state.view !== 'national') params.set('view', state.view);
+  if (state.channel !== 'official') params.set('channel', state.channel);
   if (state.banks.length > 0) params.set('banks', state.banks.join(','));
   if (state.selectedBankCode) params.set('bank', state.selectedBankCode);
   if (state.types.length > 0) params.set('types', state.types.join(','));
@@ -170,7 +189,9 @@ function syncToUrl(state: FilterStore): void {
   if (state.search.trim()) params.set('q', state.search.trim());
   if (state.onlyNew) params.set('new', '1');
   if (state.sort !== 'default') params.set('sort', state.sort);
-  if (state.viewMode !== 'banks') params.set('mode', state.viewMode);
+  if (state.viewMode !== 'list' && state.viewMode !== 'community') {
+    params.set('mode', state.viewMode);
+  }
 
   const query = params.toString();
   const hash = window.location.hash;
@@ -188,6 +209,7 @@ export const useFilters = create<FilterStore>((set, get) => {
 
   return {
     view: init.view ?? 'national',
+    channel: init.channel ?? 'official',
     banks: init.banks ?? [],
     selectedBankCode: init.selectedBankCode ?? null,
     types: init.types ?? [],
@@ -199,9 +221,9 @@ export const useFilters = create<FilterStore>((set, get) => {
     search: init.search ?? '',
     onlyNew: init.onlyNew ?? false,
     sort: init.sort ?? 'default',
-    viewMode: init.viewMode ?? 'banks',
+    viewMode: init.viewMode ?? 'list',
     lastOfficialViewMode:
-      init.viewMode && init.viewMode !== 'community' ? init.viewMode : 'banks',
+      init.viewMode && init.viewMode !== 'community' ? init.viewMode : 'list',
     communityBankCode: null,
     compareIds: [],
     compareOpen: false,
@@ -209,6 +231,11 @@ export const useFilters = create<FilterStore>((set, get) => {
     selectedActivity: null,
 
     setView: (view) => update({ view }),
+    setChannel: (channel) =>
+      update({
+        channel,
+        ...(channel === 'community' ? { selectedBankCode: null } : {}),
+      }),
     setBanks: (banks) => update({ banks }),
     toggleBank: (code) => {
       const current = get().banks;
@@ -245,32 +272,46 @@ export const useFilters = create<FilterStore>((set, get) => {
     setOnlyNew: (onlyNew) => update({ onlyNew }),
     toggleOnlyNew: () => update({ onlyNew: !get().onlyNew }),
     setSort: (sort) => update({ sort }),
-    setViewMode: (viewMode) =>
+    setViewMode: (viewMode) => {
+      if (viewMode === 'community') {
+        update({ channel: 'community', selectedBankCode: null });
+        return;
+      }
       update({
         viewMode,
-        ...(viewMode !== 'community' ? { lastOfficialViewMode: viewMode } : {}),
+        lastOfficialViewMode: viewMode,
+        ...(get().channel === 'community' ? { channel: 'official' } : {}),
         ...(viewMode !== 'banks' ? { selectedBankCode: null } : {}),
-      }),
+      });
+    },
     openCommunity: (bankCode = null) =>
       update({
-        viewMode: 'community',
+        channel: 'community',
         selectedBankCode: null,
         communityBankCode: bankCode,
+        ...(bankCode ? { banks: [bankCode] } : {}),
       }),
     setCommunityBankCode: (communityBankCode) => set({ communityBankCode }),
     returnToOfficial: () => {
-      const target = get().lastOfficialViewMode || 'banks';
-      update({ viewMode: target });
+      const target = get().lastOfficialViewMode || 'list';
+      update({ channel: 'official', viewMode: target });
     },
     openBankDetail: (code) =>
-      update({ viewMode: 'banks', lastOfficialViewMode: 'banks', selectedBankCode: code }),
+      update({
+        channel: 'official',
+        viewMode: 'banks',
+        lastOfficialViewMode: 'banks',
+        selectedBankCode: code,
+      }),
     closeBankDetail: () => update({ selectedBankCode: null }),
     drillDownFromMatrix: (bankCode, types) =>
       update({
+        channel: 'official',
         banks: [bankCode],
         types,
         selectedBankCode: null,
         viewMode: 'list',
+        lastOfficialViewMode: 'list',
       }),
     resetFilters: () =>
       update({
@@ -284,6 +325,7 @@ export const useFilters = create<FilterStore>((set, get) => {
         search: '',
         onlyNew: false,
         sort: 'default',
+        communityBankCode: null,
       }),
 
     toggleCompare: (id) => {
